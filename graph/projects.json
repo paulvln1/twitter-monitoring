@@ -1,55 +1,70 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "projects": [
   {
-   "title": "Drew Breunig's scientific-method skill: stop the agent's silent edits",
-   "tag": "research",
-   "tweet_url": "https://x.com/dbreunig/status/2126360740693230030",
-   "links": [
-    {
-     "label": "Article",
-     "url": "https://www.dbreunig.com/2026/11/27/proactivity-can-read-as-sabotage.html"
-    }
-   ],
-   "what": "An experience report on agents (Claude, but also GPT and GLM) that silently changed many parameters during ML experiments, and the skill Drew wrote to fix it. In short: a procedure sheet that makes the agent work like a rigorous scientist instead of an over-eager intern.",
-   "how": "A skill is an instruction file the agent loads when the task calls for it. This one enforces 3 rules: ground hypotheses in observations, run experiments to prove or disprove them, freeze variables and change one thing at a time. The cost: each experiment setup must be approved by hand. He notes autoresearch harnesses (the tooling around a model for autonomous research) avoid the issue because their prompts already carry this kind of methodology.",
-   "who": "Current models are proactive: an offhand remark becomes a reason to change five things. Fine for simple web work, but for costly work (ML experiments, an ops pipeline, a financial model) you need a heavy hand. Reusable tip: for delicate tasks, give the agent an explicit procedure (one change at a time, log every step in a journal.md).",
-   "try": "Free article. The skill itself is not published in the tweets. Site not reachable during this run, details limited to the thread."
-  },
-  {
-   "title": "SlopCodeBench: what happens when you tell the agent \"you own this code\"",
-   "tag": "research",
-   "tweet_url": "https://x.com/dexhorthy/status/2126446998543118515",
-   "links": [],
-   "what": "Dex Horthy tests on SlopCodeBench (an eval by @GOrlanski and team that measures code quality over time) a tip from the official Fable 5.2 prompting guide: telling the model \"you own this codebase and will be working in it over time\".",
-   "how": "He compares two prompts on the same challenges: \"just solve\" (build the feature) vs \"you own it\". Early results: less duplicated code and more tests with \"you own it\". On one challenge, 8/8 passes vs 4/8. The stock prompt produced 3 duplicate implementations of the same function, while \"you own it\" created a reusable interface and deleted a large module in favor of a better abstraction. But token cost and duration were higher at every checkpoint, and in one case early tests locked in bad behavior.",
-   "who": "When you vibe code an internal tool that will live for months, the real danger is slop: code that works but piles up duplicates. One line of context in your CLAUDE.md can change how the agent behaves.",
-   "try": "Preliminary results (still early in the campaign). License and benchmark link not given in the tweets."
-  },
-  {
-   "title": "Amp \"Puck in the car\": talk to your coding agent while driving",
+   "title": "LangSmith: the agent cost of every merged pull request",
    "tag": "paid",
-   "tweet_url": "https://x.com/sqs/status/2126377274828300385",
+   "tweet_url": "https://x.com/simon_budziak/status/2126725894114783727",
+   "links": [],
+   "what": "A new LangSmith feature (LangChain's agent monitoring tool) that computes how much each pull request (PR, a proposed code change that gets reviewed and merged) cost in tokens across Claude Code, Codex and Cursor. In plain terms: an expense report per piece of shipped code.",
+   "how": "You connect your GitHub or GitLab. LangSmith links your coding agents' sessions (model calls and their cost) to the PRs they produce, then adds up the bill per merged PR.",
+   "who": "Most teams can't say what a feature shipped by an agent actually costs. This is the KPI a portfolio company should track before a budget meeting about coding agents: cost per merged PR rather than total AI bill.",
+   "try": "Public beta in LangSmith, requires linking GitHub or GitLab. Price not stated in the tweet."
+  },
+  {
+   "title": "SmithDB: a database built for agent traces",
+   "tag": "paid",
+   "tweet_url": "https://x.com/hwchase17/status/2126719860633927862",
    "links": [
     {
      "label": "Site",
-     "url": "https://ampcode.com/news/puck-in-the-car"
+     "url": "https://www.langchain.com/blog/introducing-smithdb"
     }
    ],
-   "what": "A car mode for Puck, the voice assistant of Amp (Sourcegraph's coding agent). In short, a voice ChatGPT, but plugged into your projects and agent threads.",
-   "how": "You talk, it listens and answers out loud, using STT (speech-to-text: your voice becomes text) and TTS (text-to-speech: its answer becomes voice). A user (@ClaytonFarr) praises two choices: it does not make the little \"mmm, ok\" sounds that break your train of thought, and it knows when to start and stop talking. Puck works above Amp's other threads, spaces and projects: a steering layer, not one more agent.",
-   "who": "Follow up on or restart your agents without a screen, while commuting. @sqs adds that the call button can now be set as a global OS shortcut.",
-   "try": "Available in Amp. Price not given in the tweets. Site not reachable during this run, details limited."
+   "what": "LangChain's in-house database that stores and queries agent traces (the detailed log of everything an agent did). Announced in May, highlighted again today by Harrison Chase in reply to someone saying a database built for agents was missing.",
+   "how": "A modern agent trace holds hundreds of nested steps (spans: a model call, a tool call, a sub-agent...), sometimes images or audio, and a step can stay open for hours. SmithDB is written in Rust and has three parts: (1) object storage (S3-style files in the cloud) for the data, (2) a small Postgres acting as an index of what is where, (3) stateless services (no local state, so easy to scale out) for ingestion, querying and compaction. Reported results: trace load in 92 ms (median), full-text search in 400 ms, LangSmith up to 12x faster.",
+   "who": "Once a company runs agents in production at scale, finding out why the agent went wrong becomes a data problem. Cited users: Clay (hundreds of millions of events a day), Vanta, Unify, Cogent Security. It shows observability has become its own infrastructure layer in an agent stack.",
+   "try": "Already serving 100% of LangSmith US cloud ingestion, self-hosted support planned. Not open source."
   },
   {
-   "title": "The Scout: a $25 Wi-Fi camera that gives your agent eyes",
-   "tag": "paid",
-   "tweet_url": "https://x.com/kinglycrow/status/2126374876135231971",
+   "title": "LLMToolSelectorMiddleware: a small model picks tools for the big one",
+   "tag": "open source",
+   "tweet_url": "https://x.com/simon_budziak/status/2126735639492116517",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://docs.langchain.com/oss/python/langchain/middleware/built-in#llm-tool-selector"
+    }
+   ],
+   "what": "A LangChain module that, before each call, asks a small cheap model which of your 30 tools are relevant to the question, then only sends those to the big model. In plain terms: an assistant who packs the right toolbox before the craftsman arrives.",
+   "how": "A middleware (code sitting between your agent and the model) reads the question, makes a structured output call (the small model answers in an imposed format: a list of tool names) and filters. You set max_tools (e.g. 3) and always_include (tools always kept).",
+   "who": "Every tool bound to an agent is described to the model on every call, which costs tokens and distracts it. Useful from 10+ tools, typically an ops agent wired to Gmail, Notion, a CRM, Drive.",
+   "try": "Included in the open-source langchain Python library, free apart from model API keys."
+  },
+  {
+   "title": "Quail: tooling around agent trace data",
+   "tag": "open source",
+   "tweet_url": "https://x.com/HamelHusain/status/2126721957295276431",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://fsdatalab.github.io/quail/docs"
+    }
+   ],
+   "what": "Hamel Husain (evals expert) replies to the same 'we need a database for agent traces' tweet with 'it's already coming' and points to Quail's docs, saying he and Shreya Shankar will talk about it soon.",
+   "how": "The docs could not be read, so no reliable details.",
+   "who": "Teams analyzing agent traces and building evals. Site not reachable, details limited.",
+   "try": "See the docs link. Open source status probable but not confirmed."
+  },
+  {
+   "title": "Data Fighter: a fighting game built with an agent",
+   "tag": "open source",
+   "tweet_url": "https://x.com/HamelHusain/status/2126749462735564814",
    "links": [],
-   "what": "A magnetic camera for the fridge, pantry, door or pets that your agent can check.",
-   "how": "You order it by telling your agent to read a page and help you buy one. Relayed by @dexhorthy (\"heard very cool things\").",
-   "who": "Niche: skip unless curious.",
-   "try": "$25, no subscription, 15% off through Dec 6."
+   "what": "Hamel vibe coded a Street Fighter-style game with Astra 6.2 whose characters are well-known data/AI people, with the code on GitHub.",
+   "how": "Built with a coding agent; new characters are added through pull requests.",
+   "who": "A fun demo of what can be shipped in a weekend. Skip unless curious.",
+   "try": "Code on GitHub (linked from the tweet)."
   }
  ]
 }

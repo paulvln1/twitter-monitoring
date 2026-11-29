@@ -35,9 +35,9 @@
   "date": "2026-11-25"
  },
  "simonw": {
-  "text": "Conversation with @dbreunig about AI giving anyone executive-style briefings on demand.",
-  "tweet_id": "2125999332386349209",
-  "date": "2026-11-26"
+  "text": "Code-driven AI illustrations from Claude beat dedicated image models; Anthropic closed its image product gap via code.",
+  "tweet_id": "2126735062469370191",
+  "date": "2026-11-29"
  },
  "tenderlove": {
   "text": "Ruby 4.0.10 released with a critical security fix; update immediately.",
@@ -45,9 +45,9 @@
   "date": "2026-11-19"
  },
  "trq212": {
-  "text": "Thariq announces he is leaving Anthropic to join OpenAI.",
-  "tweet_id": "2125675533761671405",
-  "date": "2026-11-25"
+  "text": "Conversation with @jxnlco after trq212 joined OpenAI.",
+  "tweet_id": "2126828321199759708",
+  "date": "2026-11-29"
  },
  "aidotengineer": {
   "text": "AI Engineer talk by @echelon on building open source creative tools with Rust and coding agents hits 1M views.",
@@ -80,9 +80,9 @@
   "date": "2026-11-20"
  },
  "petergyang": {
-  "text": "Conversation with @steipete, who answers that it is always about tokens.",
-  "tweet_id": "2125658354399998247",
-  "date": "2026-11-25"
+  "text": "Conversation with @hamelhusain about adding people as characters to his vibe-coded game Data Fighter.",
+  "tweet_id": "2126750171417694450",
+  "date": "2026-11-28"
  },
  "bentlegen": {
   "text": "Conversation with @dexhorthy, who cheers on a post by Ben Tlegen.",
@@ -175,9 +175,9 @@
   "date": "2026-11-23"
  },
  "ivanleomk": {
-  "text": "Short exchange with @geoffreyhuntley.",
-  "tweet_id": "2124593812437901651",
-  "date": "2026-11-23"
+  "text": "Conversation with @geoffreyhuntley about meeting up; Geoffrey says he'll be back around the 9th.",
+  "tweet_id": "2126590145482908062",
+  "date": "2026-11-28"
  },
  "langchain": {
   "text": "LangChain shares recorded talks from its TypeSafe AI meetup, incl. building agent harnesses with Jev.",
@@ -273,5 +273,30 @@
   "text": "Conversation with @GeoffreyHuntley about his foldable iPhone's inner screen failing.",
   "tweet_id": "2126403688377856257",
   "date": "2026-11-27"
+ },
+ "kenwheeler": {
+  "text": "Conversation with @dexhorthy, who replies with a short approving note.",
+  "tweet_id": "2126663980030530018",
+  "date": "2026-11-28"
+ },
+ "madisonkanna": {
+  "text": "Conversation with @geoffreyhuntley about visiting Sydney; he recommends ferries to Manly or Watsons Bay.",
+  "tweet_id": "2126789986536366424",
+  "date": "2026-11-28"
+ },
+ "michellechen": {
+  "text": "Conversation with @geoffreyhuntley and @swyx around Michelle's AI Engineer talk and Slack migration jokes.",
+  "tweet_id": "2126471787479503299",
+  "date": "2026-11-28"
+ },
+ "officiallogank": {
+  "text": "Conversation with @mckaywrigley, who congratulates Logan on well-deserved recognition for his work.",
+  "tweet_id": "2126746950045466641",
+  "date": "2026-11-28"
+ },
+ "wesbos": {
+  "text": "Conversation with @mitsuhiko about handheld vacuum cleaners.",
+  "tweet_id": "2126713973818950063",
+  "date": "2026-11-28"
  }
 }
