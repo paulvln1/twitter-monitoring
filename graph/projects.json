@@ -1,70 +1,45 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "projects": [
   {
-   "title": "LangSmith: the agent cost of every merged pull request",
-   "tag": "paid",
-   "tweet_url": "https://x.com/simon_budziak/status/2126725894114783727",
+   "title": "LangGraph to ChatGPT & Claude apps: your agent becomes a chat app",
+   "tag": "open source",
+   "tweet_url": "https://x.com/hwchase17/status/2127120859160846616",
    "links": [],
-   "what": "A new LangSmith feature (LangChain's agent monitoring tool) that computes how much each pull request (PR, a proposed code change that gets reviewed and merged) cost in tokens across Claude Code, Codex and Cursor. In plain terms: an expense report per piece of shipped code.",
-   "how": "You connect your GitHub or GitLab. LangSmith links your coding agents' sessions (model calls and their cost) to the PRs they produce, then adds up the bill per merged PR.",
-   "who": "Most teams can't say what a feature shipped by an agent actually costs. This is the KPI a portfolio company should track before a budget meeting about coding agents: cost per merged PR rather than total AI bill.",
-   "try": "Public beta in LangSmith, requires linking GitHub or GitLab. Price not stated in the tweet."
+   "what": "Any agent built with LangGraph can now be published as an app usable directly inside ChatGPT and Claude. In short: instead of building a website for your agent, you plug it into the interface your colleagues already use.",
+   "how": "LangGraph is a framework (a code toolkit) for describing an agent as a graph of steps (call this tool, then check, then answer). The langgraph.json file is its config sheet. According to the tweet, you only add one line to it, with no frontend (visual interface) to write: the agent stays hosted on your side and ChatGPT/Claude just call it. The tweet is cut off about the underlying technology, so no further reliable details.",
+   "who": "For ops teams that have an internal agent (e.g. one that drafts due diligence notes) and want people to use it without switching tools. The last mile (getting people to adopt the agent) is often the real blocker in companies.",
+   "try": "LangGraph is open source; exact availability and pricing of the feature not stated in the tweet. Retweeted twice by Harrison Chase (LangChain CEO)."
   },
   {
-   "title": "SmithDB: a database built for agent traces",
+   "title": "\"Bob\": a founder who fired most engineers to vibe code",
+   "tag": "experience report",
+   "tweet_url": "https://x.com/mitsuhiko/status/2127108156601913700",
+   "links": [
+    {
+     "label": "Article",
+     "url": "https://lucumr.pocoo.org/2026/11/28/bob/"
+    }
+   ],
+   "what": "A post by Armin Ronacher (creator of Flask, a highly respected developer) about \"Bob\", someone who laid off most of his engineers and now codes himself with agents, after more than a decade without coding.",
+   "how": "No technical details available (site could not be read). The tweet is the most liked of the day in the watchlist (283 likes), a sign the topic is debated.",
+   "who": "Very close to a non-engineer profile: someone replacing a team with vibe coding. Worth reading to see what works and what breaks when you push the model to the extreme.",
+   "try": "Free article. Site not reachable during the run, details limited."
+  },
+  {
+   "title": "Amp: SharePoint/Outlook integration and \"Sideviews\"",
    "tag": "paid",
-   "tweet_url": "https://x.com/hwchase17/status/2126719860633927862",
+   "tweet_url": "https://x.com/sqs/status/2127271840934752490",
    "links": [
     {
      "label": "Site",
-     "url": "https://www.langchain.com/blog/introducing-smithdb"
+     "url": "https://ampcode.com/news/macos-satellites"
     }
    ],
-   "what": "LangChain's in-house database that stores and queries agent traces (the detailed log of everything an agent did). Announced in May, highlighted again today by Harrison Chase in reply to someone saying a database built for agents was missing.",
-   "how": "A modern agent trace holds hundreds of nested steps (spans: a model call, a tool call, a sub-agent...), sometimes images or audio, and a step can stay open for hours. SmithDB is written in Rust and has three parts: (1) object storage (S3-style files in the cloud) for the data, (2) a small Postgres acting as an index of what is where, (3) stateless services (no local state, so easy to scale out) for ingestion, querying and compaction. Reported results: trace load in 92 ms (median), full-text search in 400 ms, LangSmith up to 12x faster.",
-   "who": "Once a company runs agents in production at scale, finding out why the agent went wrong becomes a data problem. Cited users: Clay (hundreds of millions of events a day), Vanta, Unify, Cogent Security. It shows observability has become its own infrastructure layer in an agent stack.",
-   "try": "Already serving 100% of LangSmith US cloud ingestion, self-hosted support planned. Not open source."
-  },
-  {
-   "title": "LLMToolSelectorMiddleware: a small model picks tools for the big one",
-   "tag": "open source",
-   "tweet_url": "https://x.com/simon_budziak/status/2126735639492116517",
-   "links": [
-    {
-     "label": "Site",
-     "url": "https://docs.langchain.com/oss/python/langchain/middleware/built-in#llm-tool-selector"
-    }
-   ],
-   "what": "A LangChain module that, before each call, asks a small cheap model which of your 30 tools are relevant to the question, then only sends those to the big model. In plain terms: an assistant who packs the right toolbox before the craftsman arrives.",
-   "how": "A middleware (code sitting between your agent and the model) reads the question, makes a structured output call (the small model answers in an imposed format: a list of tool names) and filters. You set max_tools (e.g. 3) and always_include (tools always kept).",
-   "who": "Every tool bound to an agent is described to the model on every call, which costs tokens and distracts it. Useful from 10+ tools, typically an ops agent wired to Gmail, Notion, a CRM, Drive.",
-   "try": "Included in the open-source langchain Python library, free apart from model API keys."
-  },
-  {
-   "title": "Quail: tooling around agent trace data",
-   "tag": "open source",
-   "tweet_url": "https://x.com/HamelHusain/status/2126721957295276431",
-   "links": [
-    {
-     "label": "Site",
-     "url": "https://fsdatalab.github.io/quail/docs"
-    }
-   ],
-   "what": "Hamel Husain (evals expert) replies to the same 'we need a database for agent traces' tweet with 'it's already coming' and points to Quail's docs, saying he and Shreya Shankar will talk about it soon.",
-   "how": "The docs could not be read, so no reliable details.",
-   "who": "Teams analyzing agent traces and building evals. Site not reachable, details limited.",
-   "try": "See the docs link. Open source status probable but not confirmed."
-  },
-  {
-   "title": "Data Fighter: a fighting game built with an agent",
-   "tag": "open source",
-   "tweet_url": "https://x.com/HamelHusain/status/2126749462735564814",
-   "links": [],
-   "what": "Hamel vibe coded a Street Fighter-style game with Astra 6.2 whose characters are well-known data/AI people, with the code on GitHub.",
-   "how": "Built with a coding agent; new characters are added through pull requests.",
-   "who": "A fun demo of what can be shipped in a weekend. Skip unless curious.",
-   "try": "Code on GitHub (linked from the tweet)."
+   "what": "Amp is a coding agent (in short, a competitor to Claude Code / Cursor) by Sourcegraph. Its CEO shipped a SharePoint/Outlook integration (\"after my brother asked for it at Thanksgiving dinner\") and shows an interface concept, \"Sideviews\".",
+   "how": "The integration lets the agent access the company's Microsoft documents and emails, taking Amp beyond pure code into office work. On the infra side, Amp runs agents in \"orbs\" (dedicated cloud machines) that can be Macs, so iOS development \"just works\"; you can also connect your own Mac as a runner (the machine that does the work). Android is coming soon via KVM (a virtualization technology that can run the Android emulator).",
+   "who": "For Microsoft 365 companies that want an agent able to read their internal docs. Sideviews are described as an experiment.",
+   "try": "Paid product; pricing not read. Site not reachable during the run, details limited."
   }
  ]
 }
