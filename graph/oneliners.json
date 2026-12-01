@@ -1,302 +1,352 @@
 {
- "badlogicgames": {
-  "text": "Conversation with @mitsuhiko about which language Muse is written in (Rust).",
-  "tweet_id": "2125903266550624399",
-  "date": "2026-11-26"
- },
- "hammer_mt": {
-  "text": "Conversation with @dbreunig about the SF DSPy meetup at Figma on Dec 16.",
-  "tweet_id": "2125022740272795748",
-  "date": "2026-11-24"
- },
- "sydneyrunkle": {
-  "text": "Lessons learned building proactive agents that react to live events and schedule their own work; memory and UX are key.",
-  "tweet_id": "2122735146596282854",
-  "date": "2026-11-17"
- },
- "theo": {
-  "text": "Conversation with @swyx about telemetry drama in open source projects.",
-  "tweet_id": "2125316769858683312",
-  "date": "2026-11-25"
- },
- "caspar_br": {
-  "text": "One-word endorsement of LangSmith, LangChain's agent observability and eval platform.",
-  "tweet_id": "2124599842131632399",
-  "date": "2026-11-22"
- },
- "joshpurtell": {
-  "text": "Says GPT-6.2 Sol and Astra are monsters on his autoresearch benchmark, despite the online backlash.",
-  "tweet_id": "2122852757170213351",
-  "date": "2026-11-18"
- },
- "poteto": {
-  "text": "Conversation with @kieranklaassen, who says he loves it for optimizing things.",
-  "tweet_id": "2125340394938593344",
-  "date": "2026-11-25"
- },
- "simonw": {
-  "text": "Code-driven AI illustrations from Claude beat dedicated image models; Anthropic closed its image product gap via code.",
-  "tweet_id": "2126735062469370191",
-  "date": "2026-11-29"
- },
- "tenderlove": {
-  "text": "Ruby 4.0.10 released with a critical security fix; update immediately.",
-  "tweet_id": "2123204646449934352",
-  "date": "2026-11-19"
- },
- "trq212": {
-  "text": "Conversation with @jxnlco after trq212 joined OpenAI.",
-  "tweet_id": "2126828321199759708",
-  "date": "2026-11-29"
- },
- "aidotengineer": {
-  "text": "AI Engineer talk by @echelon on building open source creative tools with Rust and coding agents hits 1M views.",
-  "tweet_id": "2125008996583018609",
-  "date": "2026-11-28"
- },
- "gergelyorosz": {
-  "text": "Quip that working at Cloudflare is now the easiest path to an Anthropic or OpenAI offer.",
-  "tweet_id": "2126458072596140248",
-  "date": "2026-11-28"
- },
- "grok": {
-  "text": "Conversation with @dexhorthy pointing out a Grok answer without citations.",
-  "tweet_id": "2124882153305469032",
-  "date": "2026-11-23"
- },
- "zeeg": {
-  "text": "Conversation with @dexhorthy, a light reply about coffee.",
-  "tweet_id": "2125620240835101034",
-  "date": "2026-11-25"
- },
- "ajambrosino": {
-  "text": "ChatGPT update: Space for Plus, new visual design, rebuilt threads, faster pages and more reliable Codex Remote.",
-  "tweet_id": "2123840812534452296",
-  "date": "2026-11-20"
- },
- "iruletheworldmo": {
-  "text": "Claims Sam Altman faces mounting pressure to step down as OpenAI CEO.",
-  "tweet_id": "2123757570191933639",
-  "date": "2026-11-20"
- },
- "petergyang": {
-  "text": "Conversation with @hamelhusain about adding people as characters to his vibe-coded game Data Fighter.",
-  "tweet_id": "2126750171417694450",
-  "date": "2026-11-28"
- },
- "bentlegen": {
-  "text": "Conversation with @dexhorthy, who cheers on a post by Ben Tlegen.",
-  "tweet_id": "2125610494513885205",
-  "date": "2026-11-25"
- },
- "eliaslumer": {
-  "text": "Conversation with @dexhorthy about inspecting Codex and Claude Code harnesses via open source code or a local proxy.",
-  "tweet_id": "2124619645927772451",
-  "date": "2026-11-22"
- },
- "eliebakouch": {
-  "text": "Conversation with @CompleteSkeptic about whether OpenAI counts midtraining as pretraining in its perplexity chart.",
-  "tweet_id": "2124677577902321859",
-  "date": "2026-11-23"
- },
- "joelhooks": {
-  "text": "Conversation with @swyx about Latent Space's light paywall.",
-  "tweet_id": "2124668436634841562",
-  "date": "2026-11-23"
- },
- "pvncher": {
-  "text": "Conversation with @mitsuhiko about advice to copy Codex's system prompt to get good results from OpenAI models.",
-  "tweet_id": "2124581091679916199",
-  "date": "2026-11-22"
- },
- "quinnypig": {
-  "text": "Conversation with @dexhorthy joking about cutting CI/CD bills by rewriting a stack in another language.",
-  "tweet_id": "2125266871960355032",
-  "date": "2026-11-24"
- },
- "rasbt": {
-  "text": "Conversation with @CompleteSkeptic about whether GPT-4.5 and GPT-5.5 had similar pretraining capabilities.",
-  "tweet_id": "2124679667231961593",
-  "date": "2026-11-23"
- },
- "ryancarson": {
-  "text": "Says developers who coded with LLMs for years must unlearn their old habits as models improve.",
-  "tweet_id": "2124706135097868324",
-  "date": "2026-11-23"
- },
- "thorstenball": {
-  "text": "Shares Benedict Evans on rethinking how you work with AI, including dropping pull requests.",
-  "tweet_id": "2124743669781594564",
-  "date": "2026-11-23"
- },
- "agrimsingh": {
-  "text": "Banter with @geoffreyhuntley about a new profile picture.",
-  "tweet_id": "2125084246297772145",
-  "date": "2026-11-24"
- },
- "ahmetb": {
-  "text": "Thread with @GeoffreyHuntley about Israeli law and same-sex marriage, prompted by a Grok exchange.",
-  "tweet_id": "2125137411839844563",
-  "date": "2026-11-24"
- },
- "andrewcurran_": {
-  "text": "Conversation with @mckaywrigley reacting to news that turned out to be real.",
-  "tweet_id": "2124910719905013842",
-  "date": "2026-11-23"
- },
- "ariesthecoder": {
-  "text": "Conversation with @geoffreyhuntley about government power and political ideology.",
-  "tweet_id": "2125110581112037574",
-  "date": "2026-11-24"
- },
- "benhylak": {
-  "text": "Conversation with @completeskeptic; reply was a shared link.",
-  "tweet_id": "2124992192175616239",
-  "date": "2026-11-23"
- },
- "dillon_mulroy": {
-  "text": "Conversation with @RLanceMartin welcoming him to Anthropic's team.",
-  "tweet_id": "2126416656712790175",
-  "date": "2026-11-27"
- },
- "dusangran": {
-  "text": "Conversation with @mitchellh about access to the Rex/herdr Discord for invited users.",
-  "tweet_id": "2125716062666981744",
-  "date": "2026-11-25"
- },
- "ft": {
-  "text": "Conversation with @geoffreyhuntley, who says he cancelled his FT subscription.",
-  "tweet_id": "2124912720193393007",
-  "date": "2026-11-24"
- },
- "hanchunglee": {
-  "text": "Conversation with @dbreunig about Jensen Huang's return as Nvidia CEO.",
-  "tweet_id": "2124899357749280921",
-  "date": "2026-11-23"
- },
- "ivanleomk": {
-  "text": "Conversation with @geoffreyhuntley about meeting up; Geoffrey says he'll be back around the 9th.",
-  "tweet_id": "2126590145482908062",
-  "date": "2026-11-28"
- },
- "langchain": {
-  "text": "LangChain shares recorded talks from its TypeSafe AI meetup, incl. building agent harnesses with Jev.",
-  "tweet_id": "2125601610009334003",
-  "date": "2026-11-25"
- },
- "timsweeneyepic": {
-  "text": "Conversation with @mitsuhiko about a galactic algorithm outcome.",
-  "tweet_id": "2124909763331043774",
-  "date": "2026-11-23"
- },
- "charliermarsh": {
-  "text": "Conversation with @steipete about reducing memory when forking processes in Node-based tools.",
-  "tweet_id": "2125333328207413458",
-  "date": "2026-11-24"
- },
- "claudedevs": {
-  "text": "Claude artifacts can now be installed as Mac and Windows desktop apps, with connectors, notifications and menu bar items.",
-  "tweet_id": "2125315491522650299",
-  "date": "2026-11-24"
- },
- "dsp_": {
-  "text": "Conversation with @swyx, who wishes them a happy anniversary.",
-  "tweet_id": "2125280855061045621",
-  "date": "2026-11-25"
- },
- "katelyn_lesse": {
-  "text": "Conversation with @GeoffreyHuntley, a short agreement in a thread.",
-  "tweet_id": "2125627723062141393",
-  "date": "2026-11-25"
- },
- "mtslive": {
-  "text": "Clip of Morph founder Tejas Bhakta arguing AI may create more bullshit jobs rather than mass unemployment.",
-  "tweet_id": "2125367695730421863",
-  "date": "2026-11-25"
- },
- "nateberkopec": {
-  "text": "Conversation with @dbreunig about why AI alignment people read so much sci-fi.",
-  "tweet_id": "2125689395596669389",
-  "date": "2026-11-25"
- },
- "danshipper": {
-  "text": "Every raises a $17.5M Series A at a $110M valuation to make teams AI-native, led by IA Ventures.",
-  "tweet_id": "2125615579964833827",
-  "date": "2026-11-25"
- },
- "eugeneyan": {
-  "text": "Conversation with @dexhorthy, who replies with a link to Eugene Yan's post.",
-  "tweet_id": "2125682415205314965",
-  "date": "2026-11-25"
- },
- "itamar_mar": {
-  "text": "Conversation with @karpathy: his Civ-style US map side project ran on his regular Claude subscription.",
-  "tweet_id": "2125781121770414101",
-  "date": "2026-11-26"
- },
- "liambush20": {
-  "text": "Launch of Persistent Agent: an open source always-on Slack agent with goals, playbooks and personal tool connectors.",
-  "tweet_id": "2125656061516677509",
-  "date": "2026-11-25"
- },
- "rblalock": {
-  "text": "Conversation with @dexhorthy, a joking reply about Factory.",
-  "tweet_id": "2125693980000342190",
-  "date": "2026-11-26"
- },
- "ryolu_": {
-  "text": "Conversation with @GeoffreyHuntley, a light reply about kittens.",
-  "tweet_id": "2125626627182985331",
-  "date": "2026-11-25"
- },
- "jamesonzaballos": {
-  "text": "Meme about a 'little vibe coder' asked to present their multi-agent workflows at a family gathering.",
-  "tweet_id": "2124951903180079604",
-  "date": "2026-11-26"
- },
- "natolambert": {
-  "text": "Meme comparing LLM outputs in 2022 vs 2026.",
-  "tweet_id": "2126000323407806954",
-  "date": "2026-11-26"
- },
- "steve_yegge": {
-  "text": "Conversation with @swyx about Steve Yegge's AI Engineer talk and OpenAI's Astra.",
-  "tweet_id": "2126056111988244795",
-  "date": "2026-11-26"
- },
- "almonk": {
-  "text": "Conversation with @swyx about speaking at AI Engineer (CFP) about an upcoming launch.",
-  "tweet_id": "2126441888454730039",
-  "date": "2026-11-28"
- },
- "astuyve": {
-  "text": "Conversation with @GeoffreyHuntley about his foldable iPhone's inner screen failing.",
-  "tweet_id": "2126403688377856257",
-  "date": "2026-11-27"
- },
- "kenwheeler": {
-  "text": "Conversation with @dexhorthy, who replies with a short approving note.",
-  "tweet_id": "2126663980030530018",
-  "date": "2026-11-28"
- },
- "madisonkanna": {
-  "text": "Conversation with @geoffreyhuntley about visiting Sydney; he recommends ferries to Manly or Watsons Bay.",
-  "tweet_id": "2126789986536366424",
-  "date": "2026-11-28"
- },
- "michellechen": {
-  "text": "Conversation with @geoffreyhuntley and @swyx around Michelle's AI Engineer talk and Slack migration jokes.",
-  "tweet_id": "2126471787479503299",
-  "date": "2026-11-28"
- },
- "officiallogank": {
-  "text": "Conversation with @mckaywrigley, who congratulates Logan on well-deserved recognition for his work.",
-  "tweet_id": "2126746950045466641",
-  "date": "2026-11-28"
- },
- "wesbos": {
-  "text": "Conversation with @mitsuhiko about handheld vacuum cleaners.",
-  "tweet_id": "2126713973818950063",
-  "date": "2026-11-28"
- }
+  "badlogicgames": {
+    "text": "Conversation with @mitsuhiko about which language Muse is written in (Rust).",
+    "tweet_id": "2125903266550624399",
+    "date": "2026-11-26"
+  },
+  "hammer_mt": {
+    "text": "Conversation with @dbreunig about the SF DSPy meetup at Figma on Dec 16.",
+    "tweet_id": "2125022740272795748",
+    "date": "2026-11-24"
+  },
+  "sydneyrunkle": {
+    "text": "Lessons learned building proactive agents that react to live events and schedule their own work; memory and UX are key.",
+    "tweet_id": "2122735146596282854",
+    "date": "2026-11-17"
+  },
+  "theo": {
+    "text": "Conversation with @swyx about telemetry drama in open source projects.",
+    "tweet_id": "2125316769858683312",
+    "date": "2026-11-25"
+  },
+  "caspar_br": {
+    "text": "One-word endorsement of LangSmith, LangChain's agent observability and eval platform.",
+    "tweet_id": "2124599842131632399",
+    "date": "2026-11-22"
+  },
+  "joshpurtell": {
+    "text": "Says GPT-6.2 Sol and Astra are monsters on his autoresearch benchmark, despite the online backlash.",
+    "tweet_id": "2122852757170213351",
+    "date": "2026-11-18"
+  },
+  "poteto": {
+    "text": "Cursor was rewritten from scratch as Grok Build; a swarm of agents in Projects built the proof of concept, parity in ~6 weeks.",
+    "tweet_id": "2127474814063645003",
+    "date": "2026-11-30"
+  },
+  "simonw": {
+    "text": "Code-driven AI illustrations from Claude beat dedicated image models; Anthropic closed its image product gap via code.",
+    "tweet_id": "2126735062469370191",
+    "date": "2026-11-29"
+  },
+  "tenderlove": {
+    "text": "Ruby 4.0.10 released with a critical security fix; update immediately.",
+    "tweet_id": "2123204646449934352",
+    "date": "2026-11-19"
+  },
+  "trq212": {
+    "text": "Conversation with @jxnlco after trq212 joined OpenAI.",
+    "tweet_id": "2126828321199759708",
+    "date": "2026-11-29"
+  },
+  "aidotengineer": {
+    "text": "AI Engineer Code Summit talk by @sydneyrunkle on proactive agents: memory, useful actions, knowing when to stay quiet.",
+    "tweet_id": "2127402276990181670",
+    "date": "2026-11-30"
+  },
+  "gergelyorosz": {
+    "text": "Conversation with @mitsuhiko about Cursor being renamed Grok Build.",
+    "tweet_id": "2127527270130847967",
+    "date": "2026-11-30"
+  },
+  "grok": {
+    "text": "Conversation with @dexhorthy pointing out a Grok answer without citations.",
+    "tweet_id": "2124882153305469032",
+    "date": "2026-11-23"
+  },
+  "zeeg": {
+    "text": "Conversation with @dexhorthy, a light reply about coffee.",
+    "tweet_id": "2125620240835101034",
+    "date": "2026-11-25"
+  },
+  "ajambrosino": {
+    "text": "ChatGPT update: Space for Plus, new visual design, rebuilt threads, faster pages and more reliable Codex Remote.",
+    "tweet_id": "2123840812534452296",
+    "date": "2026-11-20"
+  },
+  "iruletheworldmo": {
+    "text": "Claims Sam Altman faces mounting pressure to step down as OpenAI CEO.",
+    "tweet_id": "2123757570191933639",
+    "date": "2026-11-20"
+  },
+  "petergyang": {
+    "text": "Conversation with @hamelhusain about adding people as characters to his vibe-coded game Data Fighter.",
+    "tweet_id": "2126750171417694450",
+    "date": "2026-11-28"
+  },
+  "bentlegen": {
+    "text": "Conversation with @dexhorthy, who cheers on a post by Ben Tlegen.",
+    "tweet_id": "2125610494513885205",
+    "date": "2026-11-25"
+  },
+  "eliaslumer": {
+    "text": "Conversation with @dexhorthy about inspecting Codex and Claude Code harnesses via open source code or a local proxy.",
+    "tweet_id": "2124619645927772451",
+    "date": "2026-11-22"
+  },
+  "eliebakouch": {
+    "text": "Conversation with @CompleteSkeptic about whether OpenAI counts midtraining as pretraining in its perplexity chart.",
+    "tweet_id": "2124677577902321859",
+    "date": "2026-11-23"
+  },
+  "joelhooks": {
+    "text": "Conversation with @swyx about Latent Space's light paywall.",
+    "tweet_id": "2124668436634841562",
+    "date": "2026-11-23"
+  },
+  "pvncher": {
+    "text": "Conversation with @geoffreyhuntley about meeting up in Montreal.",
+    "tweet_id": "2127596532337697201",
+    "date": "2026-12-01"
+  },
+  "quinnypig": {
+    "text": "Conversation with @dexhorthy about an AWS-related post.",
+    "tweet_id": "2127280545726120404",
+    "date": "2026-12-01"
+  },
+  "rasbt": {
+    "text": "Conversation with @CompleteSkeptic about whether GPT-4.5 and GPT-5.5 had similar pretraining capabilities.",
+    "tweet_id": "2124679667231961593",
+    "date": "2026-11-23"
+  },
+  "ryancarson": {
+    "text": "Says developers who coded with LLMs for years must unlearn their old habits as models improve.",
+    "tweet_id": "2124706135097868324",
+    "date": "2026-11-23"
+  },
+  "thorstenball": {
+    "text": "Shares Benedict Evans on rethinking how you work with AI, including dropping pull requests.",
+    "tweet_id": "2124743669781594564",
+    "date": "2026-11-23"
+  },
+  "agrimsingh": {
+    "text": "Banter with @geoffreyhuntley about a new profile picture.",
+    "tweet_id": "2125084246297772145",
+    "date": "2026-11-24"
+  },
+  "ahmetb": {
+    "text": "Thread with @GeoffreyHuntley about Israeli law and same-sex marriage, prompted by a Grok exchange.",
+    "tweet_id": "2125137411839844563",
+    "date": "2026-11-24"
+  },
+  "andrewcurran_": {
+    "text": "Report that Anthropic presented a theoretical cryptanalysis result on lattice cryptography at a closed MIT workshop.",
+    "tweet_id": "2127127873802911864",
+    "date": "2026-11-30"
+  },
+  "ariesthecoder": {
+    "text": "Conversation with @geoffreyhuntley about government power and political ideology.",
+    "tweet_id": "2125110581112037574",
+    "date": "2026-11-24"
+  },
+  "benhylak": {
+    "text": "Conversation with @completeskeptic; reply was a shared link.",
+    "tweet_id": "2124992192175616239",
+    "date": "2026-11-23"
+  },
+  "dillon_mulroy": {
+    "text": "Conversation with @geoffreyhuntley about air travel (SFO to ORD flight).",
+    "tweet_id": "2127534813078749405",
+    "date": "2026-12-01"
+  },
+  "dusangran": {
+    "text": "Conversation with @mitchellh about access to the Rex/herdr Discord for invited users.",
+    "tweet_id": "2125716062666981744",
+    "date": "2026-11-25"
+  },
+  "ft": {
+    "text": "Conversation with @geoffreyhuntley, who says he cancelled his FT subscription.",
+    "tweet_id": "2124912720193393007",
+    "date": "2026-11-24"
+  },
+  "hanchunglee": {
+    "text": "Conversation with @dbreunig about Jensen Huang's return as Nvidia CEO.",
+    "tweet_id": "2124899357749280921",
+    "date": "2026-11-23"
+  },
+  "ivanleomk": {
+    "text": "Conversation with @geoffreyhuntley about meeting up; Geoffrey says he'll be back around the 9th.",
+    "tweet_id": "2126590145482908062",
+    "date": "2026-11-28"
+  },
+  "langchain": {
+    "text": "LangChain shares recorded talks from its TypeSafe AI meetup, incl. building agent harnesses with Jev.",
+    "tweet_id": "2125601610009334003",
+    "date": "2026-11-25"
+  },
+  "timsweeneyepic": {
+    "text": "Conversation with @mitsuhiko about a galactic algorithm outcome.",
+    "tweet_id": "2124909763331043774",
+    "date": "2026-11-23"
+  },
+  "charliermarsh": {
+    "text": "Conversation with @steipete about reducing memory when forking processes in Node-based tools.",
+    "tweet_id": "2125333328207413458",
+    "date": "2026-11-24"
+  },
+  "claudedevs": {
+    "text": "Claude artifacts can now be installed as Mac and Windows desktop apps, with connectors, notifications and menu bar items.",
+    "tweet_id": "2125315491522650299",
+    "date": "2026-11-24"
+  },
+  "dsp_": {
+    "text": "Conversation with @swyx, who wishes them a happy anniversary.",
+    "tweet_id": "2125280855061045621",
+    "date": "2026-11-25"
+  },
+  "katelyn_lesse": {
+    "text": "Conversation with @GeoffreyHuntley, a short agreement in a thread.",
+    "tweet_id": "2125627723062141393",
+    "date": "2026-11-25"
+  },
+  "mtslive": {
+    "text": "Clip of Morph founder Tejas Bhakta arguing AI may create more bullshit jobs rather than mass unemployment.",
+    "tweet_id": "2125367695730421863",
+    "date": "2026-11-25"
+  },
+  "nateberkopec": {
+    "text": "Conversation with @dbreunig about why AI alignment people read so much sci-fi.",
+    "tweet_id": "2125689395596669389",
+    "date": "2026-11-25"
+  },
+  "danshipper": {
+    "text": "Every raises a $17.5M Series A at a $110M valuation to make teams AI-native, led by IA Ventures.",
+    "tweet_id": "2125615579964833827",
+    "date": "2026-11-25"
+  },
+  "eugeneyan": {
+    "text": "Conversation with @dexhorthy, who replies with a link to Eugene Yan's post.",
+    "tweet_id": "2125682415205314965",
+    "date": "2026-11-25"
+  },
+  "itamar_mar": {
+    "text": "Conversation with @karpathy: his Civ-style US map side project ran on his regular Claude subscription.",
+    "tweet_id": "2125781121770414101",
+    "date": "2026-11-26"
+  },
+  "liambush20": {
+    "text": "Launch of Persistent Agent: an open source always-on Slack agent with goals, playbooks and personal tool connectors.",
+    "tweet_id": "2125656061516677509",
+    "date": "2026-11-25"
+  },
+  "rblalock": {
+    "text": "Conversation with @dexhorthy, a joking reply about Factory.",
+    "tweet_id": "2125693980000342190",
+    "date": "2026-11-26"
+  },
+  "ryolu_": {
+    "text": "Conversation with @GeoffreyHuntley, a light reply about kittens.",
+    "tweet_id": "2125626627182985331",
+    "date": "2026-11-25"
+  },
+  "jamesonzaballos": {
+    "text": "Meme about a 'little vibe coder' asked to present their multi-agent workflows at a family gathering.",
+    "tweet_id": "2124951903180079604",
+    "date": "2026-11-26"
+  },
+  "natolambert": {
+    "text": "Meme comparing LLM outputs in 2022 vs 2026.",
+    "tweet_id": "2126000323407806954",
+    "date": "2026-11-26"
+  },
+  "steve_yegge": {
+    "text": "Conversation with @swyx about Steve Yegge's AI Engineer talk and OpenAI's Astra.",
+    "tweet_id": "2126056111988244795",
+    "date": "2026-11-26"
+  },
+  "almonk": {
+    "text": "Conversation with @swyx about speaking at AI Engineer (CFP) about an upcoming launch.",
+    "tweet_id": "2126441888454730039",
+    "date": "2026-11-28"
+  },
+  "astuyve": {
+    "text": "Conversation with @GeoffreyHuntley about his foldable iPhone's inner screen failing.",
+    "tweet_id": "2126403688377856257",
+    "date": "2026-11-27"
+  },
+  "kenwheeler": {
+    "text": "Conversation with @dexhorthy, who replies with a short approving note.",
+    "tweet_id": "2126663980030530018",
+    "date": "2026-11-28"
+  },
+  "madisonkanna": {
+    "text": "Conversation with @geoffreyhuntley about visiting Sydney; he recommends ferries to Manly or Watsons Bay.",
+    "tweet_id": "2126789986536366424",
+    "date": "2026-11-28"
+  },
+  "michellechen": {
+    "text": "Conversation with @geoffreyhuntley and @swyx around Michelle's AI Engineer talk and Slack migration jokes.",
+    "tweet_id": "2126471787479503299",
+    "date": "2026-11-28"
+  },
+  "officiallogank": {
+    "text": "Conversation with @mckaywrigley, who congratulates Logan on well-deserved recognition for his work.",
+    "tweet_id": "2126746950045466641",
+    "date": "2026-11-28"
+  },
+  "wesbos": {
+    "text": "Conversation with @mitsuhiko about handheld vacuum cleaners.",
+    "tweet_id": "2126713973818950063",
+    "date": "2026-11-28"
+  },
+  "_cartermp": {
+    "text": "Conversation with @geoffreyhuntley about meeting up for lunch and beers.",
+    "tweet_id": "2127411182466470150",
+    "date": "2026-11-30"
+  },
+  "allietheicon": {
+    "text": "Conversation with @sydneyrunkle about breaking model-routing work into smaller, more focused questions.",
+    "tweet_id": "2127477649845174575",
+    "date": "2026-11-30"
+  },
+  "bebischof": {
+    "text": "Conversation with @hamelhusain about their busy schedule after recording an evals podcast together.",
+    "tweet_id": "2127537725888987289",
+    "date": "2026-11-30"
+  },
+  "grashalm_": {
+    "text": "Conversation with @mitchellh about which product category Rex fits in and shipping something concrete first.",
+    "tweet_id": "2127554745284063744",
+    "date": "2026-12-01"
+  },
+  "karlclement": {
+    "text": "Conversation with @hamelhusain about buying the \"Evals for AI Engineers\" book (Kindle vs PDF).",
+    "tweet_id": "2127441960374043126",
+    "date": "2026-12-01"
+  },
+  "nayshins": {
+    "text": "Conversation with @geoffreyhuntley, banter about a noisy flight.",
+    "tweet_id": "2127406410925498793",
+    "date": "2026-11-30"
+  },
+  "pamelafox": {
+    "text": "Conversation with @geoffreyhuntley about Sydney travel tips for NeurIPS (Taronga zoo, ferry).",
+    "tweet_id": "2127647175631081639",
+    "date": "2026-12-01"
+  },
+  "pepicrft": {
+    "text": "Conversation with @geoffreyhuntley about things to do in Ottawa.",
+    "tweet_id": "2127519853284134945",
+    "date": "2026-11-30"
+  },
+  "sama": {
+    "text": "The original Nov 2022 ChatGPT launch tweet, quoted for ChatGPT's 4th anniversary.",
+    "tweet_id": "1598038815599661056",
+    "date": "2026-12-01"
+  },
+  "theprimeagen": {
+    "text": "Conversation with @mitsuhiko about a debate where he jokes he'd take both sides.",
+    "tweet_id": "2127472470366015534",
+    "date": "2026-12-01"
+  }
 }

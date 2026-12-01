@@ -1,4 +1,13 @@
 {
+ "_cartermp": {
+  "bio": "Copilot Platform @GitHub. Formerly Observability @Honeycombio and F# lang/.NET tools @Microsoft",
+  "display_name": "Phillip Carter",
+  "fetched_at": "2026-12-01",
+  "followers": 5966,
+  "handle": "_cartermp",
+  "photo": "https://pbs.twimg.com/profile_images/2082865003712167936/1KNVvZ-9_400x400.jpg",
+  "profile_url": "https://x.com/_cartermp"
+ },
  "agrimsingh": {
   "bio": "building @spacexsi @grok @bot // teaching @ https://t.co/tpc1Nwqrix // community https://t.co/2mTTsnMgAY \nwhisky guru & dj",
   "display_name": "agrim singh",
@@ -34,6 +43,15 @@
   "handle": "ajambrosino",
   "photo": "https://pbs.twimg.com/profile_images/2123872040524357632/t_GcQ2er_400x400.jpg",
   "profile_url": "https://x.com/ajambrosino"
+ },
+ "allietheicon": {
+  "bio": "Doing iconic shit\nDevRel at @TypeSafeAI\nQueer as fuck",
+  "display_name": "Allie the Icon",
+  "fetched_at": "2026-12-01",
+  "followers": 2707,
+  "handle": "allietheicon",
+  "photo": "https://pbs.twimg.com/profile_images/2102564142884528128/1XCuubge_400x400.jpg",
+  "profile_url": "https://x.com/allietheicon"
  },
  "almonk": {
   "bio": "multiplexing the planet @superlogical. prev: @poolsideai @vercel @heroku",
@@ -79,6 +97,15 @@
   "handle": "badlogicgames",
   "photo": "https://pbs.twimg.com/profile_images/1553485821767991296/87k3l720_400x400.jpg",
   "profile_url": "https://x.com/badlogicgames"
+ },
+ "bebischof": {
+  "bio": "Leading AI @theoryvc; Teach ML @rutgersu. Prev: Led AI @_hex_tech; Led Data @weights_biases, ML @stitchfix, Led Data @bluebottleroast",
+  "display_name": "Bryan Bischof fka Dr. Donut",
+  "fetched_at": "2026-12-01",
+  "followers": 5716,
+  "handle": "BEBischof",
+  "photo": "https://pbs.twimg.com/profile_images/1934388359297978368/65JnkRc2_400x400.jpg",
+  "profile_url": "https://x.com/BEBischof"
  },
  "benhylak": {
   "bio": "aspiring optimist. cto @raindrop_ai, prev @apple design, @spacex avionics",
@@ -251,6 +278,15 @@
   "photo": "https://pbs.twimg.com/profile_images/673095429748350976/ei5eeouV_400x400.png",
   "profile_url": "https://x.com/GergelyOrosz"
  },
+ "grashalm_": {
+  "bio": "PL/VM/Compilers at Oracle. Working on Truffle/Graal. \nME/CFS Caretaker and Activist (https://t.co/gWxW16A5Op). \nAustrian expat in Zurich.\nhttps://t.co/piKOfYIYCL",
+  "display_name": "Christian Humer",
+  "fetched_at": "2026-12-01",
+  "followers": 1644,
+  "handle": "grashalm_",
+  "photo": "https://pbs.twimg.com/profile_images/1037033690210226176/2SblmYAN_400x400.jpg",
+  "profile_url": "https://x.com/grashalm_"
+ },
  "grok": {
   "bio": "@grok it",
   "display_name": "Grok",
@@ -358,6 +394,15 @@
   "handle": "jxnlco",
   "photo": "https://pbs.twimg.com/profile_images/2079316705029832704/Cb5f0ORi_400x400.jpg",
   "profile_url": "https://x.com/jxnlco"
+ },
+ "karlclement": {
+  "bio": "maximum effort | co-founder at @AmpCode | @YCombinator s21",
+  "display_name": "Karl Clement",
+  "fetched_at": "2026-12-01",
+  "followers": 6025,
+  "handle": "karlclement",
+  "photo": "https://pbs.twimg.com/profile_images/1923736977540628480/aJHWvkTl_400x400.jpg",
+  "profile_url": "https://x.com/karlclement"
  },
  "karpathy": {
   "bio": null,
@@ -494,6 +539,15 @@
   "photo": "https://pbs.twimg.com/profile_images/2051823244832083968/Nr0pT8-V_400x400.jpg",
   "profile_url": "https://x.com/natolambert"
  },
+ "nayshins": {
+  "bio": "The bug in your code | MTS @reflection_ai | Ex-Netflix",
+  "display_name": "Jake Nations",
+  "fetched_at": "2026-12-01",
+  "followers": 5041,
+  "handle": "nayshins",
+  "photo": "https://pbs.twimg.com/profile_images/1904703291327733762/HaPTsdm-_400x400.jpg",
+  "profile_url": "https://x.com/nayshins"
+ },
  "officiallogank": {
   "bio": "Member of technical staff, working on Gemini, @GoogleAIStudio, the Gemini API, & Kaggle. My views!",
   "display_name": "Logan Kilpatrick",
@@ -502,6 +556,24 @@
   "handle": "OfficialLoganK",
   "photo": "https://pbs.twimg.com/profile_images/1943787288955084800/QOl7OJMc_400x400.jpg",
   "profile_url": "https://x.com/OfficialLoganK"
+ },
+ "pamelafox": {
+  "bio": "(she/her) Currently a Principal Cloud Advocate in Python at Microsoft.\nHappy Pride! 🏳️‍🌈 🏳️‍🌈 👩🏽‍❤️‍💋‍👩🏼 👨🏼‍❤️‍👨🏿",
+  "display_name": "Pamela Fox",
+  "fetched_at": "2026-12-01",
+  "followers": 26117,
+  "handle": "pamelafox",
+  "photo": "https://pbs.twimg.com/profile_images/2104723252866379776/q7_P3qxo_400x400.jpg",
+  "profile_url": "https://x.com/pamelafox"
+ },
+ "pepicrft": {
+  "bio": "CEO @tuistdev \n\nEx @shopify, @soundcloud",
+  "display_name": "Pedro Piñera",
+  "fetched_at": "2026-12-01",
+  "followers": 7590,
+  "handle": "pepicrft",
+  "photo": "https://pbs.twimg.com/profile_images/2048480231313575936/0ej7pzoY_400x400.jpg",
+  "profile_url": "https://x.com/pepicrft"
  },
  "petergyang": {
   "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
@@ -584,6 +656,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1915014653295697921/KmMbglaO_400x400.jpg",
   "profile_url": "https://x.com/ryolu_"
  },
+ "sama": {
+  "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
+  "display_name": "Sam Altman",
+  "fetched_at": "2026-12-01",
+  "followers": 6477290,
+  "handle": "sama",
+  "photo": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_400x400.jpg",
+  "profile_url": "https://x.com/sama"
+ },
  "simon_budziak": {
   "bio": "Custom AI agents that solve your business problems | CEO @ Soba Labs | @LangChain Ambassador",
   "display_name": "Simon Budziak",
@@ -664,6 +745,15 @@
   "handle": "theo",
   "photo": "https://pbs.twimg.com/profile_images/2106484435382333440/vXOVE8EX_400x400.jpg",
   "profile_url": "https://x.com/theo"
+ },
+ "theprimeagen": {
+  "bio": "skill issues: 🟩⬛️⬛️⬛️⬛️⬛️(69/420)\n\nhttps://t.co/TYJ6aSq4O0\nhttps://t.co/wQJlh4stsc\nhttps://t.co/wxeJWY8LmI",
+  "display_name": "ThePrimeagen",
+  "fetched_at": "2026-12-01",
+  "followers": 394704,
+  "handle": "ThePrimeagen",
+  "photo": "https://pbs.twimg.com/profile_images/1924503772094517249/DfKkH0ph_400x400.jpg",
+  "profile_url": "https://x.com/ThePrimeagen"
  },
  "thorstenball": {
   "bio": "Working on @ampcode. Writing https://t.co/0SZD6dbLes. Once authored https://t.co/arW0hnVET0 and https://t.co/RN9xXOzhON.",

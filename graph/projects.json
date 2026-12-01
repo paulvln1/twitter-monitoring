@@ -1,45 +1,70 @@
 {
- "date": "2026-11-30",
- "projects": [
-  {
-   "title": "LangGraph to ChatGPT & Claude apps: your agent becomes a chat app",
-   "tag": "open source",
-   "tweet_url": "https://x.com/hwchase17/status/2127120859160846616",
-   "links": [],
-   "what": "Any agent built with LangGraph can now be published as an app usable directly inside ChatGPT and Claude. In short: instead of building a website for your agent, you plug it into the interface your colleagues already use.",
-   "how": "LangGraph is a framework (a code toolkit) for describing an agent as a graph of steps (call this tool, then check, then answer). The langgraph.json file is its config sheet. According to the tweet, you only add one line to it, with no frontend (visual interface) to write: the agent stays hosted on your side and ChatGPT/Claude just call it. The tweet is cut off about the underlying technology, so no further reliable details.",
-   "who": "For ops teams that have an internal agent (e.g. one that drafts due diligence notes) and want people to use it without switching tools. The last mile (getting people to adopt the agent) is often the real blocker in companies.",
-   "try": "LangGraph is open source; exact availability and pricing of the feature not stated in the tweet. Retweeted twice by Harrison Chase (LangChain CEO)."
-  },
-  {
-   "title": "\"Bob\": a founder who fired most engineers to vibe code",
-   "tag": "experience report",
-   "tweet_url": "https://x.com/mitsuhiko/status/2127108156601913700",
-   "links": [
+  "date": "2026-12-01",
+  "projects": [
     {
-     "label": "Article",
-     "url": "https://lucumr.pocoo.org/2026/11/28/bob/"
-    }
-   ],
-   "what": "A post by Armin Ronacher (creator of Flask, a highly respected developer) about \"Bob\", someone who laid off most of his engineers and now codes himself with agents, after more than a decade without coding.",
-   "how": "No technical details available (site could not be read). The tweet is the most liked of the day in the watchlist (283 likes), a sign the topic is debated.",
-   "who": "Very close to a non-engineer profile: someone replacing a team with vibe coding. Worth reading to see what works and what breaks when you push the model to the extreme.",
-   "try": "Free article. Site not reachable during the run, details limited."
-  },
-  {
-   "title": "Amp: SharePoint/Outlook integration and \"Sideviews\"",
-   "tag": "paid",
-   "tweet_url": "https://x.com/sqs/status/2127271840934752490",
-   "links": [
+      "title": "Claude Projects: an AI project lead that splits big jobs into parallel threads",
+      "tag": "paid",
+      "tweet_url": "https://x.com/claudeai/status/2127510153205608636",
+      "links": [
+        {
+          "label": "Site",
+          "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
+        }
+      ],
+      "what": "The redesigned Claude Projects is now in beta on Team and Enterprise plans. You open ONE conversation, hand it a big job (answering an RFP, migrating code) and Claude splits it into threads that run in parallel. Put simply: instead of an assistant you ask one question at a time, you get a project lead who hands the work to several assistants at once.",
+      "how": "A coordinator agent takes every request or fix you send, files it into its own thread (a sub-agent with its own task), and all threads move forward at the same time following the project's instructions. Anthropic's example: 'move this app off a deprecated library', with new bugs you report landing in the same conversation. Work keeps going after you close your laptop.",
+      "who": "For tasks too big for a single chat (dossiers, research, documents, code), e.g. a due diligence or an LP questionnaire where each section gets its own thread. Admins: on Team it turns on by default from December 9 unless an Owner picks 'Keep disabled'; on Enterprise it stays off until an Owner turns it on. Not available with HIPAA, zero data retention or via Bedrock. Enterprise can tag projects with cost codes.",
+      "try": "Beta, included in existing plans (prices unchanged), but a project uses plan limits faster than a normal chat."
+    },
     {
-     "label": "Site",
-     "url": "https://ampcode.com/news/macos-satellites"
+      "title": "LangChain's proactive agents: sales and dev agents that work unprompted",
+      "tag": "research",
+      "tweet_url": "https://x.com/sydneyrunkle/status/2127428456254423385",
+      "links": [
+        {
+          "label": "Site",
+          "url": "https://www.langchain.com/blog/what-weve-learned-building-proactive-agents"
+        }
+      ],
+      "what": "Sydney Runkle's (LangChain) talk and blog post on proactive agents: agents that run in the background toward a goal instead of waiting for your prompt. Put simply: the difference between an intern you must ask for everything and a colleague who only comes to you when they need your sign-off.",
+      "how": "The agent wakes up on 3 kinds of triggers: a real-world event (new email, new pull request), a schedule set by the developer (a nightly job), or a schedule it sets itself ('follow up on this thread tomorrow'). Two internal agents serve as examples: GTM Agent (sales: watches new leads and replies, sends a daily brief, drafts outbound emails) and Robin (dev: drafts and reviews every pull request). Over 70% of their runs come from schedules, not a human. Two key ingredients: memory (learned from 3 signals: your history at the start, your corrections, then the outcomes of its actions) and UX (only bother you for what matters, and make each review fast). To keep memory clean, many agents use 'dreaming': a scheduled job re-reads recent traces and updates memory before the next run.",
+      "who": "This is exactly the architecture of an ops/sales agent in a company. An agent's real cost is your attention: 'an agent that needs your attention every five minutes has given you a new job'. Metric to watch: the share of its check-ins you actually act on.",
+      "try": "Free talk on YouTube plus blog post. The agents run on LangChain's Managed Deep Agents (paid offering, price not given in the post)."
+    },
+    {
+      "title": "Sandstone: legal search that understands meaning, not just words",
+      "tag": "paid",
+      "tweet_url": "https://x.com/sandstonehq/status/2127449596708151686",
+      "links": [],
+      "what": "An AI tool for lawyers that searches across documents, matters and clauses. The problem: a lawyer searching for 'a cap on damages' will not find the clause 'aggregate liability shall not exceed the fees paid', because the words don't match.",
+      "how": "According to the tweet, instead of keyword search the system works 'one small question at a time': it breaks the search into sub-questions and uses context (matter, clause type) to find passages that mean the same thing in other words. That is the logic of semantic search (comparing meaning, not spelling).",
+      "who": "A very concrete business use case (legal ops, contract review, due diligence), like finding a clause across 40 shareholder agreements or term sheets. @CompleteSkeptic highlights legal as one of the most exciting use cases. Site not reachable, limited details.",
+      "try": "Commercial product, price not disclosed."
+    },
+    {
+      "title": "Factory engineering at Warp: measure your coding agents like a factory",
+      "tag": "research",
+      "tweet_url": "https://x.com/zachlloydtweets/status/2127417378174845123",
+      "links": [],
+      "what": "Zach Lloyd (Warp CEO) argues the next big problem is building your 'factory' of coding agents: a shared cloud system with guardrails and measurement, rather than everyone tinkering with agents on their own.",
+      "how": "Define the workflow in code, record what happens, evaluate the output (is the change good? what does each PR cost? which mistakes repeat?), benchmark every change and feed the lessons back. Concrete example: they compared 3 harnesses (the program around the model that handles tools, files and the action loop): Pi, Warp and Claude Code, all with the same model (Opus 5.5) and the same internal tasks. Result: Pi was most efficient, Warp most correct, and Claude Code was not on the Pareto frontier (beaten on both cost and quality by at least one other).",
+      "who": "Key lesson: the same model can give different results depending on the tool around it, and only a test on YOUR tasks tells you. Note that Warp is benchmarking its own product. Site not reachable, limited details.",
+      "try": "Nothing to install, it is an approach. Warp is a terminal with agents (free and paid tiers)."
+    },
+    {
+      "title": "Compound Engineering 3.40: a plugin that makes coding agents learn from every task",
+      "tag": "open source",
+      "tweet_url": "https://x.com/trevin/status/2127567739149836407",
+      "links": [
+        {
+          "label": "Repo",
+          "url": "https://github.com/EveryInc/compound-engineering-plugin"
+        }
+      ],
+      "what": "A plugin of 38 skills (instruction sheets the agent loads when needed) for Claude Code, Cursor, Codex and 11 other tools. It structures work as a loop: brainstorm, plan, build, review, then capture what was learned so the next task benefits.",
+      "how": "New in 3.40: /ce-debug fixes every place with the same root-cause mistake, not just the one reported; /ce-test-browser focuses its live checks on what your existing tests leave unproven; /ce-explain answers 'why does this look like this?' from commits and PRs; /ce-compound learnings cite functions by name instead of line numbers so they don't go stale; better Antigravity support.",
+      "who": "When you vibe code, the agent forgets everything between sessions. This plugin writes lessons into the repo so it doesn't repeat mistakes. /ce-explain is great for understanding code without being an engineer.",
+      "try": "MIT license, free. In Claude Code: /plugin marketplace add EveryInc/compound-engineering-plugin then /plugin install compound-engineering."
     }
-   ],
-   "what": "Amp is a coding agent (in short, a competitor to Claude Code / Cursor) by Sourcegraph. Its CEO shipped a SharePoint/Outlook integration (\"after my brother asked for it at Thanksgiving dinner\") and shows an interface concept, \"Sideviews\".",
-   "how": "The integration lets the agent access the company's Microsoft documents and emails, taking Amp beyond pure code into office work. On the infra side, Amp runs agents in \"orbs\" (dedicated cloud machines) that can be Macs, so iOS development \"just works\"; you can also connect your own Mac as a runner (the machine that does the work). Android is coming soon via KVM (a virtualization technology that can run the Android emulator).",
-   "who": "For Microsoft 365 companies that want an agent able to read their internal docs. Sideviews are described as an experiment.",
-   "try": "Paid product; pricing not read. Site not reachable during the run, details limited."
-  }
- ]
+  ]
 }
