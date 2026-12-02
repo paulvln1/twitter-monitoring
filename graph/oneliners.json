@@ -5,9 +5,9 @@
     "date": "2026-11-26"
   },
   "hammer_mt": {
-    "text": "Conversation with @dbreunig about the SF DSPy meetup at Figma on Dec 16.",
-    "tweet_id": "2125022740272795748",
-    "date": "2026-11-24"
+    "text": "Conversation with @dbreunig about the poor UX of chat projects, limited by file caps and outdated by MCP.",
+    "tweet_id": "2127859396302802955",
+    "date": "2026-12-01"
   },
   "sydneyrunkle": {
     "text": "Lessons learned building proactive agents that react to live events and schedule their own work; memory and UX are key.",
@@ -55,14 +55,14 @@
     "date": "2026-11-30"
   },
   "gergelyorosz": {
-    "text": "Conversation with @mitsuhiko about Cursor being renamed Grok Build.",
-    "tweet_id": "2127527270130847967",
-    "date": "2026-11-30"
+    "text": "Thread on engineers who still refuse to experiment with AI tools; @geoffreyhuntley finds the attitude concerning.",
+    "tweet_id": "2127893929638928815",
+    "date": "2026-12-02"
   },
   "grok": {
-    "text": "Conversation with @dexhorthy pointing out a Grok answer without citations.",
-    "tweet_id": "2124882153305469032",
-    "date": "2026-11-23"
+    "text": "Conversation with @dexhorthy about whether a human could type 10k lines of code in a weekend.",
+    "tweet_id": "2127843180720558342",
+    "date": "2026-12-01"
   },
   "zeeg": {
     "text": "Conversation with @dexhorthy, a light reply about coffee.",
@@ -120,9 +120,9 @@
     "date": "2026-11-23"
   },
   "ryancarson": {
-    "text": "Says developers who coded with LLMs for years must unlearn their old habits as models improve.",
-    "tweet_id": "2124706135097868324",
-    "date": "2026-11-23"
+    "text": "Conversation with @hamelhusain, short enthusiastic reply.",
+    "tweet_id": "2127821228149026966",
+    "date": "2026-12-02"
   },
   "thorstenball": {
     "text": "Shares Benedict Evans on rethinking how you work with AI, including dropping pull requests.",
@@ -275,9 +275,9 @@
     "date": "2026-11-27"
   },
   "kenwheeler": {
-    "text": "Conversation with @dexhorthy, who replies with a short approving note.",
-    "tweet_id": "2126663980030530018",
-    "date": "2026-11-28"
+    "text": "Conversation with @dexhorthy, banter reply.",
+    "tweet_id": "2127955798055620717",
+    "date": "2026-12-02"
   },
   "madisonkanna": {
     "text": "Conversation with @geoffreyhuntley about visiting Sydney; he recommends ferries to Manly or Watsons Bay.",
@@ -310,9 +310,9 @@
     "date": "2026-11-30"
   },
   "bebischof": {
-    "text": "Conversation with @hamelhusain about their busy schedule after recording an evals podcast together.",
-    "tweet_id": "2127537725888987289",
-    "date": "2026-11-30"
+    "text": "Conversation with @hamelhusain about inviting benchmark auditor Florian to a future conference.",
+    "tweet_id": "2127927001332007156",
+    "date": "2026-12-02"
   },
   "grashalm_": {
     "text": "Conversation with @mitchellh about which product category Rex fits in and shipping something concrete first.",
@@ -348,5 +348,15 @@
     "text": "Conversation with @mitsuhiko about a debate where he jokes he'd take both sides.",
     "tweet_id": "2127472470366015534",
     "date": "2026-12-01"
+  },
+  "kentonvarda": {
+    "text": "Conversation with @steipete about code mode for agents; Codex moved to code mode around May.",
+    "tweet_id": "2127800394860347843",
+    "date": "2026-12-01"
+  },
+  "seldo": {
+    "text": "Conversation with @geoffreyhuntley about legacy systems like AS/400 that are still in use.",
+    "tweet_id": "2127989683087110639",
+    "date": "2026-12-02"
   }
 }

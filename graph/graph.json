@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "edges": [
   {
    "source": "hamelhusain",
@@ -244,7 +244,7 @@
    "types": [
     "reply"
    ],
-   "weight": 6
+   "weight": 8
   },
   {
    "source": "dbreunig",
@@ -539,6 +539,14 @@
    "weight": 2
   },
   {
+   "source": "geoffreyhuntley",
+   "target": "gergelyorosz",
+   "types": [
+    "reply"
+   ],
+   "weight": 2
+  },
+  {
    "source": "mitsuhiko",
    "target": "grashalm_",
    "types": [
@@ -561,7 +569,7 @@
     "quote",
     "reply"
    ],
-   "weight": 6
+   "weight": 7
   },
   {
    "source": "geoffreyhuntley",
@@ -587,7 +595,7 @@
     "reply",
     "rt"
    ],
-   "weight": 3
+   "weight": 4
   },
   {
    "source": "completeskeptic",
@@ -768,6 +776,22 @@
    "weight": 1
   },
   {
+   "source": "swyx",
+   "target": "kentonvarda",
+   "types": [
+    "reply"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "steipete",
+   "target": "kentonvarda",
+   "types": [
+    "reply"
+   ],
+   "weight": 1
+  },
+  {
    "source": "geoffreyhuntley",
    "target": "kenwheeler",
    "types": [
@@ -781,7 +805,7 @@
    "types": [
     "reply"
    ],
-   "weight": 1
+   "weight": 2
   },
   {
    "source": "hwchase17",
@@ -1100,9 +1124,10 @@
    "source": "kieranklaassen",
    "target": "ryancarson",
    "types": [
+    "reply",
     "rt"
    ],
-   "weight": 1
+   "weight": 2
   },
   {
    "source": "swyx",
@@ -1117,6 +1142,14 @@
    "target": "ryancarson",
    "types": [
     "quote"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "hamelhusain",
+   "target": "ryancarson",
+   "types": [
+    "reply"
    ],
    "weight": 1
   },
@@ -1157,6 +1190,22 @@
    "target": "sama",
    "types": [
     "quote"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "geoffreyhuntley",
+   "target": "seldo",
+   "types": [
+    "reply"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "dexhorthy",
+   "target": "seldo",
+   "types": [
+    "reply"
    ],
    "weight": 1
   },
@@ -1410,7 +1459,7 @@
    "weight": 1
   }
  ],
- "generated_at": "2026-12-01T07:10:16+00:00",
+ "generated_at": "2026-12-02T07:09:14+00:00",
  "nodes": [
   {
    "bio": "@LangChain\n\nAlways hiring: https://t.co/D5Ut3loFO7",
@@ -1943,19 +1992,19 @@
    "followers": 5716,
    "handle": "BEBischof",
    "id": "bebischof",
-   "interactions": 7,
+   "interactions": 9,
    "kind": "candidate",
    "latest": {
     "by": [
      "hamelhusain"
     ],
-    "date": "2026-11-30",
-    "tweet_url": "https://x.com/bebischof/status/2127537725888987289",
+    "date": "2026-12-02",
+    "tweet_url": "https://x.com/bebischof/status/2127927001332007156",
     "types": [
      "reply"
     ]
    },
-   "oneliner": "Conversation with @hamelhusain about their busy schedule after recording an evals podcast together.",
+   "oneliner": "Conversation with @hamelhusain about inviting benchmark auditor Florian to a future conference.",
    "photo": "https://pbs.twimg.com/profile_images/1934388359297978368/65JnkRc2_400x400.jpg",
    "profile_url": "https://x.com/BEBischof",
    "relayed_by": [
@@ -1963,7 +2012,7 @@
     "hamelhusain"
    ],
    "since": "2026-11-30",
-   "tweets": 7
+   "tweets": 9
   },
   {
    "bio": "aspiring optimist. cto @raindrop_ai, prev @apple design, @spacex avionics",
@@ -2342,29 +2391,30 @@
    "followers": 369138,
    "handle": "GergelyOrosz",
    "id": "gergelyorosz",
-   "interactions": 6,
+   "interactions": 8,
    "kind": "candidate",
    "latest": {
     "by": [
-     "mitsuhiko"
+     "geoffreyhuntley"
     ],
-    "date": "2026-11-30",
-    "tweet_url": "https://x.com/gergelyorosz/status/2127527270130847967",
+    "date": "2026-12-02",
+    "tweet_url": "https://x.com/gergelyorosz/status/2127893929638928815",
     "types": [
      "reply"
     ]
    },
-   "oneliner": "Conversation with @mitsuhiko about Cursor being renamed Grok Build.",
+   "oneliner": "Thread on engineers who still refuse to experiment with AI tools; @geoffreyhuntley finds the attitude concerning.",
    "photo": "https://pbs.twimg.com/profile_images/673095429748350976/ei5eeouV_400x400.png",
    "profile_url": "https://x.com/GergelyOrosz",
    "relayed_by": [
     "dexhorthy",
+    "geoffreyhuntley",
     "mitsuhiko",
     "steipete",
     "swyx"
    ],
    "since": "2026-11-19",
-   "tweets": 6
+   "tweets": 8
   },
   {
    "bio": "PL/VM/Compilers at Oracle. Working on Truffle/Graal. \nME/CFS Caretaker and Activist (https://t.co/gWxW16A5Op). \nAustrian expat in Zurich.\nhttps://t.co/piKOfYIYCL",
@@ -2400,19 +2450,19 @@
    "followers": 9427312,
    "handle": "grok",
    "id": "grok",
-   "interactions": 7,
+   "interactions": 8,
    "kind": "candidate",
    "latest": {
     "by": [
      "dexhorthy"
     ],
-    "date": "2026-11-23",
-    "tweet_url": "https://x.com/grok/status/2124882153305469032",
+    "date": "2026-12-01",
+    "tweet_url": "https://x.com/grok/status/2127843180720558342",
     "types": [
      "reply"
     ]
    },
-   "oneliner": "Conversation with @dexhorthy pointing out a Grok answer without citations.",
+   "oneliner": "Conversation with @dexhorthy about whether a human could type 10k lines of code in a weekend.",
    "photo": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_400x400.jpg",
    "profile_url": "https://x.com/grok",
    "relayed_by": [
@@ -2420,7 +2470,7 @@
     "geoffreyhuntley"
    ],
    "since": "2026-11-19",
-   "tweets": 5
+   "tweets": 6
   },
   {
    "bio": "🧪 Head of Evals @Every\n📕 2x O'Reilly author: Prompt Engineering / DSPy\n🎓 400k students on AI Udemy course\n🤖 AI engineer since 2020\n📈 Built 50 person agency",
@@ -2428,19 +2478,19 @@
    "followers": 13165,
    "handle": "hammer_mt",
    "id": "hammer_mt",
-   "interactions": 12,
+   "interactions": 13,
    "kind": "candidate",
    "latest": {
     "by": [
      "dbreunig"
     ],
-    "date": "2026-11-24",
-    "tweet_url": "https://x.com/hammer_mt/status/2125022740272795748",
+    "date": "2026-12-01",
+    "tweet_url": "https://x.com/hammer_mt/status/2127859396302802955",
     "types": [
      "reply"
     ]
    },
-   "oneliner": "Conversation with @dbreunig about the SF DSPy meetup at Figma on Dec 16.",
+   "oneliner": "Conversation with @dbreunig about the poor UX of chat projects, limited by file caps and outdated by MCP.",
    "photo": "https://pbs.twimg.com/profile_images/2045274630408359936/_Q6ixnwR_400x400.jpg",
    "profile_url": "https://x.com/hammer_mt",
    "relayed_by": [
@@ -2450,7 +2500,7 @@
     "kieranklaassen"
    ],
    "since": "2026-11-17",
-   "tweets": 11
+   "tweets": 12
   },
   {
    "bio": "organic home farmer.",
@@ -2707,24 +2757,52 @@
    "tweets": 3
   },
   {
+   "bio": "Tech lead for @Cloudflare Workers, https://t.co/bFUDCZ7BUc, https://t.co/Hjf1slmJqs, https://t.co/oIKxYZA4LW. Married to @qiqing.",
+   "display_name": "Kenton Varda",
+   "followers": 23510,
+   "handle": "KentonVarda",
+   "id": "kentonvarda",
+   "interactions": 2,
+   "kind": "candidate",
+   "latest": {
+    "by": [
+     "steipete"
+    ],
+    "date": "2026-12-01",
+    "tweet_url": "https://x.com/kentonvarda/status/2127800394860347843",
+    "types": [
+     "reply"
+    ]
+   },
+   "oneliner": "Conversation with @steipete about code mode for agents; Codex moved to code mode around May.",
+   "photo": "https://pbs.twimg.com/profile_images/1165386800191303680/MIYOrXsN_400x400.jpg",
+   "profile_url": "https://x.com/KentonVarda",
+   "relayed_by": [
+    "steipete",
+    "swyx"
+   ],
+   "since": "2026-12-01",
+   "tweets": 2
+  },
+  {
    "bio": "founder @ WheelerDefense, practically irresistible. violently suburban. sealand nobleman. forklift certified. user @openai @meta @netflix",
    "display_name": "patagucci perf papi",
    "followers": 74189,
    "handle": "kenwheeler",
    "id": "kenwheeler",
-   "interactions": 2,
+   "interactions": 3,
    "kind": "candidate",
    "latest": {
     "by": [
      "dexhorthy"
     ],
-    "date": "2026-11-28",
-    "tweet_url": "https://x.com/kenwheeler/status/2126663980030530018",
+    "date": "2026-12-02",
+    "tweet_url": "https://x.com/kenwheeler/status/2127955798055620717",
     "types": [
      "reply"
     ]
    },
-   "oneliner": "Conversation with @dexhorthy, who replies with a short approving note.",
+   "oneliner": "Conversation with @dexhorthy, banter reply.",
    "photo": "https://pbs.twimg.com/profile_images/2081351355436847104/zThUzUQM_400x400.jpg",
    "profile_url": "https://x.com/kenwheeler",
    "relayed_by": [
@@ -2732,7 +2810,7 @@
     "geoffreyhuntley"
    ],
    "since": "2026-11-28",
-   "tweets": 2
+   "tweets": 3
   },
   {
    "bio": "Own your intelligence.\n\nMakers of LangSmith, @LangChain_OSS, and @LangChain_JS.",
@@ -3223,28 +3301,29 @@
    "followers": 187278,
    "handle": "ryancarson",
    "id": "ryancarson",
-   "interactions": 3,
+   "interactions": 5,
    "kind": "candidate",
    "latest": {
     "by": [
-     "dexhorthy"
+     "hamelhusain"
     ],
-    "date": "2026-11-23",
-    "tweet_url": "https://x.com/ryancarson/status/2124706135097868324",
+    "date": "2026-12-02",
+    "tweet_url": "https://x.com/ryancarson/status/2127821228149026966",
     "types": [
-     "quote"
+     "reply"
     ]
    },
-   "oneliner": "Says developers who coded with LLMs for years must unlearn their old habits as models improve.",
+   "oneliner": "Conversation with @hamelhusain, short enthusiastic reply.",
    "photo": "https://pbs.twimg.com/profile_images/2111981537365196800/k2HE9uOo_400x400.jpg",
    "profile_url": "https://x.com/ryancarson",
    "relayed_by": [
     "dexhorthy",
+    "hamelhusain",
     "kieranklaassen",
     "swyx"
    ],
    "since": "2026-11-12",
-   "tweets": 3
+   "tweets": 5
   },
   {
    "bio": "Designed @Cursor_ai, @NotionHQ, @Stripe, built startups. I make a world where anyone can make software. Aspiring k-pop idol.",
@@ -3302,6 +3381,34 @@
     "swyx"
    ],
    "since": "2026-11-30",
+   "tweets": 2
+  },
+  {
+   "bio": "Head of DevRel at @Kaggle, part of @GoogleDeepMind. Previously: co-founded @npmjs. Also at @seldo.com on BlueSky.",
+   "display_name": "Laurie Voss",
+   "followers": 42220,
+   "handle": "seldo",
+   "id": "seldo",
+   "interactions": 2,
+   "kind": "candidate",
+   "latest": {
+    "by": [
+     "geoffreyhuntley"
+    ],
+    "date": "2026-12-02",
+    "tweet_url": "https://x.com/seldo/status/2127989683087110639",
+    "types": [
+     "reply"
+    ]
+   },
+   "oneliner": "Conversation with @geoffreyhuntley about legacy systems like AS/400 that are still in use.",
+   "photo": "https://pbs.twimg.com/profile_images/1542314254404968450/uhyBAb1e_400x400.jpg",
+   "profile_url": "https://x.com/seldo",
+   "relayed_by": [
+    "dexhorthy",
+    "geoffreyhuntley"
+   ],
+   "since": "2026-12-02",
    "tweets": 2
   },
   {
@@ -3596,95 +3703,79 @@
   }
  ],
  "projects": {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "items": [
    {
     "accounts": [
-     "claudeai"
-    ],
-    "author": "claudeai",
-    "how": "A coordinator agent takes every request or fix you send, files it into its own thread (a sub-agent with its own task), and all threads move forward at the same time following the project's instructions. Anthropic's example: 'move this app off a deprecated library', with new bugs you report landing in the same conversation. Work keeps going after you close your laptop.",
-    "links": [
-     {
-      "label": "Site",
-      "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
-     }
-    ],
-    "tag": "paid",
-    "title": "Claude Projects: an AI project lead that splits big jobs into parallel threads",
-    "try": "Beta, included in existing plans (prices unchanged), but a project uses plan limits faster than a normal chat.",
-    "tweet_url": "https://x.com/claudeai/status/2127510153205608636",
-    "what": "The redesigned Claude Projects is now in beta on Team and Enterprise plans. You open ONE conversation, hand it a big job (answering an RFP, migrating code) and Claude splits it into threads that run in parallel. Put simply: instead of an assistant you ask one question at a time, you get a project lead who hands the work to several assistants at once.",
-    "who": "For tasks too big for a single chat (dossiers, research, documents, code), e.g. a due diligence or an LP questionnaire where each section gets its own thread. Admins: on Team it turns on by default from December 9 unless an Owner picks 'Keep disabled'; on Enterprise it stays off until an Owner turns it on. Not available with HIPAA, zero data retention or via Bedrock. Enterprise can tag projects with cost codes."
-   },
-   {
-    "accounts": [
-     "sydneyrunkle",
-     "aidotengineer"
-    ],
-    "author": "sydneyrunkle",
-    "how": "The agent wakes up on 3 kinds of triggers: a real-world event (new email, new pull request), a schedule set by the developer (a nightly job), or a schedule it sets itself ('follow up on this thread tomorrow'). Two internal agents serve as examples: GTM Agent (sales: watches new leads and replies, sends a daily brief, drafts outbound emails) and Robin (dev: drafts and reviews every pull request). Over 70% of their runs come from schedules, not a human. Two key ingredients: memory (learned from 3 signals: your history at the start, your corrections, then the outcomes of its actions) and UX (only bother you for what matters, and make each review fast). To keep memory clean, many agents use 'dr…",
-    "links": [
-     {
-      "label": "Site",
-      "url": "https://www.langchain.com/blog/what-weve-learned-building-proactive-agents"
-     }
-    ],
-    "tag": "research",
-    "title": "LangChain's proactive agents: sales and dev agents that work unprompted",
-    "try": "Free talk on YouTube plus blog post. The agents run on LangChain's Managed Deep Agents (paid offering, price not given in the post).",
-    "tweet_url": "https://x.com/sydneyrunkle/status/2127428456254423385",
-    "what": "Sydney Runkle's (LangChain) talk and blog post on proactive agents: agents that run in the background toward a goal instead of waiting for your prompt. Put simply: the difference between an intern you must ask for everything and a colleague who only comes to you when they need your sign-off.",
-    "who": "This is exactly the architecture of an ops/sales agent in a company. An agent's real cost is your attention: 'an agent that needs your attention every five minutes has given you a new job'. Metric to watch: the share of its check-ins you actually act on."
-   },
-   {
-    "accounts": [
-     "sandstonehq",
-     "completeskeptic"
-    ],
-    "author": "sandstonehq",
-    "how": "According to the tweet, instead of keyword search the system works 'one small question at a time': it breaks the search into sub-questions and uses context (matter, clause type) to find passages that mean the same thing in other words. That is the logic of semantic search (comparing meaning, not spelling).",
-    "links": [],
-    "tag": "paid",
-    "title": "Sandstone: legal search that understands meaning, not just words",
-    "try": "Commercial product, price not disclosed.",
-    "tweet_url": "https://x.com/sandstonehq/status/2127449596708151686",
-    "what": "An AI tool for lawyers that searches across documents, matters and clauses. The problem: a lawyer searching for 'a cap on damages' will not find the clause 'aggregate liability shall not exceed the fees paid', because the words don't match.",
-    "who": "A very concrete business use case (legal ops, contract review, due diligence), like finding a clause across 40 shareholder agreements or term sheets. @CompleteSkeptic highlights legal as one of the most exciting use cases. Site not reachable, limited details."
-   },
-   {
-    "accounts": [
-     "zachlloydtweets"
+     "zachlloydtweets",
+     "warpdotdev"
     ],
     "author": "zachlloydtweets",
-    "how": "Define the workflow in code, record what happens, evaluate the output (is the change good? what does each PR cost? which mistakes repeat?), benchmark every change and feed the lessons back. Concrete example: they compared 3 harnesses (the program around the model that handles tools, files and the action loop): Pi, Warp and Claude Code, all with the same model (Opus 5.5) and the same internal tasks. Result: Pi was most efficient, Warp most correct, and Claude Code was not on the Pareto frontier (beaten on both cost and quality by at least one other).",
+    "how": "You declare stages (e.g. spec, code, review, deploy), transitions (when work moves from one stage to the next) and human gates (points where a human must approve before the agent continues). Warp shows it all as a live diagram. It is not a rigid if-this-then-that graph: agents pick their own path within the frame. Because the flow is clearly defined, you can change the graph, benchmark agent performance and iterate; self-improvement flows are built in.",
     "links": [],
-    "tag": "research",
-    "title": "Factory engineering at Warp: measure your coding agents like a factory",
-    "try": "Nothing to install, it is an approach. Warp is a terminal with agents (free and paid tiers).",
-    "tweet_url": "https://x.com/zachlloydtweets/status/2127417378174845123",
-    "what": "Zach Lloyd (Warp CEO) argues the next big problem is building your 'factory' of coding agents: a shared cloud system with guardrails and measurement, rather than everyone tinkering with agents on their own.",
-    "who": "Key lesson: the same model can give different results depending on the tool around it, and only a test on YOUR tasks tells you. Note that Warp is benchmarking its own product. Site not reachable, limited details."
+    "tag": "open source",
+    "title": "Factory Blueprints (Warp): the blueprint for your agent software factory",
+    "try": "Announced yesterday by Warp, presented as an open code format. Price and license not stated in the tweets. Site not reachable, limited details.",
+    "tweet_url": "https://x.com/zachlloydtweets/status/2127825872203718828",
+    "what": "An as-code format (a versioned text file, like code) to describe how work flows between agents and humans on a team. In short, a process chart that agents actually follow, instead of a pile of scattered Markdown prompts.",
+    "who": "Zach Lloyd (Warp CEO) says teams building software factories (setups where agents produce code on a line) out of prompt and skill files find them impossible to maintain and measure. It answers the question of how to organize several agents for real company work: who does what, when a human approves, and how you know it works. Transferable to ops processes."
    },
    {
     "accounts": [
-     "trevin",
-     "kieranklaassen"
+     "dbreunig"
     ],
-    "author": "trevin",
-    "how": "New in 3.40: /ce-debug fixes every place with the same root-cause mistake, not just the one reported; /ce-test-browser focuses its live checks on what your existing tests leave unproven; /ce-explain answers 'why does this look like this?' from commits and PRs; /ce-compound learnings cite functions by name instead of line numbers so they don't go stale; better Antigravity support.",
+    "author": "dbreunig",
+    "how": "1) It runs your program on examples and scores the results. 2) A reflection LLM reviews the errors and suggests extra yes/no side questions (e.g. does the review name a specific rewards program? does it tell a sequence of events?). 3) The decision model answers them; the tool measures which ones really help and drops the rest. 4) A small regression (a statistical formula weighting each answer) combines everything into the final decision. GEPA (an evolutionary prompt optimization algorithm) repeats the loop. Key trick: the model reads the input once and answers all questions on it, so 11 questions cost about 2x one.",
     "links": [
      {
       "label": "Repo",
-      "url": "https://github.com/EveryInc/compound-engineering-plugin"
+      "url": "https://github.com/cmpnd-ai/dspy-side-questions"
+     },
+     {
+      "label": "Site",
+      "url": "https://www.cmpnd.ai/blog/optimizing-decision-models-side-questions.html"
      }
     ],
     "tag": "open source",
-    "title": "Compound Engineering 3.40: a plugin that makes coding agents learn from every task",
-    "try": "MIT license, free. In Claude Code: /plugin marketplace add EveryInc/compound-engineering-plugin then /plugin install compound-engineering.",
-    "tweet_url": "https://x.com/trevin/status/2127567739149836407",
-    "what": "A plugin of 38 skills (instruction sheets the agent loads when needed) for Claude Code, Cursor, Codex and 11 other tools. It structures work as a loop: brainstorm, plan, build, review, then capture what was learned so the next task benefits.",
-    "who": "When you vibe code, the agent forgets everything between sessions. This plugin writes lessons into the repo so it doesn't repeat mistakes. /ce-explain is great for understanding code without being an engineer."
+    "title": "SideQuestions: improve a decision AI by asking more questions",
+    "try": "Installable today, public repo with setups to reproduce the benchmarks. Works with Jev (typesafe.ai's decision model). DSPy meetup in SF on December 16.",
+    "tweet_url": "https://x.com/dbreunig/status/2127796615297613967",
+    "what": "A DSPy optimizer (a tool that automatically improves an AI program from examples) built for decision models: small fast models that answer yes/no, one of N choices or a score instead of writing text. In short: instead of only asking whether a hotel review is fake, it automatically adds useful sub-questions and combines the answers.",
+    "who": "Large-scale classification in companies (support ticket triage, fraud detection, lead qualification, deal screening). Reported results: +26 accuracy points on average (up to +49), about 6 ms extra latency, $0.02 per 1,000 calls."
+   },
+   {
+    "accounts": [
+     "sqs",
+     "jamiehalvorson"
+    ],
+    "author": "sqs",
+    "how": "Each task is a thread (a conversation with the agent, with its history and actions). Instead of living on one person's laptop, it runs in the cloud and is shared: a colleague can jump in, correct course and continue. One user even ships apps from a Tesla via Amp deployed in the cloud.",
+    "links": [],
+    "tag": "paid",
+    "title": "Amp multiplayer: several humans in the same agent thread",
+    "try": "Commercial product (usage billing, email alerts at 85% of budget). Available.",
+    "tweet_url": "https://x.com/sqs/status/2127803438075678951",
+    "what": "Amp (a coding agent) lets the whole team join a colleague's conversation with the agent, like a shared Google Doc but for an agent session. It can also be driven from Slack.",
+    "who": "A customer says that after a few weeks doing almost all PRs with Amp, they cannot go back to single player. For an ops team, it is the agent-as-shared-colleague model rather than a personal tool."
+   },
+   {
+    "accounts": [
+     "kieranklaassen"
+    ],
+    "author": "kieranklaassen",
+    "how": "Still a draft; the author is asking for feedback. Site not reachable, limited details.",
+    "links": [
+     {
+      "label": "Site",
+      "url": "https://frontier.every.to/experiments/agents-welcome"
+     }
+    ],
+    "tag": "open source",
+    "title": "Agents welcome (Every): properly onboarding an agent into a repo",
+    "try": "Early experiment.",
+    "tweet_url": "https://x.com/kieranklaassen/status/2127834560633483531",
+    "what": "An experiment by Kieran Klaassen (Every) to standardize how an agent discovers a repo when it arrives, to be added to their Compound Engineering method.",
+    "who": "Skip unless curious."
    }
   ]
  },

@@ -422,6 +422,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1948503623769751556/U1BBp88H_400x400.jpg",
   "profile_url": "https://x.com/katelyn_lesse"
  },
+ "kentonvarda": {
+  "bio": "Tech lead for @Cloudflare Workers, https://t.co/bFUDCZ7BUc, https://t.co/Hjf1slmJqs, https://t.co/oIKxYZA4LW. Married to @qiqing.",
+  "display_name": "Kenton Varda",
+  "fetched_at": "2026-12-02",
+  "followers": 23510,
+  "handle": "KentonVarda",
+  "photo": "https://pbs.twimg.com/profile_images/1165386800191303680/MIYOrXsN_400x400.jpg",
+  "profile_url": "https://x.com/KentonVarda"
+ },
  "kenwheeler": {
   "bio": "founder @ WheelerDefense, practically irresistible. violently suburban. sealand nobleman. forklift certified. user @openai @meta @netflix",
   "display_name": "patagucci perf papi",
@@ -664,6 +673,15 @@
   "handle": "sama",
   "photo": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_400x400.jpg",
   "profile_url": "https://x.com/sama"
+ },
+ "seldo": {
+  "bio": "Head of DevRel at @Kaggle, part of @GoogleDeepMind. Previously: co-founded @npmjs. Also at @seldo.com on BlueSky.",
+  "display_name": "Laurie Voss",
+  "fetched_at": "2026-12-02",
+  "followers": 42220,
+  "handle": "seldo",
+  "photo": "https://pbs.twimg.com/profile_images/1542314254404968450/uhyBAb1e_400x400.jpg",
+  "profile_url": "https://x.com/seldo"
  },
  "simon_budziak": {
   "bio": "Custom AI agents that solve your business problems | CEO @ Soba Labs | @LangChain Ambassador",
