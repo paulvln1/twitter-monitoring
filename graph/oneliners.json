@@ -30,8 +30,8 @@
   "date": "2026-11-18"
  },
  "poteto": {
-  "text": "Conversation with @kieranklaassen reacting to a project shared with @thsottiaux.",
-  "tweet_id": "2128278191341203879",
+  "text": "Argues unstructured text in a codebase is a liability for agents; run evals and prefer clear code.",
+  "tweet_id": "2128593148456898836",
   "date": "2026-12-03"
  },
  "simonw": {
@@ -40,9 +40,9 @@
   "date": "2026-12-02"
  },
  "tenderlove": {
-  "text": "Ruby 4.0.10 released with a critical security fix; update immediately.",
-  "tweet_id": "2123204646449934352",
-  "date": "2026-11-19"
+  "text": "Praise for Rex, Mitchell Hashimoto's new remote-terminal product.",
+  "tweet_id": "2128592288276431144",
+  "date": "2026-12-03"
  },
  "trq212": {
   "text": "Conversation with @jxnlco after trq212 joined OpenAI.",
@@ -130,8 +130,8 @@
   "date": "2026-11-23"
  },
  "agrimsingh": {
-  "text": "Conversation with @jxnlco about speakers and audio setup.",
-  "tweet_id": "2128353899367346277",
+  "text": "Conversation with @jxnlco, who asked for a link to a shared resource.",
+  "tweet_id": "2128490950225993817",
   "date": "2026-12-03"
  },
  "ahmetb": {
@@ -170,9 +170,9 @@
   "date": "2026-11-24"
  },
  "hanchunglee": {
-  "text": "Conversation with @dbreunig about Jensen Huang's return as Nvidia CEO.",
-  "tweet_id": "2124899357749280921",
-  "date": "2026-11-23"
+  "text": "Conversation with @hamelhusain about @xeophon's benchmark auditing work.",
+  "tweet_id": "2128389906376614316",
+  "date": "2026-12-03"
  },
  "ivanleomk": {
   "text": "Conversation with @geoffreyhuntley about meeting up; Geoffrey says he'll be back around the 9th.",
@@ -180,9 +180,9 @@
   "date": "2026-11-28"
  },
  "langchain": {
-  "text": "LangChain shares recorded talks from its TypeSafe AI meetup, incl. building agent harnesses with Jev.",
-  "tweet_id": "2125601610009334003",
-  "date": "2026-11-25"
+  "text": "Launch of Goals in LangSmith Engine: set a goal and metric, get targeted agent improvement recommendations.",
+  "tweet_id": "2128555066651000864",
+  "date": "2026-12-03"
  },
  "timsweeneyepic": {
   "text": "Conversation with @mitsuhiko about a galactic algorithm outcome.",
@@ -215,9 +215,9 @@
   "date": "2026-11-25"
  },
  "nateberkopec": {
-  "text": "Conversation with @dbreunig about why AI alignment people read so much sci-fi.",
-  "tweet_id": "2125689395596669389",
-  "date": "2026-11-25"
+  "text": "Remark that even Greg Brockman still runs agents on his laptop: 'we are so early'.",
+  "tweet_id": "2128451773706993816",
+  "date": "2026-12-03"
  },
  "danshipper": {
   "text": "Every raises a $17.5M Series A at a $110M valuation to make teams AI-native, led by IA Ventures.",
@@ -305,14 +305,14 @@
   "date": "2026-11-30"
  },
  "allietheicon": {
-  "text": "Conversation with @sydneyrunkle about breaking model-routing work into smaller, more focused questions.",
-  "tweet_id": "2127477649845174575",
-  "date": "2026-11-30"
+  "text": "Interest in a framework for decision decomposition when designing agent-powered software.",
+  "tweet_id": "2128562658454667737",
+  "date": "2026-12-03"
  },
  "bebischof": {
-  "text": "Teaser for next Friday's data agent hackathon, judged by Hamel Husain and Shreya Shankar.",
-  "tweet_id": "2128215325712003581",
-  "date": "2026-12-02"
+  "text": "Conversation with @HamelHusain around benchmark audits and an upcoming hackathon.",
+  "tweet_id": "2128565287670993055",
+  "date": "2026-12-03"
  },
  "grashalm_": {
   "text": "Conversation with @mitchellh about which product category Rex fits in and shipping something concrete first.",
@@ -325,9 +325,9 @@
   "date": "2026-12-01"
  },
  "nayshins": {
-  "text": "Conversation with @geoffreyhuntley, banter about a noisy flight.",
-  "tweet_id": "2127406410925498793",
-  "date": "2026-11-30"
+  "text": "Conversation with @geoffreyhuntley about London.",
+  "tweet_id": "2128685538257535180",
+  "date": "2026-12-04"
  },
  "pamelafox": {
   "text": "Conversation with @geoffreyhuntley about Sydney travel tips for NeurIPS (Taronga zoo, ferry).",
@@ -360,8 +360,8 @@
   "date": "2026-12-02"
  },
  "_swanson": {
-  "text": "Conversation with @kieranklaassen about a tool-agnostic contract for agent workflows.",
-  "tweet_id": "2128294389453820159",
+  "text": "Conversation with @kieranklaassen about making an evaluation format verifiable.",
+  "tweet_id": "2128297099615760889",
   "date": "2026-12-03"
  },
  "build": {
@@ -408,5 +408,40 @@
   "text": "Conversation with @sqs, congratulations on a shared milestone.",
   "tweet_id": "2128198122023305687",
   "date": "2026-12-02"
+ },
+ "abyssroku": {
+  "text": "Conversation with @kieranklaassen about his upcoming plans for an evals project.",
+  "tweet_id": "2128561780280738291",
+  "date": "2026-12-03"
+ },
+ "birk": {
+  "text": "Question to @mitchellh about Rex server stability and NixOS support.",
+  "tweet_id": "2128543070149124606",
+  "date": "2026-12-03"
+ },
+ "jatingargiitk": {
+  "text": "Conversation with @geoffreyhuntley (short dismissive reply).",
+  "tweet_id": "2128660325704810747",
+  "date": "2026-12-04"
+ },
+ "notch": {
+  "text": "Demo of a game project he built with AI help since before Thanksgiving.",
+  "tweet_id": "2128413092195553422",
+  "date": "2026-12-03"
+ },
+ "patloeber": {
+  "text": "Conversation with @sydneyrunkle about agents blocked by missing tools or permissions.",
+  "tweet_id": "2128428991820242962",
+  "date": "2026-12-03"
+ },
+ "swyxio": {
+  "text": "Conversation with @kieranklaassen about evals and hill climbing.",
+  "tweet_id": "2128673005853356285",
+  "date": "2026-12-04"
+ },
+ "typesafeai": {
+  "text": "Promo for Jev, TypeSafe's agentic web search with instant results.",
+  "tweet_id": "2128568226590384448",
+  "date": "2026-12-03"
  }
 }

@@ -17,6 +17,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1342981365822873601/qeFzBFkv_400x400.jpg",
   "profile_url": "https://x.com/_swanson"
  },
+ "abyssroku": {
+  "bio": "Co-founder & CEO @abysshub_com\nZero employees. Just me and AI. Agents ship nonstop, and I'm the bottleneck.",
+  "display_name": "Rashid Aliev",
+  "fetched_at": "2026-12-04",
+  "followers": 71,
+  "handle": "abyssroku",
+  "photo": "https://pbs.twimg.com/profile_images/2122809954092609536/FKrEkgJE_400x400.jpg",
+  "profile_url": "https://x.com/abyssroku"
+ },
  "agrimsingh": {
   "bio": "building @spacexsi @grok @bot // teaching @ https://t.co/tpc1Nwqrix // community https://t.co/2mTTsnMgAY \nwhisky guru & dj",
   "display_name": "agrim singh",
@@ -133,6 +142,15 @@
   "handle": "bentlegen",
   "photo": "https://pbs.twimg.com/profile_images/1765244446650568704/zgjmJiTX_400x400.jpg",
   "profile_url": "https://x.com/bentlegen"
+ },
+ "birk": {
+  "bio": "Founder of @polar_sh - building the future of usage-based billing",
+  "display_name": "Birk Jernström",
+  "fetched_at": "2026-12-04",
+  "followers": 10332,
+  "handle": "birk",
+  "photo": "https://pbs.twimg.com/profile_images/1963265864192417792/gXEP8Liv_400x400.jpg",
+  "profile_url": "https://x.com/birk"
  },
  "build": {
   "bio": "Coding agent for building ambitious software",
@@ -386,6 +404,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1481752337416925186/KuT8Hku5_400x400.jpg",
   "profile_url": "https://x.com/JamesonZaballos"
  },
+ "jatingargiitk": {
+  "bio": "Building with AI coding agents and posting what actually works. AI @AudaciousHQ. Ex-CTO @GoCodeoAI. IIT Kanpur",
+  "display_name": "Jatin Garg",
+  "fetched_at": "2026-12-04",
+  "followers": 750,
+  "handle": "jatingargiitk",
+  "photo": "https://pbs.twimg.com/profile_images/1952960189960777728/M7D00sTu_400x400.jpg",
+  "profile_url": "https://x.com/jatingargiitk"
+ },
  "joelhooks": {
   "bio": "lvl 16 half-orc nerd 🍄💀🌈 independent AI researcher https://t.co/uwjF87I7m9 🐀",
   "display_name": "joel ⛈️",
@@ -629,6 +656,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1662264495077748736/C5QwHjvR_400x400.jpg",
   "profile_url": "https://x.com/nichochar"
  },
+ "notch": {
+  "bio": "Currently working on Levers and Chests, a dungeon crawler roguelike roguelite.",
+  "display_name": "notch",
+  "fetched_at": "2026-12-04",
+  "followers": 3276148,
+  "handle": "notch",
+  "photo": "https://pbs.twimg.com/profile_images/1523817638706700288/tVCx9ZP1_400x400.jpg",
+  "profile_url": "https://x.com/notch"
+ },
  "officiallogank": {
   "bio": "Member of technical staff, working on Gemini, @GoogleAIStudio, the Gemini API, & Kaggle. My views!",
   "display_name": "Logan Kilpatrick",
@@ -646,6 +682,15 @@
   "handle": "pamelafox",
   "photo": "https://pbs.twimg.com/profile_images/2104723252866379776/q7_P3qxo_400x400.jpg",
   "profile_url": "https://x.com/pamelafox"
+ },
+ "patloeber": {
+  "bio": "member of technical staff @GoogleDeepMind • gemini api & ai studio • my views",
+  "display_name": "Patrick Loeber",
+  "fetched_at": "2026-12-04",
+  "followers": 83172,
+  "handle": "patloeber",
+  "photo": "https://pbs.twimg.com/profile_images/1960117571232964608/Tpnsw5cD_400x400.jpg",
+  "profile_url": "https://x.com/patloeber"
  },
  "pepicrft": {
   "bio": "CEO @tuistdev \n\nEx @shopify, @soundcloud",
@@ -809,6 +854,15 @@
   "photo": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
   "profile_url": "https://x.com/swyx"
  },
+ "swyxio": {
+  "bio": "hey its me @swyx. people praise you in public for the work you do in private. @mochipomsky #1 favorite dog uncle",
+  "display_name": "swyxio",
+  "fetched_at": "2026-12-04",
+  "followers": 1584,
+  "handle": "swyxio",
+  "photo": "https://pbs.twimg.com/profile_images/2121892669718974464/Aqd_xKNP_400x400.jpg",
+  "profile_url": "https://x.com/swyxio"
+ },
  "sydneyrunkle": {
   "bio": "product + open source @LangChain",
   "display_name": "Sydney Runkle",
@@ -889,6 +943,15 @@
   "handle": "trq212",
   "photo": "https://pbs.twimg.com/profile_images/1976939058741039104/r3GgzqRh_400x400.jpg",
   "profile_url": "https://x.com/trq212"
+ },
+ "typesafeai": {
+  "bio": "An AI lab building intelligence beyond chat.",
+  "display_name": "TypeSafe AI",
+  "fetched_at": "2026-12-04",
+  "followers": 173220,
+  "handle": "typesafeai",
+  "photo": "https://pbs.twimg.com/profile_images/2100293691227447296/bVoZ2u00_400x400.jpg",
+  "profile_url": "https://x.com/typesafeai"
  },
  "wesbos": {
   "bio": "Fullstack Dev ❯ @SyntaxFM  Youtuber ❯  AI Enjoyer  ❯  Hardware Tinkerer  ❯  Posts 🔥 Tips",

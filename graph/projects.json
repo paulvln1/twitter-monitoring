@@ -1,50 +1,60 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "projects": [
   {
-   "title": "Warp Software Factory: an agent assembly line defined in YAML",
+   "title": "LangSmith Engine Goals: an agent that improves your agents toward a goal",
    "tag": "paid",
-   "tweet_url": "https://x.com/zachlloydtweets/status/2128234738024366264",
-   "links": [],
-   "what": "How Warp gets its agents to write code, described as a factory. In plain terms, the team's process written down in a factory.yaml file that agents follow step by step, instead of each developer hacking together their own setup.",
-   "how": "1) A Start stage reads the request and routes it: mockup to design exploration, plan request to spec, trivial task to implement, PR review to review, unclear request to triage. 2) An optional Research stage uses a small, cheap model (Luna series) in a read-only worker to summarize what matters in the codebase. 3) Triage tracks the ticket in Linear, asks questions and recommends a spec before coding. 4) Implement does most of the work in a single context window, then checks the result by clicking around the app with computer use. 5) Review (code review by another agent) can be skipped for obvious changes like copy, flags or config: their benchmarks showed marginal gains there for a token cost on every PR. 6) Security-check runs only when the diff touches sensitive areas and can escalate to a human. Each stage change is a declared transition, with human-in-the-loop checkpoints at key decisions. A second agent graph runs QA on a cron schedule to catch frontend bugs.",
-   "who": "A concrete picture of an agent architecture inside a company: routing by task type, small model for research, big model for coding, automatic verification, humans at key points. The same pattern transfers to an ops process (triage, plan, execute, check).",
-   "try": "Built into Warp as Warp Factories (the UI verification subagent is included by default). Price and exact status not given in the tweets."
-  },
-  {
-   "title": "Amp HTTP API: start a coding agent from Slack, CI or internal tools",
-   "tag": "paid",
-   "tweet_url": "https://x.com/beyang/status/2128231067740168527",
-   "links": [],
-   "what": "Amp (a coding agent, competing with Claude Code and Codex) now has an HTTP API to create and drive its orbs (agent sessions). In plain terms, any tool can tell Amp to do something with a simple web call, without a human opening the app.",
-   "how": "An HTTP API is a socket where a program sends a request, like a web form but between machines. Your Slack bot, your CI or an internal app sends the task, and Amp starts a thread (an agent conversation) that works on its own. Amp uses it internally for one-click Do/Fix/Run in Amp buttons. Spaces are just threads with child threads.",
-   "who": "For automating a team's repetitive work by plugging an agent into existing tools. Ops example: a button in an internal tool that says fix this reporting bug and starts an agent.",
-   "try": "Available to everyone. Plans mentioned by @sqs: Megawatt at $20/month (you can link your model subscriptions for tokens) and Gigawatt at $200/month. ampcode.com was not reachable, so details are limited."
-  },
-  {
-   "title": "LangChain's in-house harness: model routing cuts session cost 42%",
-   "tag": "paid",
-   "tweet_url": "https://x.com/samecrowder/status/2128184672144560625",
-   "links": [],
-   "what": "LangChain runs more and more coding tasks and other work through its own harness (the frame around the model: tools, prompts, execution loop). In plain terms, their own in-house Claude Code, connected to several models.",
-   "how": "Model routing automatically picks the model for each task (cheap for simple work, powerful for hard work), cutting the average cost per session by 42%. Every trace (the full record of a session) is tagged in LangSmith with business outcomes such as a pull request being opened, plus a sentiment score. That lets them see, for example, that model A averages 5.3 minutes to first PR versus 9.1 for model B. Next step: a per-engineer budget for auto-routed models, and a smaller budget for a bring-your-own frontier model.",
-   "who": "The question every CFO will ask: how much do our agents cost, and for what result? The method (tag each session with a business outcome, then compare models) can be copied by any team.",
-   "try": "Internal harness, not released. LangSmith, the observability tool, is a paid LangChain product."
-  },
-  {
-   "title": "feedback_tool: an agent that reports its own failures to improve",
-   "tag": "open source",
-   "tweet_url": "https://x.com/GeoffreyHuntley/status/2128029241019150337",
+   "tweet_url": "https://x.com/LangChain/status/2128555066651000864",
    "links": [
     {
-     "label": "Repo",
-     "url": "https://github.com/ghuntley/feedback_tool"
+     "label": "Site",
+     "url": "https://docs.langchain.com/langsmith/engine"
     }
    ],
-   "what": "A command-line agent with two tools: bash_tool (run commands) and feedback_tool, which it calls on its own when it struggles or when the user is frustrated. In plain terms, a complaints box the agent fills in by itself.",
-   "how": "The agent calls feedback_tool when bash_tool fails, when you seem annoyed, or when you type /bad (it then asks you a few questions). Each report goes to a separate subagent (Haiku by default, a small model) that diagnoses the problem. Everything is recorded (JSONL transcripts, a SQLite database, a CSV export). Then comes a measured improvement loop: failure rate per prompt version, proposed prompt changes, and replay/eval that tests a new prompt against past failures and a fixed task suite before adopting it. Huntley argues every MCP in a company should have this primitive.",
-   "who": "Agents repeat the same mistakes and nobody reports them. This turns every failure into usable data, the idea behind RSI (recursive self-improvement, an agent improving itself).",
-   "try": "Open source, written in Rust, uses the Anthropic API (needs ANTHROPIC_API_KEY). Status implemented according to the README. License and star count not checked. A blog post is announced."
+   "what": "LangChain adds Goals to Engine, its agent that reads your agents' production traces and proposes fixes. Think of a consultant who reads all your agent's logs and opens PRs to improve it on the goal you chose.",
+   "how": "A trace is the full record of one agent run (every model call, every tool used, the final answer). Engine scans traces continuously, spots recurring problems (errors, but also silent wrong answers), diagnoses the cause, proposes a fix as a pull request (it never merges itself) and watches whether the problem comes back. With Goals: (1) you describe in plain language what to improve and pick a metric; (2) Engine compares the best and worst traces on that metric and groups its recommendations by goal; (3) it tracks the impact of each change. LangChain's internal example: goal 'respond faster', 10 issues found, average latency down 5 seconds.",
+   "who": "When an agent runs in a company (support, ops), nobody has time to read thousands of conversations. This is 'steering an agent by a KPI': you set the business goal, another agent finds what to change.",
+   "try": "Available on LangSmith Cloud (Goals is Cloud only). Billed in LSUs based on the volume of traces analyzed, with a default cap of 750 LSU per month per organization."
+  },
+  {
+   "title": "Warp: automatically flagging agent runs that go off the rails",
+   "tag": "research",
+   "tweet_url": "https://x.com/vikvang1/status/2128643431765565696",
+   "links": [],
+   "what": "A Warp engineer explains how he monitors his iOS factory (a chain of cloud agents building the mobile app), with over 4,000 runs so far. Shared by Warp CEO Zach Lloyd as 'what factory engineering looks like'.",
+   "how": "Every agent run is measured and scored. He had an agent analyze that data and plot cost per worker type (each specialized agent in the chain). Nearly every type follows a log-normal distribution (most runs cost about the same, with a long tail of expensive ones). With that baseline, runs that are statistical outliers (e.g. 3 sigma above the type's typical cost) are flagged and investigated: they often reveal harness bugs such as flaky tool calls, looping verification or idle sandboxes.",
+   "who": "Once you run many agents, the bill and the bugs hide in the extreme cases. A simple, reusable method: a cost baseline per task type plus an alert on outliers.",
+   "try": "Not a product, an ongoing experiment (work in progress); the idea works with any observability tool."
+  },
+  {
+   "title": "Every x Notion: running a 400-person event with 4 people and agents",
+   "tag": "research",
+   "tweet_url": "https://x.com/every/status/2128531091183251788",
+   "links": [],
+   "what": "Every explains how a 4-person team coordinated its Thesis conference (25 sessions, 35 speakers, 400 attendees) using Notion and AI agents. Shared by Kieran Klaassen.",
+   "how": "From the video chapters (video not watched): a shared speaker database in Notion; the principle 'do it once by hand, then turn it into a skill' (a skill is a reusable recipe the agent can replay); going from a voice memo to a working Notion system; and lessons on the memory setup (what the agent keeps between sessions) they would change.",
+   "who": "An ops use case very close to day-to-day work (events, contact tracking, coordination). The 'manual once, then a skill' pattern applies directly.",
+   "try": "Free video; Notion AI is paid depending on the plan."
+  },
+  {
+   "title": "jevmem: project memory that blocks your agent's bad actions",
+   "tag": "open source",
+   "tweet_url": "https://x.com/so_sthbryan/status/2128663075872219419",
+   "links": [],
+   "what": "A tool that writes decisions and failed approaches to a JEVMEM.md file in your repo, then checks every agent command or edit against that file before it runs. Like a bouncer who knows the house rules. CompleteSkeptic (TypeSafe): 'like linting but for real time traces'.",
+   "how": "Rules live in JEVMEM.md, read by Claude Code, Cursor and Codex. A guard intercepts the agent's commands and compares them with the rules before execution. It ships a CLI, an MCP server (MCP is the standard plug that connects a tool to any agent) and a Claude Code plugin. Author's test: 10 of 18 forbidden changes slipped through without project memory, 0 of 18 with jevmem.",
+   "who": "When vibe coding, the agent forgets between sessions what you forbade (deleting a folder, touching config). Here the rule is enforced, not just suggested.",
+   "try": "npm install -g jevmem then jevmem setup; MIT license, v0.7.10. Catches: scoring needs a paid TypeSafe API key, text leaves your machine, and the benchmarks are the author's own."
+  },
+  {
+   "title": "migrate-post-quantum: an agent skill to modernize cryptography",
+   "tag": "open source",
+   "tweet_url": "https://x.com/factory/status/2128618549803638971",
+   "links": [],
+   "what": "Factory releases an open-source agent skill that audits code and helps migrate cryptography to post-quantum standards (algorithms designed to resist future quantum computers). Factory commits up to $1M in credits for critical open-source projects.",
+   "how": "A skill is a bundle of instructions and scripts the agent loads when the task fits. Here it guides the agent to find where code uses classic cryptography and propose the migration.",
+   "who": "Hot topic this week (Tailscale just added post-quantum support). Mostly for engineering teams; otherwise a good example of a packaged domain skill.",
+   "try": "Open source, details not read. Site not reachable (factory.ai), limited details."
   }
  ]
 }
