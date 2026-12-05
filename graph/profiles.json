@@ -89,6 +89,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1596945208058744833/_X3LT7fb_400x400.jpg",
   "profile_url": "https://x.com/AndrewCurran_"
  },
+ "anthropicai": {
+  "bio": "We're an AI safety and research company that builds reliable, interpretable, and steerable AI systems. Talk to our AI assistant @claudeai on https://t.co/FhDI3KQh0n.",
+  "display_name": "Anthropic",
+  "fetched_at": "2026-12-05",
+  "followers": 2057961,
+  "handle": "AnthropicAI",
+  "photo": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_400x400.jpg",
+  "profile_url": "https://x.com/AnthropicAI"
+ },
  "ariesthecoder": {
   "bio": "25+ yr business builder now shipping real projects with AI - Raw field reports, tool battles & rescues!\n\nViews are my own.",
   "display_name": "AriesTheCoder",
@@ -106,6 +115,15 @@
   "handle": "astuyve",
   "photo": "https://pbs.twimg.com/profile_images/1795633924598632448/rGow-XWo_400x400.jpg",
   "profile_url": "https://x.com/astuyve"
+ },
+ "awesomekling": {
+  "bio": "building @ladybirdbrowser. recovering addict. husband of @katalinkult. uncle. gymnasium brother.",
+  "display_name": "Andreas Kling",
+  "fetched_at": "2026-12-05",
+  "followers": 68300,
+  "handle": "awesomekling",
+  "photo": "https://pbs.twimg.com/profile_images/2000586443077373955/2BQTH8rC_400x400.jpg",
+  "profile_url": "https://x.com/awesomekling"
  },
  "badlogicgames": {
   "bio": "Armin's handler at https://t.co/B05ybKGkzx. Old man yelling at Claudes.\n\nhttps://t.co/Q1wG57v1yc\n\nhttps://t.co/mnOoWUr0TO\n\nhttps://t.co/8i5vIRE0Wn",
@@ -206,6 +224,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1650708125685800960/7k6r0UZg_400x400.jpg",
   "profile_url": "https://x.com/CompleteSkeptic"
  },
+ "creatine_cycle": {
+  "bio": "HOST @mots_pod he/him",
+  "display_name": "atlas",
+  "fetched_at": "2026-12-05",
+  "followers": 46618,
+  "handle": "creatine_cycle",
+  "photo": "https://pbs.twimg.com/profile_images/1905420963128508417/tnL4ltal_400x400.jpg",
+  "profile_url": "https://x.com/creatine_cycle"
+ },
  "danshipper": {
   "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
   "display_name": "Dan Shipper",
@@ -287,6 +314,15 @@
   "photo": "https://pbs.twimg.com/profile_images/2016777075076788224/058nrUQb_400x400.jpg",
   "profile_url": "https://x.com/eugeneyan"
  },
+ "eulerfx": {
+  "bio": "Founder @CohesiveSystems, Prev: Co-founder/CTO @AlvysTeam, First engineer → VPE @JetTechnology acq. by @Walmart",
+  "display_name": "Leo Gorodinski",
+  "fetched_at": "2026-12-05",
+  "followers": 1822,
+  "handle": "eulerfx",
+  "photo": "https://pbs.twimg.com/profile_images/1868452313813393408/x_9Ne8ZU_400x400.jpg",
+  "profile_url": "https://x.com/eulerfx"
+ },
  "ft": {
   "bio": "Big stories and breaking news as they are published on https://t.co/EYmAcRLBHv. Register here to access free articles: https://t.co/NRg2hritkA",
   "display_name": "Financial Times",
@@ -358,6 +394,15 @@
   "handle": "HanchungLee",
   "photo": "https://pbs.twimg.com/profile_images/1659629006139031553/n0_BdDoi_400x400.jpg",
   "profile_url": "https://x.com/HanchungLee"
+ },
+ "hmemcpy": {
+  "bio": "Building in Rust 🦀 (btw)\n\nPersonal shit on Threads (igal.tabachnik, ру/עב)",
+  "display_name": "Igal Tabachnik",
+  "fetched_at": "2026-12-05",
+  "followers": 11107,
+  "handle": "hmemcpy",
+  "photo": "https://pbs.twimg.com/profile_images/2076252047511257088/8fZM4QxS_400x400.png",
+  "profile_url": "https://x.com/hmemcpy"
  },
  "hwchase17": {
   "bio": "@LangChain\n\nAlways hiring: https://t.co/D5Ut3loFO7",
@@ -556,6 +601,24 @@
   "handle": "Madisonkanna",
   "photo": "https://pbs.twimg.com/profile_images/2123284940238503936/ukgZeNiQ_400x400.jpg",
   "profile_url": "https://x.com/Madisonkanna"
+ },
+ "martin_casado": {
+  "bio": "@ a16z",
+  "display_name": "martin_casado",
+  "fetched_at": "2026-12-05",
+  "followers": 105278,
+  "handle": "martin_casado",
+  "photo": "https://pbs.twimg.com/profile_images/1556885485888237568/HH1iBQNp_400x400.jpg",
+  "profile_url": "https://x.com/martin_casado"
+ },
+ "mattzcarey": {
+  "bio": "working on mcp, former pro windsurfer 🇲🇹🌊 hype @demodaysai @badagentpod.. occasional angel, built agents @cloudflare",
+  "display_name": "Matt Carey",
+  "fetched_at": "2026-12-05",
+  "followers": 26543,
+  "handle": "mattzcarey",
+  "photo": "https://pbs.twimg.com/profile_images/1894484656403156992/nkkUdAyZ_400x400.jpg",
+  "profile_url": "https://x.com/mattzcarey"
  },
  "mckaywrigley": {
   "bio": "I build & teach AI stuff.",
@@ -773,6 +836,15 @@
   "photo": "https://pbs.twimg.com/profile_images/2111981537365196800/k2HE9uOo_400x400.jpg",
   "profile_url": "https://x.com/ryancarson"
  },
+ "ryanvogel": {
+  "bio": "@anomalyco\n\nhttps://t.co/CTv37t1JwZ",
+  "display_name": "vogel",
+  "fetched_at": "2026-12-05",
+  "followers": 27494,
+  "handle": "ryanvogel",
+  "photo": "https://pbs.twimg.com/profile_images/2122739480096329729/tYFWBSKq_400x400.jpg",
+  "profile_url": "https://x.com/ryanvogel"
+ },
  "ryolu_": {
   "bio": "Designed @Cursor_ai, @NotionHQ, @Stripe, built startups. I make a world where anyone can make software. Aspiring k-pop idol.",
   "display_name": "Ryo Lu",
@@ -817,6 +889,15 @@
   "handle": "simonw",
   "photo": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_400x400.jpeg",
   "profile_url": "https://x.com/simonw"
+ },
+ "sloppenheimer": {
+  "bio": "head of compute and infra @arcee_ai. intersection of ai research and distributed systems.\n\n@kaitlavin's caddy. chasing the speed of light. 💫🌌",
+  "display_name": "gerred",
+  "fetched_at": "2026-12-05",
+  "followers": 3640,
+  "handle": "sloppenheimer",
+  "photo": "https://pbs.twimg.com/profile_images/2108904025638703104/i8nate7y_400x400.jpg",
+  "profile_url": "https://x.com/sloppenheimer"
  },
  "sqs": {
   "bio": "CEO & Member of Technical Staff @ampcode, founded @sourcegraph",
@@ -872,6 +953,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1955622250629021696/WOrOq2Mw_400x400.jpg",
   "profile_url": "https://x.com/sydneyrunkle"
  },
+ "tamurphy": {
+  "bio": "Data Eng @Mercury | x: PM AI @astronomerio Founder @meltanodata Data @GitLab @ConcertGenetics | PhD @VanderbiltU | Husband, Dad 👦🏼👦🏼👧🏼",
+  "display_name": "Taylor A Murphy",
+  "fetched_at": "2026-12-05",
+  "followers": 8319,
+  "handle": "tamurphy",
+  "photo": "https://pbs.twimg.com/profile_images/2087961961824718848/vf8cbwQh_400x400.jpg",
+  "profile_url": "https://x.com/tamurphy"
+ },
  "taylorotwell": {
   "bio": "@laravel creator • ship or die",
   "display_name": "Taylor Otwell",
@@ -907,6 +997,15 @@
   "handle": "ThePrimeagen",
   "photo": "https://pbs.twimg.com/profile_images/1924503772094517249/DfKkH0ph_400x400.jpg",
   "profile_url": "https://x.com/ThePrimeagen"
+ },
+ "thestalwart": {
+  "bio": "One half of Bloomberg's Odd Lots Podcast. One quarter of Light Sweet Crude.",
+  "display_name": "Joe Weisenthal",
+  "fetched_at": "2026-12-05",
+  "followers": 457872,
+  "handle": "TheStalwart",
+  "photo": "https://pbs.twimg.com/profile_images/2066048089908199424/0iHOXOcE_400x400.jpg",
+  "profile_url": "https://x.com/TheStalwart"
  },
  "thorstenball": {
   "bio": "Working on @ampcode. Writing https://t.co/0SZD6dbLes. Once authored https://t.co/arW0hnVET0 and https://t.co/RN9xXOzhON.",
@@ -961,6 +1060,15 @@
   "handle": "wesbos",
   "photo": "https://pbs.twimg.com/profile_images/877525007185858562/7G9vGTca_400x400.jpg",
   "profile_url": "https://x.com/wesbos"
+ },
+ "yikesawjeez": {
+  "bio": "sees sharks, jumps.\n\na generalist agent.\n\nagent chop shop, erry wed\nhttps://t.co/6kkoirwpDG\n\nbuilder-in-residence @latentspacepod\n\nfmr: @swellnetworkio, @elizaos",
+  "display_name": "yikes (:D/acc) SF 10/1-??",
+  "fetched_at": "2026-12-05",
+  "followers": 2860,
+  "handle": "yikesawjeez",
+  "photo": "https://pbs.twimg.com/profile_images/1842482456903208960/4QltT4Z9_400x400.jpg",
+  "profile_url": "https://x.com/yikesawjeez"
  },
  "zachlloydtweets": {
   "bio": "Trying to build impactful software.  Founder @warpdotdev, former Principal eng @Google.",

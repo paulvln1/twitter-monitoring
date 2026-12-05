@@ -1,60 +1,70 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "projects": [
   {
-   "title": "LangSmith Engine Goals: an agent that improves your agents toward a goal",
+   "title": "Copilot Fusion: a router that combines several models in GitHub Copilot",
    "tag": "paid",
-   "tweet_url": "https://x.com/LangChain/status/2128555066651000864",
+   "tweet_url": "https://x.com/ArtificialAnlys/status/2128897423720202341",
+   "links": [],
+   "what": "A GitHub Copilot mode that sends each request to the best-suited model (Anthropic, OpenAI...) instead of a single one. In short, a team lead dispatching work between several specialists, each billed at their own rate.",
+   "how": "Copilot Fusion orchestrates requests across several model families. On Artificial Analysis' Coding Agent Index (a ranking of coding agents on real tasks) it scores 60, ahead of Gemini 4 Neon in Antigravity (59) and Claude Fable 5.2 in Claude Code (58). It costs $4.13 per task vs $12.61 for Claude Opus 5.5 in Claude Code, and uses 7.7M tokens per task vs 15.9M (a token is a chunk of a word, the unit you pay for). It leads Terminal-Bench 4.1 (71%) but trails on other tests (SWE-Atlas: 63% vs 68% for Devin Fusion).",
+   "who": "Hard numbers showing model routing works: same quality, 3x cheaper. Worth remembering as soon as a business agent runs at scale (support, ops): the bill becomes the issue, and routing is the lever.",
+   "try": "Available in GitHub Copilot (CLI), max mode. Price: the Copilot subscription, no other detail in the tweet."
+  },
+  {
+   "title": "managed-deepagents: every agent gets a pre-installed new-hire laptop",
+   "tag": "open source",
+   "tweet_url": "https://x.com/caspar_br/status/2128960330877546717",
+   "links": [],
+   "what": "LangChain's SDK for hosting Deep Agents. Each agent gets its own sandbox (an isolated virtual computer in the cloud) to run code, drive a browser and work with files.",
+   "how": "The author's analogy: you set up a new hire's laptop before they arrive. Otherwise the agent re-downloads the same software on every task, which slows it down a lot. 4 ways to prepare the image (the starting disk): 1) the default image (Python, Node, Go, Ruby, git, Docker, Chrome); 2) a container image your team already publishes; 3) a setup.sh script that installs extra packages; 4) a Dockerfile (a full install recipe) for complete control. Setup runs once at deploy time and bakes a snapshot (a photo of the ready-to-use computer). Every new thread boots straight from that snapshot, with no install time.",
+   "who": "This is the infra building block of business agents: an ops or finance agent that has to run Python or open a browser on every request. Without a snapshot, every task loses minutes.",
+   "try": "LangChain's managed-deepagents SDK. License and price not stated in the tweet."
+  },
+  {
+   "title": "Warp + Pi: choose your harness inside a software factory",
+   "tag": "paid",
+   "tweet_url": "https://x.com/warpdotdev/status/2128895578142916825",
+   "links": [
+    {
+     "label": "Thread",
+     "url": "https://x.com/zachlloydtweets/status/2128895341328036072"
+    }
+   ],
+   "what": "Warp (a terminal turned agent platform) now lets you use the Pi harness in its software factories. A harness is the shell around the model: the loop, the tools, the context management (Claude Code, Codex and Pi are harnesses).",
+   "how": "A software factory, per Warp CEO Zach Lloyd, is a set of agent workflows defined as code, running in the cloud and shared by the whole team: skills, MCP, sandboxes and model choices are centralized. New: bring your API key for any Pi provider, mix harnesses by stage (e.g. Pi for one step, Claude Code for another), and benchmark Pi, CC, Codex and Warp on a sample of your own tasks.",
+   "who": "Per Lloyd, the big win is setting a floor: what the expert learns reaches everyone by default. Non-engineers (design, product, sales, ops) can also contribute through this paved path without setting up repos, skills and MCPs themselves.",
+   "try": "Available on Warp, with your own API key. Price not stated."
+  },
+  {
+   "title": "fresh-session-continuation: never summarize an agent's context again",
+   "tag": "open source",
+   "tweet_url": "https://x.com/dbreunig/status/2128952374068961561",
+   "links": [
+    {
+     "label": "Repo",
+     "url": "https://github.com/erans/fresh-session-continuation"
+    }
+   ],
+   "what": "An extension for the Pi harness that replaces compaction (the automatic summary made when the agent's working memory is full) with a simple pointer to the full history.",
+   "how": "1) When the context window is full, instead of paying a model to summarize, the extension writes a free pointer: where the old session file is, the list of your messages, the files touched, the task and the last progress (~282 tokens). 2) A new session starts automatically with that pointer as its first message. 3) The full history stays on disk, and the agent gets two tools: recall (search the history) and recall_get (fetch an exact line). Exact error messages, paths and numbers are no longer lost. Switch measured at 124 ms and $0 (on a fake test model, the author notes).",
+   "who": "In long vibe coding sessions, the agent ends up forgetting what was decided 40 messages ago. Here nothing is lost. The idea comes from Alexander Yue (Mainplane).",
+   "try": "MIT license, pi install npm:fresh-session-continuation, requires Pi 1.4.0+. Star count not available."
+  },
+  {
+   "title": "Amp Orbs: an agent that speeds up an app using the real prod database",
+   "tag": "paid",
+   "tweet_url": "https://x.com/sqs/status/2128971579753476468",
    "links": [
     {
      "label": "Site",
-     "url": "https://docs.langchain.com/langsmith/engine"
+     "url": "https://ampcode.com/news/secrets-of-the-orb"
     }
    ],
-   "what": "LangChain adds Goals to Engine, its agent that reads your agents' production traces and proposes fixes. Think of a consultant who reads all your agent's logs and opens PRs to improve it on the goal you chose.",
-   "how": "A trace is the full record of one agent run (every model call, every tool used, the final answer). Engine scans traces continuously, spots recurring problems (errors, but also silent wrong answers), diagnoses the cause, proposes a fix as a pull request (it never merges itself) and watches whether the problem comes back. With Goals: (1) you describe in plain language what to improve and pick a metric; (2) Engine compares the best and worst traces on that metric and groups its recommendations by goal; (3) it tracks the impact of each change. LangChain's internal example: goal 'respond faster', 10 issues found, average latency down 5 seconds.",
-   "who": "When an agent runs in a company (support, ops), nobody has time to read thousands of conversations. This is 'steering an agent by a KPI': you set the business goal, another agent finds what to change.",
-   "try": "Available on LangSmith Cloud (Goals is Cloud only). Billed in LSUs based on the volume of traces analyzed, with a default cap of 750 LSU per month per organization."
-  },
-  {
-   "title": "Warp: automatically flagging agent runs that go off the rails",
-   "tag": "research",
-   "tweet_url": "https://x.com/vikvang1/status/2128643431765565696",
-   "links": [],
-   "what": "A Warp engineer explains how he monitors his iOS factory (a chain of cloud agents building the mobile app), with over 4,000 runs so far. Shared by Warp CEO Zach Lloyd as 'what factory engineering looks like'.",
-   "how": "Every agent run is measured and scored. He had an agent analyze that data and plot cost per worker type (each specialized agent in the chain). Nearly every type follows a log-normal distribution (most runs cost about the same, with a long tail of expensive ones). With that baseline, runs that are statistical outliers (e.g. 3 sigma above the type's typical cost) are flagged and investigated: they often reveal harness bugs such as flaky tool calls, looping verification or idle sandboxes.",
-   "who": "Once you run many agents, the bill and the bugs hide in the extreme cases. A simple, reusable method: a cost baseline per task type plus an alert on outliers.",
-   "try": "Not a product, an ongoing experiment (work in progress); the idea works with any observability tool."
-  },
-  {
-   "title": "Every x Notion: running a 400-person event with 4 people and agents",
-   "tag": "research",
-   "tweet_url": "https://x.com/every/status/2128531091183251788",
-   "links": [],
-   "what": "Every explains how a 4-person team coordinated its Thesis conference (25 sessions, 35 speakers, 400 attendees) using Notion and AI agents. Shared by Kieran Klaassen.",
-   "how": "From the video chapters (video not watched): a shared speaker database in Notion; the principle 'do it once by hand, then turn it into a skill' (a skill is a reusable recipe the agent can replay); going from a voice memo to a working Notion system; and lessons on the memory setup (what the agent keeps between sessions) they would change.",
-   "who": "An ops use case very close to day-to-day work (events, contact tracking, coordination). The 'manual once, then a skill' pattern applies directly.",
-   "try": "Free video; Notion AI is paid depending on the plan."
-  },
-  {
-   "title": "jevmem: project memory that blocks your agent's bad actions",
-   "tag": "open source",
-   "tweet_url": "https://x.com/so_sthbryan/status/2128663075872219419",
-   "links": [],
-   "what": "A tool that writes decisions and failed approaches to a JEVMEM.md file in your repo, then checks every agent command or edit against that file before it runs. Like a bouncer who knows the house rules. CompleteSkeptic (TypeSafe): 'like linting but for real time traces'.",
-   "how": "Rules live in JEVMEM.md, read by Claude Code, Cursor and Codex. A guard intercepts the agent's commands and compares them with the rules before execution. It ships a CLI, an MCP server (MCP is the standard plug that connects a tool to any agent) and a Claude Code plugin. Author's test: 10 of 18 forbidden changes slipped through without project memory, 0 of 18 with jevmem.",
-   "who": "When vibe coding, the agent forgets between sessions what you forbade (deleting a folder, touching config). Here the rule is enforced, not just suggested.",
-   "try": "npm install -g jevmem then jevmem setup; MIT license, v0.7.10. Catches: scoring needs a paid TypeSafe API key, text leaves your machine, and the benchmarks are the author's own."
-  },
-  {
-   "title": "migrate-post-quantum: an agent skill to modernize cryptography",
-   "tag": "open source",
-   "tweet_url": "https://x.com/factory/status/2128618549803638971",
-   "links": [],
-   "what": "Factory releases an open-source agent skill that audits code and helps migrate cryptography to post-quantum standards (algorithms designed to resist future quantum computers). Factory commits up to $1M in credits for critical open-source projects.",
-   "how": "A skill is a bundle of instructions and scripts the agent loads when the task fits. Here it guides the agent to find where code uses classic cryptography and propose the migration.",
-   "who": "Hot topic this week (Tailscale just added post-quantum support). Mostly for engineering teams; otherwise a good example of a packaged domain skill.",
-   "try": "Open source, details not read. Site not reachable (factory.ai), limited details."
+   "what": "An experience report from Amp's CEO (a coding agent). He asked orbs (Amp agents running in the cloud) to speed up the app's page loads as much as possible.",
+   "how": "The prompt: exhaustively try to speed up page loads, look at traces to see what is slow, check changed queries against the prod DB with limited read-only access. Traces are the timed log of every step of a request. Prod DB access is temporary and read-only (via OIDC/WIF and PAM: systems that hand out an access badge that expires on its own). Model used: Gemini 4 Neon. Reported result: a lot of real cleanup, not hacks, in an area that Opus 5.5, Fable 5.2 and GPT-6.2 Astra had already optimized.",
+   "who": "A good pattern for giving an agent access to real data safely: read-only, temporary, traced.",
+   "try": "Amp is paid (you can use your existing model subscription, per @sqs's replies). Site not reachable during this run, limited details."
   }
  ]
 }

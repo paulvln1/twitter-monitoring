@@ -5,9 +5,9 @@
   "date": "2026-11-26"
  },
  "hammer_mt": {
-  "text": "Conversation with @dbreunig about Claude Code's 400k auto-compact default vs /clear.",
-  "tweet_id": "2128349915587944718",
-  "date": "2026-12-03"
+  "text": "Conversation with @dbreunig about models over-indexing on unique terms in context and memory systems.",
+  "tweet_id": "2128932984958914603",
+  "date": "2026-12-04"
  },
  "sydneyrunkle": {
   "text": "Lessons learned building proactive agents that react to live events and schedule their own work; memory and UX are key.",
@@ -20,9 +20,9 @@
   "date": "2026-11-25"
  },
  "caspar_br": {
-  "text": "One-word endorsement of LangSmith, LangChain's agent observability and eval platform.",
-  "tweet_id": "2124599842131632399",
-  "date": "2026-11-22"
+  "text": "managed-deepagents SDK: 4 ways to provision an agent's cloud sandbox image, baked once into a reusable snapshot.",
+  "tweet_id": "2128960330877546717",
+  "date": "2026-12-04"
  },
  "joshpurtell": {
   "text": "Says GPT-6.2 Sol and Astra are monsters on his autoresearch benchmark, despite the online backlash.",
@@ -30,9 +30,9 @@
   "date": "2026-11-18"
  },
  "poteto": {
-  "text": "Argues unstructured text in a codebase is a liability for agents; run evals and prefer clear code.",
-  "tweet_id": "2128593148456898836",
-  "date": "2026-12-03"
+  "text": "Conversation with @dexhorthy, who reacts with surprise (topic unclear).",
+  "tweet_id": "2128900778551349327",
+  "date": "2026-12-04"
  },
  "simonw": {
   "text": "Conversation with @HamelHusain about learning new AI topics.",
@@ -50,14 +50,14 @@
   "date": "2026-11-29"
  },
  "aidotengineer": {
-  "text": "AI Engineer Code Summit talk by @sydneyrunkle on proactive agents: memory, useful actions, knowing when to stay quiet.",
-  "tweet_id": "2127402276990181670",
-  "date": "2026-11-30"
+  "text": "Workshop clip: review agent PRs database first, then API, then UI, with evidence of what changed (Factory).",
+  "tweet_id": "2128942423346753694",
+  "date": "2026-12-04"
  },
  "gergelyorosz": {
-  "text": "Thread on engineers who still refuse to experiment with AI tools; @geoffreyhuntley finds the attitude concerning.",
-  "tweet_id": "2127893929638928815",
-  "date": "2026-12-02"
+  "text": "Conversation with @dexhorthy about companies adding AI to an existing software factory (CI, deploys).",
+  "tweet_id": "2128114887070998743",
+  "date": "2026-12-05"
  },
  "grok": {
   "text": "Conversation with @dexhorthy about whether a human could type 10k lines of code in a weekend.",
@@ -80,14 +80,14 @@
   "date": "2026-11-20"
  },
  "petergyang": {
-  "text": "Conversation with @hamelhusain about adding people as characters to his vibe-coded game Data Fighter.",
-  "tweet_id": "2126750171417694450",
-  "date": "2026-11-28"
+  "text": "Conversation with @steipete about a cloud-session bug and accessing the local computer.",
+  "tweet_id": "2128966919814590865",
+  "date": "2026-12-04"
  },
  "bentlegen": {
-  "text": "Conversation with @dexhorthy, who cheers on a post by Ben Tlegen.",
-  "tweet_id": "2125610494513885205",
-  "date": "2026-11-25"
+  "text": "Conversation with @mitsuhiko, who replies that he is suffering (context not available).",
+  "tweet_id": "2128991474163343394",
+  "date": "2026-12-04"
  },
  "eliaslumer": {
   "text": "Conversation with @dexhorthy about inspecting Codex and Claude Code harnesses via open source code or a local proxy.",
@@ -150,9 +150,9 @@
   "date": "2026-11-24"
  },
  "benhylak": {
-  "text": "Conversation with @completeskeptic; reply was a shared link.",
-  "tweet_id": "2124992192175616239",
-  "date": "2026-11-23"
+  "text": "Conversation with @HamelHusain, casual exchange about sending a video.",
+  "tweet_id": "2129018870291931364",
+  "date": "2026-12-05"
  },
  "dillon_mulroy": {
   "text": "Conversation with @geoffreyhuntley about air travel (SFO to ORD flight).",
@@ -170,9 +170,9 @@
   "date": "2026-11-24"
  },
  "hanchunglee": {
-  "text": "Conversation with @hamelhusain about @xeophon's benchmark auditing work.",
-  "tweet_id": "2128389906376614316",
-  "date": "2026-12-03"
+  "text": "Conversation with @HamelHusain about benchmark data and a flawed benchmark example.",
+  "tweet_id": "2129000031466524750",
+  "date": "2026-12-04"
  },
  "ivanleomk": {
   "text": "Conversation with @geoffreyhuntley about meeting up; Geoffrey says he'll be back around the 9th.",
@@ -210,9 +210,9 @@
   "date": "2026-11-25"
  },
  "mtslive": {
-  "text": "Clip of Morph founder Tejas Bhakta arguing AI may create more bullshit jobs rather than mass unemployment.",
-  "tweet_id": "2125367695730421863",
-  "date": "2026-11-25"
+  "text": "Warp CEO Zach Lloyd interview: personal software hasn't taken root; much useless software is being built.",
+  "tweet_id": "2128939685909320127",
+  "date": "2026-12-04"
  },
  "nateberkopec": {
   "text": "Remark that even Greg Brockman still runs agents on his laptop: 'we are so early'.",
@@ -220,9 +220,9 @@
   "date": "2026-12-03"
  },
  "danshipper": {
-  "text": "Every raises a $17.5M Series A at a $110M valuation to make teams AI-native, led by IA Ventures.",
-  "tweet_id": "2125615579964833827",
-  "date": "2026-11-25"
+  "text": "Recommends DSPy to auto-write prompts from examples and a scoring function; links @hammer_mt's guide.",
+  "tweet_id": "2128932460205388143",
+  "date": "2026-12-05"
  },
  "eugeneyan": {
   "text": "Conversation with @dexhorthy, who replies with a link to Eugene Yan's post.",
@@ -265,9 +265,9 @@
   "date": "2026-11-26"
  },
  "almonk": {
-  "text": "Conversation with @swyx about speaking at AI Engineer (CFP) about an upcoming launch.",
-  "tweet_id": "2126441888454730039",
-  "date": "2026-11-28"
+  "text": "How an agent built a pixel-checked HTML clone of a macOS app overnight to animate launch videos for Rex.",
+  "tweet_id": "2128782424326738428",
+  "date": "2026-12-04"
  },
  "astuyve": {
   "text": "Conversation with @GeoffreyHuntley about his foldable iPhone's inner screen failing.",
@@ -345,9 +345,9 @@
   "date": "2026-12-01"
  },
  "theprimeagen": {
-  "text": "Conversation with @mitsuhiko about a list of developers.",
-  "tweet_id": "2128137796053242101",
-  "date": "2026-12-02"
+  "text": "Conversation with @zachlloydtweets about what a software factory is: infra to codify and measure agent use.",
+  "tweet_id": "2128938921732309390",
+  "date": "2026-12-04"
  },
  "kentonvarda": {
   "text": "Conversation with @steipete about code mode for agents; Codex moved to code mode around May.",
@@ -443,5 +443,65 @@
   "text": "Promo for Jev, TypeSafe's agentic web search with instant results.",
   "tweet_id": "2128568226590384448",
   "date": "2026-12-03"
+ },
+ "anthropicai": {
+  "text": "Jared Kaplan shares Anthropic's pretraining loss trend and the pros and cons of loss as a frontier pace measure.",
+  "tweet_id": "2128932614069444731",
+  "date": "2026-12-04"
+ },
+ "awesomekling": {
+  "text": "Conversation with @GeoffreyHuntley about whether small or big teams win when building is commoditized.",
+  "tweet_id": "2129002219584536598",
+  "date": "2026-12-05"
+ },
+ "creatine_cycle": {
+  "text": "Conversation with @GeoffreyHuntley (short reply, topic unclear).",
+  "tweet_id": "2128311274727702969",
+  "date": "2026-12-05"
+ },
+ "eulerfx": {
+  "text": "Adds systems-engineering patterns to @swyx's list: admission control, backpressure, throttling, idempotency.",
+  "tweet_id": "2128507750099685589",
+  "date": "2026-12-04"
+ },
+ "hmemcpy": {
+  "text": "Conversation with @GeoffreyHuntley after criticizing JetBrains for focusing on minor settings-dialog speedups.",
+  "tweet_id": "2128923870170120678",
+  "date": "2026-12-05"
+ },
+ "martin_casado": {
+  "text": "Conversation with @swyx, who replies with a 'taps sign' image (topic unclear).",
+  "tweet_id": "2128908357549609470",
+  "date": "2026-12-04"
+ },
+ "mattzcarey": {
+  "text": "Conversation with @swyx, who congratulates Anthropic on a Cloudflare-related announcement.",
+  "tweet_id": "2128912647357673904",
+  "date": "2026-12-04"
+ },
+ "ryanvogel": {
+  "text": "Agent workflow: a main session watches all sub-sessions and is notified only when a response is needed.",
+  "tweet_id": "2128290510133444669",
+  "date": "2026-12-04"
+ },
+ "sloppenheimer": {
+  "text": "Conversation with @GeoffreyHuntley (emoji reply, topic unclear).",
+  "tweet_id": "2129004716411519297",
+  "date": "2026-12-05"
+ },
+ "tamurphy": {
+  "text": "Conversation with @dexhorthy, who replies with an image (topic unclear).",
+  "tweet_id": "2128872401664639035",
+  "date": "2026-12-04"
+ },
+ "thestalwart": {
+  "text": "Bitcoin falling as its decentralization makes migrating to new encryption hard or impossible.",
+  "tweet_id": "2128945758384898357",
+  "date": "2026-12-04"
+ },
+ "yikesawjeez": {
+  "text": "Conversation with @dexhorthy (emoji reply, topic unclear).",
+  "tweet_id": "2128911967893209587",
+  "date": "2026-12-04"
  }
 }
