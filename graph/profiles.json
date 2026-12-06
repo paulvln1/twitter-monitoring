@@ -80,6 +80,15 @@
   "photo": "https://pbs.twimg.com/profile_images/2066502629593686016/SeDPrfD9_400x400.jpg",
   "profile_url": "https://x.com/almonk"
  },
+ "amal_irgashev": {
+  "bio": "building GTM agents @langchain",
+  "display_name": "amal",
+  "fetched_at": "2026-12-06",
+  "followers": 644,
+  "handle": "amal_irgashev",
+  "photo": "https://pbs.twimg.com/profile_images/2091745918957883392/x6ikN8rR_400x400.jpg",
+  "profile_url": "https://x.com/amal_irgashev"
+ },
  "andrewcurran_": {
   "bio": "🏰 - I write about AI, mostly. Expect some strange sights.",
   "display_name": "Andrew Curran",
@@ -241,6 +250,15 @@
   "handle": "danshipper",
   "photo": "https://pbs.twimg.com/profile_images/1946219091305340928/_Ef-eDlc_400x400.jpg",
   "profile_url": "https://x.com/danshipper"
+ },
+ "davidcrawshaw": {
+  "bio": "ceo https://t.co/rCiZyr11L3, co-founder and ex-cto @Tailscale. forever a programmer",
+  "display_name": "David Crawshaw",
+  "fetched_at": "2026-12-06",
+  "followers": 15353,
+  "handle": "davidcrawshaw",
+  "photo": "https://pbs.twimg.com/profile_images/620162501544685568/yc5ug149_400x400.jpg",
+  "profile_url": "https://x.com/davidcrawshaw"
  },
  "dbreunig": {
   "bio": "Writing about and working on AI, DSPy, geo, and data.\n\nTrying to prevent prompt debt and help others build maintainable intelligent applications.",
@@ -412,6 +430,15 @@
   "handle": "hwchase17",
   "photo": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_400x400.jpg",
   "profile_url": "https://x.com/hwchase17"
+ },
+ "ibuildthecloud": {
+  "bio": "I build the things to power the software factory. Past: Rancher Labs co-founder, k3s creator. Member @Ch_JesusChrist",
+  "display_name": "Darren Shepherd",
+  "fetched_at": "2026-12-06",
+  "followers": 36860,
+  "handle": "ibuildthecloud",
+  "photo": "https://pbs.twimg.com/profile_images/482750788519731201/Fcs5tabg_400x400.jpeg",
+  "profile_url": "https://x.com/ibuildthecloud"
  },
  "iruletheworldmo": {
   "bio": "a week of big plans ahead.",
@@ -737,6 +764,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1943787288955084800/QOl7OJMc_400x400.jpg",
   "profile_url": "https://x.com/OfficialLoganK"
  },
+ "onelucasfaria": {
+  "bio": "helping you figure out what's wrong with your MCP @posthog",
+  "display_name": "Lucas Faria",
+  "fetched_at": "2026-12-06",
+  "followers": 716,
+  "handle": "onelucasfaria",
+  "photo": "https://pbs.twimg.com/profile_images/1831706183893221377/4-zDkag3_400x400.jpg",
+  "profile_url": "https://x.com/onelucasfaria"
+ },
  "pamelafox": {
   "bio": "(she/her) Currently a Principal Cloud Advocate in Python at Microsoft.\nHappy Pride! 🏳️‍🌈 🏳️‍🌈 👩🏽‍❤️‍💋‍👩🏼 👨🏼‍❤️‍👨🏿",
   "display_name": "Pamela Fox",
@@ -817,6 +853,15 @@
   "handle": "rblalock",
   "photo": "https://pbs.twimg.com/profile_images/1520195134507425794/JOGd7q2__400x400.jpg",
   "profile_url": "https://x.com/rblalock"
+ },
+ "rhyssullivan": {
+  "bio": "building https://t.co/gIFOwRUrLU - the cloud for personal software. connect all your integrations once, use them with any agent | yc 26",
+  "display_name": "Rhys",
+  "fetched_at": "2026-12-06",
+  "followers": 66646,
+  "handle": "RhysSullivan",
+  "photo": "https://pbs.twimg.com/profile_images/1303727365265203200/0cgHOP3y_400x400.jpg",
+  "profile_url": "https://x.com/RhysSullivan"
  },
  "rlancemartin": {
   "bio": "MTS @anthropicai",
@@ -1060,6 +1105,15 @@
   "handle": "wesbos",
   "photo": "https://pbs.twimg.com/profile_images/877525007185858562/7G9vGTca_400x400.jpg",
   "profile_url": "https://x.com/wesbos"
+ },
+ "xeophon": {
+  "bio": "evals @PrimeIntellect | open models @interconnectsai",
+  "display_name": "Florian Brand",
+  "fetched_at": "2026-12-06",
+  "followers": 19029,
+  "handle": "xeophon",
+  "photo": "https://pbs.twimg.com/profile_images/1708143515824168960/JeSwb2wy_400x400.jpg",
+  "profile_url": "https://x.com/xeophon"
  },
  "yikesawjeez": {
   "bio": "sees sharks, jumps.\n\na generalist agent.\n\nagent chop shop, erry wed\nhttps://t.co/6kkoirwpDG\n\nbuilder-in-residence @latentspacepod\n\nfmr: @swellnetworkio, @elizaos",

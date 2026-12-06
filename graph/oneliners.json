@@ -20,14 +20,14 @@
   "date": "2026-11-25"
  },
  "caspar_br": {
-  "text": "managed-deepagents SDK: 4 ways to provision an agent's cloud sandbox image, baked once into a reusable snapshot.",
-  "tweet_id": "2128960330877546717",
-  "date": "2026-12-04"
+  "text": "Sketch of how an agent's context window evolves (skills, tools, subagents, compaction) in the Managed Deep Agents SDK.",
+  "tweet_id": "2129294427378307438",
+  "date": "2026-12-05"
  },
  "joshpurtell": {
-  "text": "Says GPT-6.2 Sol and Astra are monsters on his autoresearch benchmark, despite the online backlash.",
-  "tweet_id": "2122852757170213351",
-  "date": "2026-11-18"
+  "text": "Conversation with @dexhorthy, casual exchange.",
+  "tweet_id": "2129462243888881976",
+  "date": "2026-12-06"
  },
  "poteto": {
   "text": "Conversation with @dexhorthy, who reacts with surprise (topic unclear).",
@@ -55,8 +55,8 @@
   "date": "2026-12-04"
  },
  "gergelyorosz": {
-  "text": "Conversation with @dexhorthy about companies adding AI to an existing software factory (CI, deploys).",
-  "tweet_id": "2128114887070998743",
+  "text": "Points to Hamel Husain's guest post on evals in The Pragmatic Engineer, which contributors are paid for.",
+  "tweet_id": "2129279944505372911",
   "date": "2026-12-05"
  },
  "grok": {
@@ -100,9 +100,9 @@
   "date": "2026-11-23"
  },
  "joelhooks": {
-  "text": "Conversation with @swyx about Latent Space's light paywall.",
-  "tweet_id": "2124668436634841562",
-  "date": "2026-11-23"
+  "text": "Conversation with @geoffreyhuntley about gaming on the go (Steam Deck, GTA).",
+  "tweet_id": "2129291972011831469",
+  "date": "2026-12-05"
  },
  "pvncher": {
   "text": "Conversation with @geoffreyhuntley about meeting up in Montreal.",
@@ -320,9 +320,9 @@
   "date": "2026-12-01"
  },
  "karlclement": {
-  "text": "Conversation with @hamelhusain about buying the \"Evals for AI Engineers\" book (Kindle vs PDF).",
-  "tweet_id": "2127441960374043126",
-  "date": "2026-12-01"
+  "text": "Conversation with @hamelhusain and @sqs, casual off-topic exchange.",
+  "tweet_id": "2129271519083659488",
+  "date": "2026-12-05"
  },
  "nayshins": {
   "text": "Conversation with @geoffreyhuntley about London.",
@@ -410,9 +410,9 @@
   "date": "2026-12-02"
  },
  "abyssroku": {
-  "text": "Conversation with @kieranklaassen about his upcoming plans for an evals project.",
-  "tweet_id": "2128561780280738291",
-  "date": "2026-12-03"
+  "text": "Conversation with @geoffreyhuntley about food and being a foodie.",
+  "tweet_id": "2129226909070589989",
+  "date": "2026-12-05"
  },
  "birk": {
   "text": "Question to @mitchellh about Rex server stability and NixOS support.",
@@ -445,9 +445,9 @@
   "date": "2026-12-03"
  },
  "anthropicai": {
-  "text": "Jared Kaplan shares Anthropic's pretraining loss trend and the pros and cons of loss as a frontier pace measure.",
-  "tweet_id": "2128932614069444731",
-  "date": "2026-12-04"
+  "text": "Joint statement from Anthropic and OpenAI on recent advances in cryptography.",
+  "tweet_id": "2129264898932899987",
+  "date": "2026-12-05"
  },
  "awesomekling": {
   "text": "Conversation with @GeoffreyHuntley about whether small or big teams win when building is commoditized.",
@@ -503,5 +503,35 @@
   "text": "Conversation with @dexhorthy (emoji reply, topic unclear).",
   "tweet_id": "2128911967893209587",
   "date": "2026-12-04"
+ },
+ "amal_irgashev": {
+  "text": "Built 'Tasks', a ticketing system that coordinates a GTM agent and humans on long projects like marketing campaigns.",
+  "tweet_id": "2129323537613951426",
+  "date": "2026-12-05"
+ },
+ "davidcrawshaw": {
+  "text": "Conversation with @mitsuhiko about vibecoded forks of a project.",
+  "tweet_id": "2129247335385559321",
+  "date": "2026-12-05"
+ },
+ "ibuildthecloud": {
+  "text": "Conversation with @geoffreyhuntley about abandoning a project.",
+  "tweet_id": "2129261593640739157",
+  "date": "2026-12-05"
+ },
+ "onelucasfaria": {
+  "text": "Notes on @CompleteSkeptic's talk 'Where is all the automation': LLMs keep humans in the loop; true automation needs new software.",
+  "tweet_id": "2129416763729211575",
+  "date": "2026-12-06"
+ },
+ "rhyssullivan": {
+  "text": "Conversation with @geoffreyhuntley, a morning greeting.",
+  "tweet_id": "2129103162464452720",
+  "date": "2026-12-05"
+ },
+ "xeophon": {
+  "text": "Conversation with @sqs about 1Password integration for Amp agents.",
+  "tweet_id": "2129326032364933279",
+  "date": "2026-12-05"
  }
 }
