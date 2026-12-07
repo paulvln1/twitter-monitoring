@@ -1,64 +1,59 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "projects": [
   {
-   "title": "Tasks: a ticketing system for a GTM agent",
+   "title": "LangSmith Engine Goals: an agent that improves your agent toward a business goal",
    "tag": "paid",
-   "tweet_url": "https://x.com/amal_irgashev/status/2129323537613951426",
-   "links": [],
-   "what": "A team gave its GTM (sales and marketing) agent its own ticketing system, called Tasks. In plain terms, an internal Linear shared by the agent and the humans.",
-   "how": "The agent proactively spots high-signal work and turns it into tasks for each user in the company. Each task is linked to business entities (accounts, contacts, campaigns), has a clear owner and a concrete action (send an email draft, approve a post). For projects lasting months, such as a full marketing campaign, the agent breaks the work into tasks that wait on each other and go through approvals, and keeps opening new ones until it is done. Every task and step is stored and traceable, so Tasks becomes the company's system of record.",
-   "who": "A concrete case of an agent doing real ops and sales work in a company. Key idea: every knowledge work agent is a coding agent under the hood, so it can use the same tools that already work for coding agents (tickets).",
-   "try": "The tweet does not name the company or give a price. The team announced a series of blog posts. Mostly an architecture pattern to copy."
-  },
-  {
-   "title": "BosunCadre: agents that work from your Jira/Linear/Zendesk",
-   "tag": "paid",
-   "tweet_url": "https://x.com/Acribayik/status/2129277191179674045",
-   "links": [],
-   "what": "A work queue that plugs AI agents into the ticket tracker a team already uses (Jira, Linear, ServiceNow, Zendesk, GitHub and more).",
-   "how": "Tag a ticket and it becomes a task for the agents. They comment on the ticket and move it to In Progress, then Done. Agents can split big jobs into tickets for other agents. When an agent needs a person's decision, the question goes on a 'needs you' list instead of waiting in a chat window. A ticket never closes on its author's say-so: a separate reviewer has to pass the work first.",
-   "who": "Support, IT and ops teams that want agents without changing tools. The agents join the existing queue instead of creating a new one.",
-   "try": "No link, license or price in the tweet. Details are limited."
-  },
-  {
-   "title": "GitHub issues as an agent factory",
-   "tag": "experience report",
-   "tweet_url": "https://x.com/fuzz_loop/status/2129272382040723856",
-   "links": [],
-   "what": "A developer explains how he runs his Claude coding agents continuously, with GitHub issues as the tickets. In plain terms, a small automated Jira whose workers are agents.",
-   "how": "GitHub labels act as a state machine: ready-for-agent, agent-working, agent-review, merged (or ready-for-human with a note). Every 2 minutes, a tick claims issues by priority. Each Claude worker runs in its own worktree, a separate copy of the code, so agents do not step on each other. Every PR must pass adversarial reviewers, agents whose job is to find problems. Shadow reviewers file what they find as new issues, so agents write tickets for agents.",
-   "who": "The most concrete pattern of the day for factory-style vibe coding. It can be reproduced with GitHub and Claude Code, with no paid tool.",
-   "try": "No published repo: it is a recipe to reproduce."
-  },
-  {
-   "title": "Managed Deep Agents: LangChain hosts and runs your agent",
-   "tag": "paid",
-   "tweet_url": "https://x.com/caspar_br/status/2129294427378307438",
+   "tweet_url": "https://x.com/simon_budziak/status/2129517286868328519",
    "links": [
     {
-     "label": "Repo",
-     "url": "https://github.com/langchain-ai/managed-deepagents"
-    },
-    {
      "label": "Site",
-     "url": "https://docs.langchain.com/langsmith/python/managed-deep-agents-overview"
+     "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine"
     }
    ],
-   "what": "You write the agent as a folder of files (instructions, tools, skills, choice of model) and LangSmith runs everything else. In plain terms, a Vercel for agents.",
-   "how": "mda init creates the project, mda dev tests it locally and mda deploy puts it online. Underneath runs the Deep Agents harness: the loop that plans, calls tools, manages a filesystem and delegates to subagents. The service also provides memory, schedules (the agent can run a digest or a reminder without a user message), channels, an MCP endpoint and optional evals. Caspar's sketch shows how the context window fills up with skills, tool calls and subagents, then gets compacted, which MDA handles for you.",
-   "who": "For moving from an agent hacked together locally to an agent that runs continuously for the team, without managing servers.",
-   "try": "Public beta on LangSmith Cloud (US region) and BYOC. The SDK is not open source during the beta. The GitHub repo is only a landing page and issue tracker."
+   "what": "A new feature of LangSmith Engine (LangChain's agent that continuously analyzes what your agents do in production): you give it a goal in plain language, e.g. \"resolve more support tickets on the first try\", and it focuses all its improvement work on that. In short, an automatic quality analyst that judges your agent on a real KPI rather than abstract tests.",
+   "how": "1) You describe the goal (in LangSmith or via a Slack message). 2) Engine proposes a measurable metric. 3) It checks whether that signal already exists in the traces (the detailed log of each agent run: every model call, every tool used); if not, it opens a PR itself to record it. 4) It compares traces that reached the right outcome with those that did not, finds the difference, proposes a fix and tests it on a regression dataset (already-validated cases replayed to check nothing broke). Real example from the blog: their internal Content Studio agent (videos/visuals from Slack) had the goal \"generated content actually gets published\". Engine saw that videos with several small edits were rarely published: a request like \"change the closing slide\" regenerated the whole video and broke approved scenes. Fix: only revise the relevant scene.",
+   "who": "An agent can pass all its evals (automated quality tests) and still not deliver a business result. For any ops agent, define the expected outcome first (e.g. \"the memo is used as-is by the team\") and then measure it.",
+   "try": "In LangSmith (paid), free for new LangSmith Plus users through the end of 2026."
   },
   {
-   "title": "GPT-Live course: building voice agents",
-   "tag": "course",
-   "tweet_url": "https://x.com/aarti_bagul/status/2128859370255458385",
+   "title": "Hermes + Linear: a ticketing tool as the agents' shared brain",
+   "tag": "paid",
+   "tweet_url": "https://x.com/shcallaway/status/2129660094686331385",
    "links": [],
-   "what": "A new course on GPT-Live, OpenAI's real-time voice model. It covers connecting it to your app, customizing it, delegating tasks to a backend model, transcript triggers and evaluating the voice agent.",
-   "how": "Videos with interactive walkthroughs of the key steps and events.",
-   "who": "Useful if you are considering a voice agent (support, lead qualification). Otherwise, skip it.",
-   "try": "Link in the tweet (not opened). Price not given."
+   "what": "@shcallaway explains that his personal Hermes agent \"runs much of Sazabi\" and uses Linear (a modern Jira) to track its tasks. Relayed by @hwchase17 (LangChain CEO) and @sydneyrunkle.",
+   "how": "Instead of keeping its working memory in its context window (the amount of text a model sees at once, which is wiped between sessions), the agent writes its tasks into Linear tickets. Harrison Chase sums up why it works: 1/ Human to Agent: the ticket is the spec and the success criterion; 2/ Agent to Human: the agent asks a question in the ticket and the human answers whenever (async human-in-the-loop); 3/ Agent to Agent: several agents hand work off through the same board, which keeps the state of long-running work.",
+   "who": "A concrete multi-agent setup for companies: a system humans can open at any time to see what agents are doing, and where other agents can be plugged in. The tweet gives no numbers on results.",
+   "try": "Reproducible with any agent that has Linear/Notion/Jira access (via MCP, the standard that connects an external tool to an AI). Linear is paid beyond its free tier."
+  },
+  {
+   "title": "AI lead scoring: why the agent dropped 700 of 800 companies",
+   "tag": "experience report",
+   "tweet_url": "https://x.com/simon_budziak/status/2129627193336545627",
+   "links": [],
+   "what": "A short experience report: their AI lead scorer kept only 100 of 800 companies, even though all 800 had already passed their filters.",
+   "how": "The bug was in the logic, not the model: the scorer gave points for company size again, a criterion already applied by the upstream filter, so it judged the same thing twice. Fix: drop only clear misfits, start everyone else in tier 3, and let signals only lift a company, never throw it out.",
+   "who": "Directly applicable to deal sourcing: when you chain a filter and then AI scoring, make sure the AI does not re-penalize what the filter already validated.",
+   "try": "No tool to install; it is a design principle to apply in your scoring prompt."
+  },
+  {
+   "title": "Amp: the coding agent that browses the web and runs on your machine",
+   "tag": "paid",
+   "tweet_url": "https://x.com/sqs/status/2129797932480401512",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://ampcode.com/news/web-use-in-orbs"
+    },
+    {
+     "label": "Docs",
+     "url": "https://ampcode.com/docs/cli/runners"
+    }
+   ],
+   "what": "@sqs (Amp) points to three recent building blocks: Web Use in Orbs (orbs, the cloud machines where Amp agents run, can now use the web for you, including with your cookies / home IP), macOS Satellites (for Xcode projects) and free local runners (run remotely created tasks on your own machine).",
+   "how": "Based on the page titles: the agent runs in the cloud but can hand part of the work to a machine you control (your Mac, a GPU server). No Amp-hosted GPU orbs yet. Site was not reachable, so details are limited.",
+   "who": "Useful if your agent needs sites where you are logged in or specific hardware. Fairly developer-focused: worth keeping in mind only if you move toward cloud agents.",
+   "try": "Paid product."
   }
  ]
 }

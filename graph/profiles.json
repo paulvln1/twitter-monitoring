@@ -260,6 +260,15 @@
   "photo": "https://pbs.twimg.com/profile_images/620162501544685568/yc5ug149_400x400.jpg",
   "profile_url": "https://x.com/davidcrawshaw"
  },
+ "dboskovic": {
+  "bio": "co-founder / ceo @obvious • building the best software factory-factory in the world • e/acc",
+  "display_name": "David Boskovic",
+  "fetched_at": "2026-12-07",
+  "followers": 4108,
+  "handle": "dboskovic",
+  "photo": "https://pbs.twimg.com/profile_images/1904919163757359104/Tn3aeLGV_400x400.jpg",
+  "profile_url": "https://x.com/dboskovic"
+ },
  "dbreunig": {
   "bio": "Writing about and working on AI, DSPy, geo, and data.\n\nTrying to prevent prompt debt and help others build maintainable intelligent applications.",
   "display_name": "Drew Breunig",
@@ -638,6 +647,24 @@
   "photo": "https://pbs.twimg.com/profile_images/1556885485888237568/HH1iBQNp_400x400.jpg",
   "profile_url": "https://x.com/martin_casado"
  },
+ "matsonj": {
+  "bio": "excel user & data enthusiast. living the dream at MotherDuck",
+  "display_name": "Jacob Matson",
+  "fetched_at": "2026-12-07",
+  "followers": 9169,
+  "handle": "matsonj",
+  "photo": "https://pbs.twimg.com/profile_images/1998409400432918528/1VOeyK7V_400x400.jpg",
+  "profile_url": "https://x.com/matsonj"
+ },
+ "mattbergland": {
+  "bio": "marketing @cognition prev @windsurf (acq)",
+  "display_name": "Matt Bergland",
+  "fetched_at": "2026-12-07",
+  "followers": 3949,
+  "handle": "mattbergland",
+  "photo": "https://pbs.twimg.com/profile_images/1910218869446529024/m9kd-b5Z_400x400.jpg",
+  "profile_url": "https://x.com/mattbergland"
+ },
  "mattzcarey": {
   "bio": "working on mcp, former pro windsurfer 🇲🇹🌊 hype @demodaysai @badagentpod.. occasional angel, built agents @cloudflare",
   "display_name": "Matt Carey",
@@ -764,6 +791,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1943787288955084800/QOl7OJMc_400x400.jpg",
   "profile_url": "https://x.com/OfficialLoganK"
  },
+ "omarsar0": {
+  "bio": "Building and measuring frontier intelligence @dair_ai • Prev: Meta AI | Galactica LLM | Papers with Code | Elastic | PhD",
+  "display_name": "elvis",
+  "fetched_at": "2026-12-07",
+  "followers": 333087,
+  "handle": "omarsar0",
+  "photo": "https://pbs.twimg.com/profile_images/939313677647282181/vZjFWtAn_400x400.jpg",
+  "profile_url": "https://x.com/omarsar0"
+ },
  "onelucasfaria": {
   "bio": "helping you figure out what's wrong with your MCP @posthog",
   "display_name": "Lucas Faria",
@@ -790,6 +826,15 @@
   "handle": "patloeber",
   "photo": "https://pbs.twimg.com/profile_images/1960117571232964608/Tpnsw5cD_400x400.jpg",
   "profile_url": "https://x.com/patloeber"
+ },
+ "paw_lean": {
+  "bio": "🌸 Developer Experience @OpenAI, prev @vercel\n💜 Sharing thoughts in pixels since '08 \n🏋️‍♀️ Powered by endorphins",
+  "display_name": "Pauline P. Narvas",
+  "fetched_at": "2026-12-07",
+  "followers": 23883,
+  "handle": "paw_lean",
+  "photo": "https://pbs.twimg.com/profile_images/2058057386003169280/yPtwWxIe_400x400.jpg",
+  "profile_url": "https://x.com/paw_lean"
  },
  "pepicrft": {
   "bio": "CEO @tuistdev \n\nEx @shopify, @soundcloud",
@@ -844,6 +889,15 @@
   "handle": "rasbt",
   "photo": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_400x400.jpg",
   "profile_url": "https://x.com/rasbt"
+ },
+ "raveeshbhalla": {
+  "bio": "Meat proxy @orizuai. Ex-Netflix, LinkedIn | I tinker, therefore I am",
+  "display_name": "Raveesh 折図",
+  "fetched_at": "2026-12-07",
+  "followers": 2776,
+  "handle": "raveeshbhalla",
+  "photo": "https://pbs.twimg.com/profile_images/2037322823111409664/STSYgCyo_400x400.jpg",
+  "profile_url": "https://x.com/raveeshbhalla"
  },
  "rblalock": {
   "bio": "Founder Agentuity / The Agent Company\nBon archer, bonnes flèches",
@@ -916,6 +970,15 @@
   "handle": "seldo",
   "photo": "https://pbs.twimg.com/profile_images/1542314254404968450/uhyBAb1e_400x400.jpg",
   "profile_url": "https://x.com/seldo"
+ },
+ "shcallaway": {
+  "bio": "Founder @sazabi ◆ Creator @cvedotnow ◆ o11y/Security/DevOps/Infra ◆  Early Eng @brexHQ ◆ 2x @ycombinator",
+  "display_name": "Sherwood",
+  "fetched_at": "2026-12-07",
+  "followers": 7951,
+  "handle": "shcallaway",
+  "photo": "https://pbs.twimg.com/profile_images/2070193189575921664/9cnmRtL0_400x400.jpg",
+  "profile_url": "https://x.com/shcallaway"
  },
  "simon_budziak": {
   "bio": "Custom AI agents that solve your business problems | CEO @ Soba Labs | @LangChain Ambassador",
@@ -1024,6 +1087,15 @@
   "handle": "tenderlove",
   "photo": "https://pbs.twimg.com/profile_images/1372299370691842052/KHLAURcj_400x400.jpg",
   "profile_url": "https://x.com/tenderlove"
+ },
+ "thdxr": {
+  "bio": "building @opencode at @anomalyco\nnot the ceo",
+  "display_name": "dax",
+  "fetched_at": "2026-12-07",
+  "followers": 197671,
+  "handle": "thdxr",
+  "photo": "https://pbs.twimg.com/profile_images/1602333093485891584/mmVqjFNI_400x400.jpg",
+  "profile_url": "https://x.com/thdxr"
  },
  "theo": {
   "bio": "Full time CEO @t3dotcodes & @t3dotchat. Part time YouTuber, investor, and developer",
