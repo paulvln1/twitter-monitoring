@@ -1,59 +1,73 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "projects": [
   {
-   "title": "LangSmith Engine Goals: an agent that improves your agent toward a business goal",
-   "tag": "paid",
-   "tweet_url": "https://x.com/simon_budziak/status/2129517286868328519",
+   "title": "Quail: SQL that asks an AI a question on every row",
+   "tag": "open source",
+   "tweet_url": "https://x.com/HamelHusain/status/2130003658280751454",
    "links": [
     {
-     "label": "Site",
-     "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine"
-    }
-   ],
-   "what": "A new feature of LangSmith Engine (LangChain's agent that continuously analyzes what your agents do in production): you give it a goal in plain language, e.g. \"resolve more support tickets on the first try\", and it focuses all its improvement work on that. In short, an automatic quality analyst that judges your agent on a real KPI rather than abstract tests.",
-   "how": "1) You describe the goal (in LangSmith or via a Slack message). 2) Engine proposes a measurable metric. 3) It checks whether that signal already exists in the traces (the detailed log of each agent run: every model call, every tool used); if not, it opens a PR itself to record it. 4) It compares traces that reached the right outcome with those that did not, finds the difference, proposes a fix and tests it on a regression dataset (already-validated cases replayed to check nothing broke). Real example from the blog: their internal Content Studio agent (videos/visuals from Slack) had the goal \"generated content actually gets published\". Engine saw that videos with several small edits were rarely published: a request like \"change the closing slide\" regenerated the whole video and broke approved scenes. Fix: only revise the relevant scene.",
-   "who": "An agent can pass all its evals (automated quality tests) and still not deliver a business result. For any ops agent, define the expected outcome first (e.g. \"the memo is used as-is by the team\") and then measure it.",
-   "try": "In LangSmith (paid), free for new LangSmith Plus users through the end of 2026."
-  },
-  {
-   "title": "Hermes + Linear: a ticketing tool as the agents' shared brain",
-   "tag": "paid",
-   "tweet_url": "https://x.com/shcallaway/status/2129660094686331385",
-   "links": [],
-   "what": "@shcallaway explains that his personal Hermes agent \"runs much of Sazabi\" and uses Linear (a modern Jira) to track its tasks. Relayed by @hwchase17 (LangChain CEO) and @sydneyrunkle.",
-   "how": "Instead of keeping its working memory in its context window (the amount of text a model sees at once, which is wiped between sessions), the agent writes its tasks into Linear tickets. Harrison Chase sums up why it works: 1/ Human to Agent: the ticket is the spec and the success criterion; 2/ Agent to Human: the agent asks a question in the ticket and the human answers whenever (async human-in-the-loop); 3/ Agent to Agent: several agents hand work off through the same board, which keeps the state of long-running work.",
-   "who": "A concrete multi-agent setup for companies: a system humans can open at any time to see what agents are doing, and where other agents can be plugged in. The tweet gives no numbers on results.",
-   "try": "Reproducible with any agent that has Linear/Notion/Jira access (via MCP, the standard that connects an external tool to an AI). Linear is paid beyond its free tier."
-  },
-  {
-   "title": "AI lead scoring: why the agent dropped 700 of 800 companies",
-   "tag": "experience report",
-   "tweet_url": "https://x.com/simon_budziak/status/2129627193336545627",
-   "links": [],
-   "what": "A short experience report: their AI lead scorer kept only 100 of 800 companies, even though all 800 had already passed their filters.",
-   "how": "The bug was in the logic, not the model: the scorer gave points for company size again, a criterion already applied by the upstream filter, so it judged the same thing twice. Fix: drop only clear misfits, start everyone else in tier 3, and let signals only lift a company, never throw it out.",
-   "who": "Directly applicable to deal sourcing: when you chain a filter and then AI scoring, make sure the AI does not re-penalize what the filter already validated.",
-   "try": "No tool to install; it is a design principle to apply in your scoring prompt."
-  },
-  {
-   "title": "Amp: the coding agent that browses the web and runs on your machine",
-   "tag": "paid",
-   "tweet_url": "https://x.com/sqs/status/2129797932480401512",
-   "links": [
-    {
-     "label": "Site",
-     "url": "https://ampcode.com/news/web-use-in-orbs"
+     "label": "Repo",
+     "url": "https://github.com/fsdatalab/quail"
     },
     {
-     "label": "Docs",
-     "url": "https://ampcode.com/docs/cli/runners"
+     "label": "Site",
+     "url": "https://luma.com/ai-sql"
     }
    ],
-   "what": "@sqs (Amp) points to three recent building blocks: Web Use in Orbs (orbs, the cloud machines where Amp agents run, can now use the web for you, including with your cookies / home IP), macOS Satellites (for Xcode projects) and free local runners (run remotely created tasks on your own machine).",
-   "how": "Based on the page titles: the agent runs in the cloud but can hand part of the work to a machine you control (your Mac, a GPU server). No Amp-hosted GPU orbs yet. Site was not reachable, so details are limited.",
-   "who": "Useful if your agent needs sites where you are logged in or specific hardware. Fairly developer-focused: worth keeping in mind only if you move toward cloud agents.",
-   "try": "Paid product."
+   "what": "A SQL engine from CMU's Full Stack Data Lab where you write AI functions straight into your query. Put simply: a normal SELECT ... WHERE, but the filter can be 'is this customer message annoyed?'.",
+   "how": "You add functions such as AI.IF (yes/no), AI.SCORE (0 to 1), AI.CLASSIFY (picks a label from your list), AI.EXTRACT (pulls a passage) or AI.MAP (free answer). For each row, Quail sends the text to a small open-source model (Qwen3, Qwen3.5...) on a GPU. Its trick: it plans the SQL query and the model calls together, to reuse the KV cache (the model's computation memory) as much as possible and to run the model only on rows that passed the filters. Claimed to be much faster and cheaper than Snowflake or BigQuery AI functions.",
+   "who": "Hamel Husain, a reference on evals, predicts it will become critical infrastructure. Agent traces (the full log of prompts, tool calls and answers) mix structured data and free text: plain SQL finds failed tool calls, an AI function judges whether the tone is right. For a support or sales agent in production, that is how you audit thousands of conversations.",
+   "try": "MIT license, pip install quail-engine (Python 3.12); needs a CUDA GPU (H100/B200 for larger models) or a remote Quail Server. Tutorial by Shreya Shankar on Friday Dec 11 at 8am PT, recording sent to sign-ups. Site not reachable, info from the GitHub README; star count not checked."
+  },
+  {
+   "title": "OpenClaw Advisor: a second agent that watches the first",
+   "tag": "open source",
+   "tweet_url": "https://x.com/openclaw/status/2130143852715806732",
+   "links": [],
+   "what": "A new OpenClaw feature (Peter Steinberger's open-source agent) that keeps reviewing an agent's work during long tasks. Put simply: a site foreman who checks on the worker.",
+   "how": "An agent left alone for a long time drifts and burns time and tokens (billed units of text). Advisor forks the session (copies the conversation with all its context) in the background; the copy audits the work and nudges the main agent back on track if it goes off course.",
+   "who": "Anyone who runs agents unattended (ops automations, big vibe-coding refactors). It is the multi-agent 'worker + supervisor' pattern. Related: the better-prompt plugin, which forks the chat, reads your code and rewrites your prompt more precisely.",
+   "try": "Built into OpenClaw (open source). Docs site not reachable, details limited to the tweet."
+  },
+  {
+   "title": "Free Social API: your agent reads Reddit, TikTok and YouTube for free",
+   "tag": "open source",
+   "tweet_url": "https://x.com/shengkunye/status/2130008191815864408",
+   "links": [],
+   "what": "A free, open-source API that gives an agent read access to Reddit, TikTok and YouTube.",
+   "how": "Your agent calls the API as a tool (a function the agent can trigger) and gets posts, videos and creators back. Announced use cases: find and vet creators (scored by @typesafeai's Jev model), track mentions of you and your competitors, spot trending posts and hooks.",
+   "who": "Automated marketing, growth and sales monitoring. For a VC fund: tracking the social traction of a portfolio company or a target. Relayed by CompleteSkeptic (9,500+ likes).",
+   "try": "Free and open source per the announcement. Link truncated in the data, site not checked: details limited to the tweet."
+  },
+  {
+   "title": "Rex Server: agent actions in the terminal, visible and controllable",
+   "tag": "paid",
+   "tweet_url": "https://x.com/mitchellh/status/2130050786050908635",
+   "links": [],
+   "what": "The next version of the server for Rex, Mitchell Hashimoto's terminal, adding a real framework for agents.",
+   "how": "The remote session execution API creates a minimized terminal block in the target session, so every automated (especially agentic) action stays visible to a human who can reopen it. The server cannot run programs on its own: the block must exist, be enabled and allow it. Admins will be able to disable sensitive features through policy pushed by MDM tools like Jamf or Intune. On security: months of fuzzing, external audits, and a vulnerability disclosure program in the works. Lua scripting (which agents write well) is improved.",
+   "who": "Company IT teams that want to let agents act in developers' terminals without losing control. Key principle: everything the agent does must be viewable.",
+   "try": "Announced for the next version, price not stated. Fairly niche unless you manage a fleet of machines."
+  },
+  {
+   "title": "Bombadil: a bot that tries to break your web or terminal app",
+   "tag": "open source",
+   "tweet_url": "https://x.com/owickstrom/status/2129865625791082712",
+   "links": [
+    {
+     "label": "Repo",
+     "url": "https://github.com/antithesishq/bombadil"
+    },
+    {
+     "label": "Site",
+     "url": "https://antithesishq.github.io/bombadil/terminal/3.4.3-formulas.html"
+    }
+   ],
+   "what": "A property-based testing tool for web and terminal UIs from Antithesis. Instead of scripting 'click here then check that', you describe rules that must always hold, and Bombadil explores the app on its own to break them.",
+   "how": "You write temporal logic formulas (conditions over time) in TypeScript: always(x) (x true at every step), eventually(x) (x ends up true), next(x) (true at the next step). Example from the docs: if a command is submitted, a loading indicator shows and eventually disappears. Bombadil acts on the app and checks the rules at every step.",
+   "who": "A coding agent needs a reliable, automatic judge. dexhorthy cites it in his software factory advice (fight slop with deterministic tools) and hosts a livestream with its creator on Dec 8 at 11am PT.",
+   "try": "Open source, available (manual v0.8.1). Runs locally, in CI or inside Antithesis. License and stars not checked."
   }
  ]
 }

@@ -1016,6 +1016,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1519180377604034560/NxI03WYE_400x400.jpg",
   "profile_url": "https://x.com/sqs"
  },
+ "stefania_druga": {
+  "bio": "Staff Research Scientist @SakanaAILabs RSI Lab, \nalumni @GoogleDeepMind @mit",
+  "display_name": "Stefania Druga @NeurIPS 🐨",
+  "fetched_at": "2026-12-08",
+  "followers": 13585,
+  "handle": "Stefania_druga",
+  "photo": "https://pbs.twimg.com/profile_images/2100067508938231808/xf4-xwXo_400x400.jpg",
+  "profile_url": "https://x.com/Stefania_druga"
+ },
  "steipete": {
   "bio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.\n@OpenClaw🦞 + @OpenAI",
   "display_name": "Peter Steinberger",
@@ -1168,6 +1177,15 @@
   "handle": "typesafeai",
   "photo": "https://pbs.twimg.com/profile_images/2100293691227447296/bVoZ2u00_400x400.jpg",
   "profile_url": "https://x.com/typesafeai"
+ },
+ "varungodbole": {
+  "bio": "ex-@GoogleDeepMind. Used to work on Gemini. Taking a sabbatical to explore my curiosity.",
+  "display_name": "Varun Godbole",
+  "fetched_at": "2026-12-08",
+  "followers": 1473,
+  "handle": "VarunGodbole",
+  "photo": "https://pbs.twimg.com/profile_images/2052225181263732736/LX7_8jOf_400x400.jpg",
+  "profile_url": "https://x.com/VarunGodbole"
  },
  "wesbos": {
   "bio": "Fullstack Dev ❯ @SyntaxFM  Youtuber ❯  AI Enjoyer  ❯  Hardware Tinkerer  ❯  Posts 🔥 Tips",

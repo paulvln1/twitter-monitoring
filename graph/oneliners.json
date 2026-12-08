@@ -15,9 +15,9 @@
   "date": "2026-11-17"
  },
  "theo": {
-  "text": "Conversation with @swyx about telemetry drama in open source projects.",
-  "tweet_id": "2125316769858683312",
-  "date": "2026-11-25"
+  "text": "Conversation with @kieranklaassen, who says a tool Theo showed is 'not bad at all'.",
+  "tweet_id": "2130156396742414382",
+  "date": "2026-12-08"
  },
  "caspar_br": {
   "text": "Sketch of how an agent's context window evolves (skills, tools, subagents, compaction) in the Managed Deep Agents SDK.",
@@ -40,9 +40,9 @@
   "date": "2026-12-02"
  },
  "tenderlove": {
-  "text": "Praise for Rex, Mitchell Hashimoto's new remote-terminal product.",
-  "tweet_id": "2128592288276431144",
-  "date": "2026-12-03"
+  "text": "Asked how Rex's terminal knows program icons; @mitchellh says icons are human-curated.",
+  "tweet_id": "2130026035446157702",
+  "date": "2026-12-07"
  },
  "trq212": {
   "text": "Conversation with @jxnlco after trq212 joined OpenAI.",
@@ -50,14 +50,14 @@
   "date": "2026-11-29"
  },
  "aidotengineer": {
-  "text": "Workshop clip: review agent PRs database first, then API, then UI, with evidence of what changed (Factory).",
-  "tweet_id": "2128942423346753694",
-  "date": "2026-12-04"
+  "text": "Conversation with @dexhorthy about AI Engineer conference talks (Lucas Meijer's talk on reviewing agent code).",
+  "tweet_id": "2130051727718302086",
+  "date": "2026-12-07"
  },
  "gergelyorosz": {
-  "text": "Points to Hamel Husain's guest post on evals in The Pragmatic Engineer, which contributors are paid for.",
-  "tweet_id": "2129279944505372911",
-  "date": "2026-12-05"
+  "text": "Conversation with @mitsuhiko about a list of tech speakers including Claire Vo and Bryan Cantrill.",
+  "tweet_id": "2129914323405549851",
+  "date": "2026-12-07"
  },
  "grok": {
   "text": "Conversation with @dexhorthy about whether a human could type 10k lines of code in a weekend.",
@@ -65,9 +65,9 @@
   "date": "2026-12-01"
  },
  "zeeg": {
-  "text": "Conversation with @dexhorthy, a light reply about coffee.",
-  "tweet_id": "2125620240835101034",
-  "date": "2026-11-25"
+  "text": "Conversation with @mitsuhiko, who calls an AI-generated simulation 'depressive'.",
+  "tweet_id": "2130042504179515530",
+  "date": "2026-12-07"
  },
  "ajambrosino": {
   "text": "ChatGPT update: Space for Plus, new visual design, rebuilt threads, faster pages and more reliable Codex Remote.",
@@ -170,9 +170,9 @@
   "date": "2026-11-24"
  },
  "hanchunglee": {
-  "text": "Encourages people to learn evals, calling it a valuable and difficult skill.",
-  "tweet_id": "2129694723963269341",
-  "date": "2026-12-06"
+  "text": "Conversation with @HamelHusain about career paths and data science.",
+  "tweet_id": "2130015124102811734",
+  "date": "2026-12-07"
  },
  "ivanleomk": {
   "text": "Conversation with @geoffreyhuntley about meeting up; Geoffrey says he'll be back around the 9th.",
@@ -215,9 +215,9 @@
   "date": "2026-12-04"
  },
  "nateberkopec": {
-  "text": "Remark that even Greg Brockman still runs agents on his laptop: 'we are so early'.",
-  "tweet_id": "2128451773706993816",
-  "date": "2026-12-03"
+  "text": "Banter with @kieranklaassen in a thread with @paolino.",
+  "tweet_id": "2129871953746186391",
+  "date": "2026-12-07"
  },
  "danshipper": {
   "text": "Recommends DSPy to auto-write prompts from examples and a scoring function; links @hammer_mt's guide.",
@@ -310,9 +310,9 @@
   "date": "2026-12-03"
  },
  "bebischof": {
-  "text": "Conversation with @dexhorthy about a shared screenshot.",
-  "tweet_id": "2129739764031197333",
-  "date": "2026-12-07"
+  "text": "Announcement of a new edition of the Theory Ventures hackathon.",
+  "tweet_id": "2130082045917634825",
+  "date": "2026-12-08"
  },
  "grashalm_": {
   "text": "Conversation with @mitchellh about which product category Rex fits in and shipping something concrete first.",
@@ -340,9 +340,9 @@
   "date": "2026-11-30"
  },
  "sama": {
-  "text": "The original Nov 2022 ChatGPT launch tweet, quoted for ChatGPT's 4th anniversary.",
-  "tweet_id": "1598038815599661056",
-  "date": "2026-12-01"
+  "text": "Suggests asking ChatGPT's 'dot' agent to cancel subscriptions and find refunds to pay for Plus.",
+  "tweet_id": "2129644484980085159",
+  "date": "2026-12-07"
  },
  "theprimeagen": {
   "text": "Conversation with @zachlloydtweets about what a software factory is: infra to codify and measure agent use.",
@@ -375,9 +375,9 @@
   "date": "2026-12-03"
  },
  "lennysan": {
-  "text": "Conversation with @HamelHusain, pointing to benchmark auditor @xeophon.",
-  "tweet_id": "2128176713356169676",
-  "date": "2026-12-02"
+  "text": "Takeaways from Serval's podcast: FDE roles up ~400%, $3B company with no product managers.",
+  "tweet_id": "2129957904593928594",
+  "date": "2026-12-07"
  },
  "lulumeservey": {
   "text": "Conversation with @dbreunig about attempts that fall apart when several examples are compared side by side.",
@@ -455,9 +455,9 @@
   "date": "2026-12-05"
  },
  "creatine_cycle": {
-  "text": "Conversation with @GeoffreyHuntley (short reply, topic unclear).",
-  "tweet_id": "2128311274727702969",
-  "date": "2026-12-05"
+  "text": "Banter with @dexhorthy about reading AI-generated 'Claude slop'.",
+  "tweet_id": "2130055534502166728",
+  "date": "2026-12-07"
  },
  "eulerfx": {
   "text": "Adds systems-engineering patterns to @swyx's list: admission control, backpressure, throttling, idempotency.",
@@ -555,8 +555,8 @@
   "date": "2026-12-07"
  },
  "paw_lean": {
-  "text": "Conversation with @GeoffreyHuntley, who replies \"don't hate the player, hate the game\".",
-  "tweet_id": "2129787334086238648",
+  "text": "Off-topic chat with @GeoffreyHuntley about World of Warcraft.",
+  "tweet_id": "2129791507938873758",
   "date": "2026-12-07"
  },
  "raveeshbhalla": {
@@ -570,8 +570,18 @@
   "date": "2026-12-06"
  },
  "thdxr": {
-  "text": "Complains about constant DMs asking him to promote product launches or inference products in opencode.",
-  "tweet_id": "2129598895818993799",
-  "date": "2026-12-06"
+  "text": "Conversation with @swyx, joking about how to start or buy a hotel.",
+  "tweet_id": "2129958588185735579",
+  "date": "2026-12-07"
+ },
+ "stefania_druga": {
+  "text": "Recap of @swyx's AIE Sydney keynote on systems thinking for AI engineering beyond vibe-coded apps.",
+  "tweet_id": "2129739750013825284",
+  "date": "2026-12-07"
+ },
+ "varungodbole": {
+  "text": "Conversation with @dexhorthy about the Bombadil livestream with @owickstrom on Twitch.",
+  "tweet_id": "2130064114877898766",
+  "date": "2026-12-07"
  }
 }
