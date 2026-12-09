@@ -206,6 +206,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1490182599981125634/ex0Jezvf_400x400.jpg",
   "profile_url": "https://x.com/charliermarsh"
  },
+ "chatgpt": {
+  "bio": "ChatGPT is for the people.",
+  "display_name": "ChatGPT",
+  "fetched_at": "2026-12-09",
+  "followers": 832958,
+  "handle": "ChatGPT",
+  "photo": "https://pbs.twimg.com/profile_images/2081980424666935296/qU5G7mQg_400x400.jpg",
+  "profile_url": "https://x.com/ChatGPT"
+ },
  "claudeai": {
   "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.",
   "display_name": "Claude",
@@ -377,6 +386,15 @@
   "photo": "https://pbs.twimg.com/profile_images/673095429748350976/ei5eeouV_400x400.png",
   "profile_url": "https://x.com/GergelyOrosz"
  },
+ "giffmana": {
+  "bio": "Researcher (now: Meta. ex:  OpenAI, DeepMind, Brain, RWTH Aachen), Gamer, Hacker, Belgian. Anon feedback: https://t.co/xe2XUqkKit\n✗DMs → email",
+  "display_name": "Lucas Beyer (bl16)",
+  "fetched_at": "2026-12-09",
+  "followers": 162004,
+  "handle": "giffmana",
+  "photo": "https://pbs.twimg.com/profile_images/378800000845687873/37bba4f807fe3a2c644a252f8191338d_400x400.jpeg",
+  "profile_url": "https://x.com/giffmana"
+ },
  "grashalm_": {
   "bio": "PL/VM/Compilers at Oracle. Working on Truffle/Graal. \nME/CFS Caretaker and Activist (https://t.co/gWxW16A5Op). \nAustrian expat in Zurich.\nhttps://t.co/piKOfYIYCL",
   "display_name": "Christian Humer",
@@ -484,6 +502,15 @@
   "handle": "JamesonZaballos",
   "photo": "https://pbs.twimg.com/profile_images/1481752337416925186/KuT8Hku5_400x400.jpg",
   "profile_url": "https://x.com/JamesonZaballos"
+ },
+ "jarredsumner": {
+  "bio": "building @bunjavascript at @anthropicai. formerly: @stripe (twice) @thielfellowship. high school dropout. npm i -g bun",
+  "display_name": "Jarred Sumner",
+  "fetched_at": "2026-12-09",
+  "followers": 205887,
+  "handle": "jarredsumner",
+  "photo": "https://pbs.twimg.com/profile_images/1342417825483300864/Vz4ChOFG_400x400.jpg",
+  "profile_url": "https://x.com/jarredsumner"
  },
  "jatingargiitk": {
   "bio": "Building with AI coding agents and posting what actually works. AI @AudaciousHQ. Ex-CTO @GoCodeoAI. IIT Kanpur",
@@ -926,6 +953,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1999948423018221568/s2XL2-On_400x400.jpg",
   "profile_url": "https://x.com/RLanceMartin"
  },
+ "robinebers": {
+  "bio": "I hired 50+ video editors before I remembered I'm a software engineer. So I built The Attention Machine to help coaches get more leads from their content.",
+  "display_name": "Robin Ebers",
+  "fetched_at": "2026-12-09",
+  "followers": 9308,
+  "handle": "robinebers",
+  "photo": "https://pbs.twimg.com/profile_images/2047163163536498688/vRd6CUhl_400x400.jpg",
+  "profile_url": "https://x.com/robinebers"
+ },
  "ryancarson": {
   "bio": "Dad, Dev, CEO, 4x Founder. \nBuilding @HelloUntangle - AI for family law",
   "display_name": "Ryan Carson",
@@ -979,6 +1015,24 @@
   "handle": "shcallaway",
   "photo": "https://pbs.twimg.com/profile_images/2070193189575921664/9cnmRtL0_400x400.jpg",
   "profile_url": "https://x.com/shcallaway"
+ },
+ "shrekoverflow": {
+  "bio": "Good security is planning to keep things safe after all the tools have failed, anything else is just theater.",
+  "display_name": "ShrekOverflow",
+  "fetched_at": "2026-12-09",
+  "followers": 799,
+  "handle": "ShrekOverflow",
+  "photo": "https://pbs.twimg.com/profile_images/2128939875424755712/XLHUTVbE_400x400.jpg",
+  "profile_url": "https://x.com/ShrekOverflow"
+ },
+ "shubhamintech": {
+  "bio": "ceo agnost ai (yc s26) • we find where ai agents silently fail, then train better models to run them",
+  "display_name": "shubham",
+  "fetched_at": "2026-12-09",
+  "followers": 4835,
+  "handle": "ShubhamInTech",
+  "photo": "https://pbs.twimg.com/profile_images/1889217496038989825/3o08-7S4_400x400.jpg",
+  "profile_url": "https://x.com/ShubhamInTech"
  },
  "simon_budziak": {
   "bio": "Custom AI agents that solve your business problems | CEO @ Soba Labs | @LangChain Ambassador",

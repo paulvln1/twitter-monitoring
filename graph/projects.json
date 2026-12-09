@@ -1,73 +1,69 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "projects": [
   {
-   "title": "Quail: SQL that asks an AI a question on every row",
+   "title": "Persistent Agent (LangChain): an always-on team agent, plus a white paper on how to build it",
    "tag": "open source",
-   "tweet_url": "https://x.com/HamelHusain/status/2130003658280751454",
+   "tweet_url": "https://x.com/LangChain/status/2130360468778999901",
    "links": [
     {
      "label": "Repo",
-     "url": "https://github.com/fsdatalab/quail"
+     "url": "https://github.com/langchain-samples/Persistent-Agent"
     },
     {
      "label": "Site",
-     "url": "https://luma.com/ai-sql"
+     "url": "https://www.langchain.com/blog/building-persistent-agents"
     }
    ],
-   "what": "A SQL engine from CMU's Full Stack Data Lab where you write AI functions straight into your query. Put simply: a normal SELECT ... WHERE, but the filter can be 'is this customer message annoyed?'.",
-   "how": "You add functions such as AI.IF (yes/no), AI.SCORE (0 to 1), AI.CLASSIFY (picks a label from your list), AI.EXTRACT (pulls a passage) or AI.MAP (free answer). For each row, Quail sends the text to a small open-source model (Qwen3, Qwen3.5...) on a GPU. Its trick: it plans the SQL query and the model calls together, to reuse the KV cache (the model's computation memory) as much as possible and to run the model only on rows that passed the filters. Claimed to be much faster and cheaper than Snowflake or BigQuery AI functions.",
-   "who": "Hamel Husain, a reference on evals, predicts it will become critical infrastructure. Agent traces (the full log of prompts, tool calls and answers) mix structured data and free text: plain SQL finds failed tool calls, an AI function judges whether the tone is right. For a support or sales agent in production, that is how you audit thousands of conversations.",
-   "try": "MIT license, pip install quail-engine (Python 3.12); needs a CUDA GPU (H100/B200 for larger models) or a remote Quail Server. Tutorial by Shreya Shankar on Friday Dec 11 at 8am PT, recording sent to sign-ups. Site not reachable, info from the GitHub README; star count not checked."
+   "what": "LangChain published a 42-minute white paper on \"persistent agents\" and an open source template: a Slack bot that acts as an assistant for a whole team. Put simply, an AI colleague that never switches off between two messages (\"think Muse or Instinct, but for the enterprise\", says the README).",
+   "how": "A persistent agent has 4 traits. (1) Goal-oriented: it is given an outcome to reach (\"grow the blog's readership\") rather than a task (\"write this article\"), with a metric to track its progress. (2) Always-on: it wakes up on events (a new lead in Salesforce, an email, a Slack message), on schedules set by the developer, or on schedules it sets for itself (proactive). (3) Self-improving: it learns from its past runs. (4) Multiplayer: several people talk to it, inside the tools they already use. The template adds per-user memory, a nightly job (\"Dreaming\") that cleans up and consolidates that memory, \"playbooks\" (the in-house workflows you want it to follow), research subagents running in the background, access to Gmail/GitHub/Slack/Linear through an MCP gateway (MCP = a standard plug for connecting tools to an AI) and web browsing.",
+   "who": "This is exactly the \"agents in companies\" topic. The paper gives concrete cases: LangChain's GTM agent which, when a lead comes in, first checks for reasons not to reach out (a recent support ticket, a teammate's email), then does the research and sends the rep a draft in Slack to approve; Harmonic (deal sourcing platform for VCs), whose Scout agent schedules itself (\"every Monday, show me the deals our competitors made last week\"); Actively, which reorganized its sales agents around \"motions\" (one job, e.g. outbound, across all accounts) so that one correction from a rep applies everywhere at once.",
+   "try": "Template under the MIT license, but it needs a LangSmith Plus or Enterprise workspace (paid), an Anthropic or OpenAI key and a Slack workspace where you can install the app. One-command deploy (uv run mda deploy). GitHub stars not checked."
   },
   {
-   "title": "OpenClaw Advisor: a second agent that watches the first",
-   "tag": "open source",
-   "tweet_url": "https://x.com/openclaw/status/2130143852715806732",
-   "links": [],
-   "what": "A new OpenClaw feature (Peter Steinberger's open-source agent) that keeps reviewing an agent's work during long tasks. Put simply: a site foreman who checks on the worker.",
-   "how": "An agent left alone for a long time drifts and burns time and tokens (billed units of text). Advisor forks the session (copies the conversation with all its context) in the background; the copy audits the work and nudges the main agent back on track if it goes off course.",
-   "who": "Anyone who runs agents unattended (ops automations, big vibe-coding refactors). It is the multi-agent 'worker + supervisor' pattern. Related: the better-prompt plugin, which forks the chat, reads your code and rewrites your prompt more precisely.",
-   "try": "Built into OpenClaw (open source). Docs site not reachable, details limited to the tweet."
-  },
-  {
-   "title": "Free Social API: your agent reads Reddit, TikTok and YouTube for free",
-   "tag": "open source",
-   "tweet_url": "https://x.com/shengkunye/status/2130008191815864408",
-   "links": [],
-   "what": "A free, open-source API that gives an agent read access to Reddit, TikTok and YouTube.",
-   "how": "Your agent calls the API as a tool (a function the agent can trigger) and gets posts, videos and creators back. Announced use cases: find and vet creators (scored by @typesafeai's Jev model), track mentions of you and your competitors, spot trending posts and hooks.",
-   "who": "Automated marketing, growth and sales monitoring. For a VC fund: tracking the social traction of a portfolio company or a target. Relayed by CompleteSkeptic (9,500+ likes).",
-   "try": "Free and open source per the announcement. Link truncated in the data, site not checked: details limited to the tweet."
-  },
-  {
-   "title": "Rex Server: agent actions in the terminal, visible and controllable",
+   "title": "QuickBooks in Claude: AI-run small business accounting, with human approval",
    "tag": "paid",
-   "tweet_url": "https://x.com/mitchellh/status/2130050786050908635",
-   "links": [],
-   "what": "The next version of the server for Rex, Mitchell Hashimoto's terminal, adding a real framework for agents.",
-   "how": "The remote session execution API creates a minimized terminal block in the target session, so every automated (especially agentic) action stays visible to a human who can reopen it. The server cannot run programs on its own: the block must exist, be enabled and allow it. Admins will be able to disable sensitive features through policy pushed by MDM tools like Jamf or Intune. On security: months of fuzzing, external audits, and a vulnerability disclosure program in the works. Lua scripting (which agents write well) is improved.",
-   "who": "Company IT teams that want to let agents act in developers' terminals without losing control. Key principle: everything the agent does must be viewable.",
-   "try": "Announced for the next version, price not stated. Fairly niche unless you manage a fleet of machines."
-  },
-  {
-   "title": "Bombadil: a bot that tries to break your web or terminal app",
-   "tag": "open source",
-   "tweet_url": "https://x.com/owickstrom/status/2129865625791082712",
+   "tweet_url": "https://x.com/claudeai/status/2130290328305565878",
    "links": [
     {
-     "label": "Repo",
-     "url": "https://github.com/antithesishq/bombadil"
-    },
-    {
      "label": "Site",
-     "url": "https://antithesishq.github.io/bombadil/terminal/3.4.3-formulas.html"
+     "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude"
     }
    ],
-   "what": "A property-based testing tool for web and terminal UIs from Antithesis. Instead of scripting 'click here then check that', you describe rules that must always hold, and Bombadil explores the app on its own to break them.",
-   "how": "You write temporal logic formulas (conditions over time) in TypeScript: always(x) (x true at every step), eventually(x) (x ends up true), next(x) (true at the next step). Example from the docs: if a command is submitted, a loading indicator shows and eventually disappears. Bombadil acts on the app and checks the rules at every step.",
-   "who": "A coding agent needs a reliable, automatic judge. dexhorthy cites it in his software factory advice (fight slop with deterministic tools) and hosts a livestream with its creator on Dec 8 at 11am PT.",
-   "try": "Open source, available (manual v0.8.1). Runs locally, in CI or inside Antithesis. License and stars not checked."
+   "what": "Two plugins built with Intuit: \"QuickBooks in Claude\" for small business owners, and \"Intuit Accountant Suite\" (beta) for accountants who manage several clients.",
+   "how": "The existing connector could only read (reports, invoices, payroll). The new plugin has read and write access to the general ledger (the record of all the business's transactions). Claude categorizes transactions, reconciles accounts against bank statements, manages bills and drafts reminders for overdue invoices. Every change is proposed and then approved by you before it is saved, and a traceable ID links each change to the conversation that produced it. You can also teach it rules (\"this vendor always goes in this category\"), each rule being approved before use.",
+   "who": "A good example of a \"business\" agent plugged into a real management system, with an approval gate in the right place (before writing to the books). Intuit/Anthropic figures: more than 85,000 businesses have already used it, 80% come back, more than 120,000 reconciliations done; one customer says they caught up on two years of bookkeeping in one day.",
+   "try": "Available on all Claude plans, in the US only (QuickBooks is mostly American). Accountant Suite in beta."
+  },
+  {
+   "title": "ChatGPT \"dotmail\": your agent gets its own email address",
+   "tag": "paid",
+   "tweet_url": "https://x.com/ChatGPT/status/2130424188087533570",
+   "links": [],
+   "what": "The \"dot\" (ChatGPT's personal agent) can now have its own email address. Put simply, you cc it on a thread like a human assistant.",
+   "how": "You email it a task, forward it a message or cc it; it does the work and replies from its own address. To turn it on, you ask it to set it up or go through its profile (web/desktop).",
+   "who": "Email becomes an agent \"trigger\": no need to open an app, the agent lives in the channel the team already uses. Useful for ops people who get requests by email.",
+   "try": "Rolling out to Pro and Business, in preview for Enterprise, coming soon to Plus. No technical details beyond the tweet."
+  },
+  {
+   "title": "SalesBench: a benchmark of whether models can really sell",
+   "tag": "research",
+   "tweet_url": "https://x.com/mgarimella/status/2130370780836090110",
+   "links": [],
+   "what": "A benchmark (a set of standardized tests) released by Actively's research team with Vals AI and Fireworks, to score frontier models on sales work.",
+   "how": "The tweet does not detail the method (the thread has 12 posts, only the first is in our data). The stated finding: models are very \"jagged\" on sales workflows, and some get worse with every new release.",
+   "who": "According to the author, companies spend 40% of their revenue on go-to-market, yet benchmarks mostly measure code and math. Takeaway: do not assume a newer model will be better for a business use case; test it on your own case.",
+   "try": "Research publication; no link to the benchmark in our data."
+  },
+  {
+   "title": "Warp Learn Unit 3: a free course on self-improving software factories",
+   "tag": "free",
+   "tweet_url": "https://x.com/warpdotdev/status/2130362146437697544",
+   "links": [],
+   "what": "A free course module from Warp (the AI terminal) on \"software factories\", i.e. chains of coding agents run as team infrastructure rather than as personal tools.",
+   "how": "The module teaches how to build \"scoring\" agents that grade the quality of other agents' work, self-improvement loops that surface performance issues, and benchmarks to improve the chain with data rather than gut feeling. Zach Lloyd (Warp CEO) sums it up: stop guessing, measure, using LLM-as-a-judge.",
+   "who": "If you run several coding agents, this is the \"quality control\" part that is often missing.",
+   "try": "Free, open to everyone, hands-on. Site not reachable (warp.dev), limited details."
   }
  ]
 }
