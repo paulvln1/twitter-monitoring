@@ -251,6 +251,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1905420963128508417/tnL4ltal_400x400.jpg",
   "profile_url": "https://x.com/creatine_cycle"
  },
+ "dannolan": {
+  "bio": "Harris farm nationalist",
+  "display_name": "dan nolan",
+  "fetched_at": "2026-12-10",
+  "followers": 30199,
+  "handle": "dannolan",
+  "photo": "https://pbs.twimg.com/profile_images/1155413896972234754/RyEHEpC6_400x400.jpg",
+  "profile_url": "https://x.com/dannolan"
+ },
  "danshipper": {
   "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
   "display_name": "Dan Shipper",
@@ -340,6 +349,15 @@
   "handle": "eliebakouch",
   "photo": "https://pbs.twimg.com/profile_images/1745893660099592193/MmYemsw6_400x400.jpg",
   "profile_url": "https://x.com/eliebakouch"
+ },
+ "emollick": {
+  "bio": "Professor @Wharton studying AI.\nNew book, Co-Existence, is out now: https://t.co/hsDYf1xU9K\nMy Substack: https://t.co/UIBhxu4bgq",
+  "display_name": "Ethan Mollick",
+  "fetched_at": "2026-12-10",
+  "followers": 436040,
+  "handle": "emollick",
+  "photo": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+  "profile_url": "https://x.com/emollick"
  },
  "eugeneyan": {
   "bio": "member of technical staff. prev principal applied scientist @ amazon, led ml @ alibaba, healthtech startup. girl dad.",
@@ -493,6 +511,24 @@
   "handle": "ivanleomk",
   "photo": "https://pbs.twimg.com/profile_images/2107181145293266944/kmvtQ6c6_400x400.jpg",
   "profile_url": "https://x.com/ivanleomk"
+ },
+ "j_schottenstein": {
+  "bio": "Building @LangChain | angel investor 👼 | @Stanford CS engineer | NYC native + SF transplant | runner (sometimes) | https://t.co/QuVTU4GU8U",
+  "display_name": "Julia Schottenstein",
+  "fetched_at": "2026-12-10",
+  "followers": 3849,
+  "handle": "j_schottenstein",
+  "photo": "https://pbs.twimg.com/profile_images/1227006080963596288/PNMsFk3i_400x400.jpg",
+  "profile_url": "https://x.com/j_schottenstein"
+ },
+ "jakebroekhuizen": {
+  "bio": "@LangChain Labs | @Berkeley_EECS | 🇦🇺",
+  "display_name": "Jake Broekhuizen",
+  "fetched_at": "2026-12-10",
+  "followers": 854,
+  "handle": "jakebroekhuizen",
+  "photo": "https://pbs.twimg.com/profile_images/2113006268793413632/NRyO4o3O_400x400.jpg",
+  "profile_url": "https://x.com/jakebroekhuizen"
  },
  "jamesonzaballos": {
   "bio": "Ghostwriting and memes for founders backed by a16z, Benchmark, Bessemer, YC, and a bunch of others. prev eng @microsoft",
@@ -718,6 +754,15 @@
   "handle": "michellechen",
   "photo": "https://pbs.twimg.com/profile_images/1773800825531285505/eZNCSJ58_400x400.jpg",
   "profile_url": "https://x.com/michellechen"
+ },
+ "migueldeicaza": {
+  "bio": "Fun Stack Vibing. Started Xamarin, Mono, Gnome; was MSFT/.NET/Xamarin/Mono/VSMac/AI https://t.co/QkbDDWMXRf @migueldeicaza.bsky.social",
+  "display_name": "Miguel de Icaza ᯅ🍉",
+  "fetched_at": "2026-12-10",
+  "followers": 100951,
+  "handle": "migueldeicaza",
+  "photo": "https://pbs.twimg.com/profile_images/1788541854994124800/J0w747aS_400x400.jpg",
+  "profile_url": "https://x.com/migueldeicaza"
  },
  "mitchellh": {
   "bio": "Co-founder of @Superlogical. Creator of Ghostty. 👻 Prev founded @HashiCorp, created Vagrant, Terraform, Vault, and others.",
@@ -989,6 +1034,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1915014653295697921/KmMbglaO_400x400.jpg",
   "profile_url": "https://x.com/ryolu_"
  },
+ "salbareesh": {
+  "bio": "i do engineering in marketing, sales and operations. also called as nerd ai marketing engineer...",
+  "display_name": "Salman Bareesh",
+  "fetched_at": "2026-12-10",
+  "followers": 198,
+  "handle": "salbareesh",
+  "photo": "https://pbs.twimg.com/profile_images/2115368254143401984/bnZZmKIX_400x400.jpg",
+  "profile_url": "https://x.com/salbareesh"
+ },
  "sama": {
   "bio": "The mission of OpenAI is to ensure that AGI benefits all of humanity",
   "display_name": "Sam Altman",
@@ -1015,6 +1069,15 @@
   "handle": "shcallaway",
   "photo": "https://pbs.twimg.com/profile_images/2070193189575921664/9cnmRtL0_400x400.jpg",
   "profile_url": "https://x.com/shcallaway"
+ },
+ "sherryyanjiang": {
+  "bio": "building Peek (https://t.co/UZRO46DLAw) & https://t.co/lXOuWMAvjM, @cursor_ai ambassador, prev. @Google @Amazon, ADHD founder, DJ 🎧, poker addict 🃏",
+  "display_name": "Sherry Jiang",
+  "fetched_at": "2026-12-10",
+  "followers": 29100,
+  "handle": "SherryYanJiang",
+  "photo": "https://pbs.twimg.com/profile_images/1950558585836171264/3S_ApZm3_400x400.jpg",
+  "profile_url": "https://x.com/SherryYanJiang"
  },
  "shrekoverflow": {
   "bio": "Good security is planning to keep things safe after all the tools have failed, anything else is just theater.",
@@ -1096,6 +1159,15 @@
   "handle": "Steve_Yegge",
   "photo": "https://pbs.twimg.com/profile_images/1978335584331632640/ypKkHeVF_400x400.jpg",
   "profile_url": "https://x.com/Steve_Yegge"
+ },
+ "steven_computer": {
+  "bio": "Computer & AI",
+  "display_name": "Steven斯蒂文",
+  "fetched_at": "2026-12-10",
+  "followers": 105,
+  "handle": "Steven_computer",
+  "photo": "https://pbs.twimg.com/profile_images/2126374342590173184/6OSkrbXY_400x400.jpg",
+  "profile_url": "https://x.com/Steven_computer"
  },
  "swyx": {
   "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod",
@@ -1205,6 +1277,15 @@
   "photo": "https://pbs.twimg.com/profile_images/795819168629198849/SBY3ARvZ_400x400.jpg",
   "profile_url": "https://x.com/TimSweeneyEpic"
  },
+ "trashpandaemoji": {
+  "bio": "Your friendly neighborhood racoon. Follow for AI psychosis.\n\nhttps://t.co/6ZSnNx8Pbx - Free bufo trading cards!",
+  "display_name": "Trash Panda 🦝",
+  "fetched_at": "2026-12-10",
+  "followers": 1534,
+  "handle": "trashpandaemoji",
+  "photo": "https://pbs.twimg.com/profile_images/1873570542952833024/WcPsaMHm_400x400.jpg",
+  "profile_url": "https://x.com/trashpandaemoji"
+ },
  "traskjd": {
   "bio": "Co-founder & CEO of @raygunio & @autohiveai.\n\nBuilding global technology businesses from New Zealand. Software, Business and AI are interests. Click follow! ⚡",
   "display_name": "John-Daniel Trask",
@@ -1240,6 +1321,15 @@
   "handle": "VarunGodbole",
   "photo": "https://pbs.twimg.com/profile_images/2052225181263732736/LX7_8jOf_400x400.jpg",
   "profile_url": "https://x.com/VarunGodbole"
+ },
+ "verrsane": {
+  "bio": "father of 2 | applied AI @glean",
+  "display_name": "verrsane",
+  "fetched_at": "2026-12-10",
+  "followers": 4148,
+  "handle": "verrsane",
+  "photo": "https://pbs.twimg.com/profile_images/1839478881562320896/9p0yeW8K_400x400.jpg",
+  "profile_url": "https://x.com/verrsane"
  },
  "wesbos": {
   "bio": "Fullstack Dev ❯ @SyntaxFM  Youtuber ❯  AI Enjoyer  ❯  Hardware Tinkerer  ❯  Posts 🔥 Tips",

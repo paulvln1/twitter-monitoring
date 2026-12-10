@@ -1,69 +1,64 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "projects": [
   {
-   "title": "Persistent Agent (LangChain): an always-on team agent, plus a white paper on how to build it",
-   "tag": "open source",
-   "tweet_url": "https://x.com/LangChain/status/2130360468778999901",
+   "title": "LangSmith Managed Agents: persistent agents deployable in 5 minutes",
+   "tag": "paid",
+   "tweet_url": "https://x.com/LangChain/status/2130722471506596181",
    "links": [
     {
-     "label": "Repo",
-     "url": "https://github.com/langchain-samples/Persistent-Agent"
+     "label": "Site",
+     "url": "https://smith.langchain.com/try/studio/"
     },
     {
-     "label": "Site",
+     "label": "Paper",
      "url": "https://www.langchain.com/blog/building-persistent-agents"
     }
    ],
-   "what": "LangChain published a 42-minute white paper on \"persistent agents\" and an open source template: a Slack bot that acts as an assistant for a whole team. Put simply, an AI colleague that never switches off between two messages (\"think Muse or Instinct, but for the enterprise\", says the README).",
-   "how": "A persistent agent has 4 traits. (1) Goal-oriented: it is given an outcome to reach (\"grow the blog's readership\") rather than a task (\"write this article\"), with a metric to track its progress. (2) Always-on: it wakes up on events (a new lead in Salesforce, an email, a Slack message), on schedules set by the developer, or on schedules it sets for itself (proactive). (3) Self-improving: it learns from its past runs. (4) Multiplayer: several people talk to it, inside the tools they already use. The template adds per-user memory, a nightly job (\"Dreaming\") that cleans up and consolidates that memory, \"playbooks\" (the in-house workflows you want it to follow), research subagents running in the background, access to Gmail/GitHub/Slack/Linear through an MCP gateway (MCP = a standard plug for connecting tools to an AI) and web browsing.",
-   "who": "This is exactly the \"agents in companies\" topic. The paper gives concrete cases: LangChain's GTM agent which, when a lead comes in, first checks for reasons not to reach out (a recent support ticket, a teammate's email), then does the research and sends the rep a draft in Slack to approve; Harmonic (deal sourcing platform for VCs), whose Scout agent schedules itself (\"every Monday, show me the deals our competitors made last week\"); Actively, which reorganized its sales agents around \"motions\" (one job, e.g. outbound, across all accounts) so that one correction from a rep applies everywhere at once.",
-   "try": "Template under the MIT license, but it needs a LangSmith Plus or Enterprise workspace (paid), an Anthropic or OpenAI key and a Slack workspace where you can install the app. One-command deploy (uv run mda deploy). GitHub stars not checked."
+   "what": "A LangChain platform to build agents that run continuously inside your company (Slack, email, CRM...) without managing servers. In short: a Claude Duet / OpenAI Dots you configure yourself, with the model of your choice.",
+   "how": "You describe the agent in natural language in Studio (the web UI), or write a small code folder (instructions, skills, tools, MCP connectors) and deploy it with the mda command. LangSmith runs it inside the Deep Agents harness (the engine that loops: plan, call a tool, read the result, repeat, and delegate to subagents). Around it the platform provides memory (the agent remembers across conversations), schedules (it wakes up on its own, e.g. a morning brief), channels (it lives in Slack, email...), sandboxes (an isolated computer where it can safely run code), per-user auth (it acts with the rights of the person talking to it), plus traces and evals (automatic quality tests).",
+   "who": "Building an always-on agent used to take months of infrastructure work. LangChain's own example: their GTM Agent watches new leads, sends a daily brief and drafts outbound emails from Slack. A non-technical friend of @LiamBush20 reportedly deployed 70 of them at his firm in a week. Very relevant for ops automation (deal watch, follow-ups, reporting).",
+   "try": "Beta, on Cloud, BYOC (your own cloud) or self-hosted. Free for new users through 12/31. Any model."
   },
   {
-   "title": "QuickBooks in Claude: AI-run small business accounting, with human approval",
+   "title": "Warp Factories: define your agent workflow as code, not prose",
    "tag": "paid",
-   "tweet_url": "https://x.com/claudeai/status/2130290328305565878",
+   "tweet_url": "https://x.com/zachlloydtweets/status/2130779213808689422",
+   "links": [],
+   "what": "Warp (the terminal) offers software factories, chains of agents that produce code end to end. New: the chain's stages are described in a structured format (code), with a visualizer, instead of long free-text skill files.",
+   "how": "Before, who-does-what (write code, test, review, ship) was scattered across prompt paragraphs, hard to read or change. Now each stage is a declared block, which enables a blueprint panel showing the flow, where work piles up (bottlenecks), and human gates: precise points where the agent must stop and ask a human before a sensitive action. They also have pre-warmed sandboxes: repo, setup commands, skills and MCP servers prepared ahead of time, so agents start up to 4x faster.",
+   "who": "When several agents hand work to each other, you want metrics and control, like on a production line. The lesson applies beyond Warp: an agent process is better written as an explicit flowchart than as a novel.",
+   "try": "Built into Warp Factories (commercial product). No docs link in the tweet, details limited to the tweet."
+  },
+  {
+   "title": "Claude Explore: an internal app store for your company's artifacts",
+   "tag": "paid",
+   "tweet_url": "https://x.com/claudeai/status/2130738235211129256",
    "links": [
     {
      "label": "Site",
-     "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude"
+     "url": "https://claude.com/resources/articles/explore-artifacts"
     }
    ],
-   "what": "Two plugins built with Intuit: \"QuickBooks in Claude\" for small business owners, and \"Intuit Accountant Suite\" (beta) for accountants who manage several clients.",
-   "how": "The existing connector could only read (reports, invoices, payroll). The new plugin has read and write access to the general ledger (the record of all the business's transactions). Claude categorizes transactions, reconciles accounts against bank statements, manages bills and drafts reminders for overdue invoices. Every change is proposed and then approved by you before it is saved, and a traceable ID links each change to the conversation that produced it. You can also teach it rules (\"this vendor always goes in this category\"), each rule being approved before use.",
-   "who": "A good example of a \"business\" agent plugged into a real management system, with an approval gate in the right place (before writing to the books). Intuit/Anthropic figures: more than 85,000 businesses have already used it, 80% come back, more than 120,000 reconciliations done; one customer says they caught up on two years of bookkeeping in one day.",
-   "try": "Available on all Claude plans, in the US only (QuickBooks is mostly American). Accountant Suite in beta."
+   "what": "A new page in Claude where coworkers share their artifacts (dashboards, calculators, trackers made by describing them to Claude), and where you can click Make your own to get your own modified copy.",
+   "how": "You turn on Show on Explore for an artifact. Coworkers find it, use it as is, or make a private copy and ask Claude to adapt it (e.g. different approval stages). An admin can feature the most useful ones (e.g. for new hires). There is also a public page with examples picked by Anthropic.",
+   "who": "Stops three teams from rebuilding the same tool. Example: Klaviyo made more than 7,000 artifacts this year (Black Friday dashboards, internal calculators, customer escalation playbooks). A simple way to spread home-made tools across a company.",
+   "try": "Beta on web and desktop, Team and Enterprise plans (off by default on Enterprise until an owner turns it on). The public page is not available in the EU or UK."
   },
   {
-   "title": "ChatGPT \"dotmail\": your agent gets its own email address",
-   "tag": "paid",
-   "tweet_url": "https://x.com/ChatGPT/status/2130424188087533570",
-   "links": [],
-   "what": "The \"dot\" (ChatGPT's personal agent) can now have its own email address. Put simply, you cc it on a thread like a human assistant.",
-   "how": "You email it a task, forward it a message or cc it; it does the work and replies from its own address. To turn it on, you ask it to set it up or go through its profile (web/desktop).",
-   "who": "Email becomes an agent \"trigger\": no need to open an app, the agent lives in the channel the team already uses. Useful for ops people who get requests by email.",
-   "try": "Rolling out to Pro and Business, in preview for Enterprise, coming soon to Plus. No technical details beyond the tweet."
-  },
-  {
-   "title": "SalesBench: a benchmark of whether models can really sell",
-   "tag": "research",
-   "tweet_url": "https://x.com/mgarimella/status/2130370780836090110",
-   "links": [],
-   "what": "A benchmark (a set of standardized tests) released by Actively's research team with Vals AI and Fireworks, to score frontier models on sales work.",
-   "how": "The tweet does not detail the method (the thread has 12 posts, only the first is in our data). The stated finding: models are very \"jagged\" on sales workflows, and some get worse with every new release.",
-   "who": "According to the author, companies spend 40% of their revenue on go-to-market, yet benchmarks mostly measure code and math. Takeaway: do not assume a newer model will be better for a business use case; test it on your own case.",
-   "try": "Research publication; no link to the benchmark in our data."
-  },
-  {
-   "title": "Warp Learn Unit 3: a free course on self-improving software factories",
-   "tag": "free",
-   "tweet_url": "https://x.com/warpdotdev/status/2130362146437697544",
-   "links": [],
-   "what": "A free course module from Warp (the AI terminal) on \"software factories\", i.e. chains of coding agents run as team infrastructure rather than as personal tools.",
-   "how": "The module teaches how to build \"scoring\" agents that grade the quality of other agents' work, self-improvement loops that surface performance issues, and benchmarks to improve the chain with data rather than gut feeling. Zach Lloyd (Warp CEO) sums it up: stop guessing, measure, using LLM-as-a-judge.",
-   "who": "If you run several coding agents, this is the \"quality control\" part that is often missing.",
-   "try": "Free, open to everyone, hands-on. Site not reachable (warp.dev), limited details."
+   "title": "Compound Engineering Packs: separate know-how (skills) from knowledge (packs)",
+   "tag": "open source",
+   "tweet_url": "https://x.com/kieranklaassen/status/2130779886298296737",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://every.to/compound-engineering/guides/packs"
+    }
+   ],
+   "what": "Kieran Klaassen (Every) proposes to stop putting company knowledge inside agent skills and to put it in separate packs that the skills pull in.",
+   "how": "A skill is a recipe (how to do a code review). If it also holds knowledge (rules, clients...), it goes stale, has no versions, and you would need thousands of them. So: skills are the workflow, packs are the knowledge loaded when needed.",
+   "who": "Any team piling up skills and prompts for its agents. An extension of their Compound Engineering plugin.",
+   "try": "Guide on every.to. Site not reachable during this run, details limited."
   }
  ]
 }

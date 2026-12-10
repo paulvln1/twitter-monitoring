@@ -20,9 +20,9 @@
   "date": "2026-12-08"
  },
  "caspar_br": {
-  "text": "Calls LangChain's persistent agents white paper a \"persistent agent encyclopedia\".",
-  "tweet_id": "2130381373777309845",
-  "date": "2026-12-08"
+  "text": "Launch of LangSmith Managed Agents to build, deploy and improve persistent agents (Studio or Py/TS SDK).",
+  "tweet_id": "2130726923311657422",
+  "date": "2026-12-09"
  },
  "joshpurtell": {
   "text": "Conversation with @dexhorthy, casual exchange.",
@@ -30,9 +30,9 @@
   "date": "2026-12-06"
  },
  "poteto": {
-  "text": "Conversation with @kieranklaassen, a playful reply about a \"potetolang\" language.",
-  "tweet_id": "2130416612415328414",
-  "date": "2026-12-08"
+  "text": "Joke prompt tip: push coding agents with \"way faster... i believe in u big dawg\".",
+  "tweet_id": "2130563337302004007",
+  "date": "2026-12-09"
  },
  "simonw": {
   "text": "Conversation with @HamelHusain about learning new AI topics.",
@@ -60,9 +60,9 @@
   "date": "2026-12-09"
  },
  "grok": {
-  "text": "Conversation with @dexhorthy about whether a human could type 10k lines of code in a weekend.",
-  "tweet_id": "2127843180720558342",
-  "date": "2026-12-01"
+  "text": "Conversation with @dexhorthy about a Grok-generated reply he found poor.",
+  "tweet_id": "2130735164703617246",
+  "date": "2026-12-09"
  },
  "zeeg": {
   "text": "Says companies should employ illustrators and give them creative freedom; @dexhorthy quoted it about leaning into slop.",
@@ -80,9 +80,9 @@
   "date": "2026-11-20"
  },
  "petergyang": {
-  "text": "Conversation with @steipete about a cloud-session bug and accessing the local computer.",
-  "tweet_id": "2128966919814590865",
-  "date": "2026-12-04"
+  "text": "Conversation with @kieranklaassen about meeting at a Linear event.",
+  "tweet_id": "2130712947660128713",
+  "date": "2026-12-09"
  },
  "bentlegen": {
   "text": "Conversation with @mitsuhiko, who replies that he is suffering (context not available).",
@@ -125,9 +125,9 @@
   "date": "2026-12-02"
  },
  "thorstenball": {
-  "text": "Casual conversation with @GeoffreyHuntley about Sydney.",
-  "tweet_id": "2129676053698552078",
-  "date": "2026-12-06"
+  "text": "Shares a link for a Sydney meetup.",
+  "tweet_id": "2130919933794025491",
+  "date": "2026-12-10"
  },
  "agrimsingh": {
   "text": "Conversation with @jxnlco, who asked for a link to a shared resource.",
@@ -170,9 +170,9 @@
   "date": "2026-11-24"
  },
  "hanchunglee": {
-  "text": "Conversation with @HamelHusain about career paths and data science.",
-  "tweet_id": "2130015124102811734",
-  "date": "2026-12-07"
+  "text": "Conversation with @hamelhusain about agent evals and looking at the data.",
+  "tweet_id": "2130905229944397880",
+  "date": "2026-12-10"
  },
  "ivanleomk": {
   "text": "Conversation with @GeoffreyHuntley; a short agreement reply, topic not stated.",
@@ -180,14 +180,14 @@
   "date": "2026-12-08"
  },
  "langchain": {
-  "text": "LangChain white paper on persistent agents: goal-oriented, always-on, self-improving, multiplayer; how to build and govern them.",
-  "tweet_id": "2130360468778999901",
+  "text": "Introduces LangSmith Managed Agents: schedules, memory, sandboxes, per-user auth, any model; free through 12/31.",
+  "tweet_id": "2130722471506596181",
   "date": "2026-12-09"
  },
  "timsweeneyepic": {
-  "text": "Conversation with @mitsuhiko about a galactic algorithm outcome.",
-  "tweet_id": "2124909763331043774",
-  "date": "2026-11-23"
+  "text": "Criticizes a proposed KYC requirement for open-weights models as \"the definition of not open\".",
+  "tweet_id": "2130797168352952693",
+  "date": "2026-12-09"
  },
  "charliermarsh": {
   "text": "Conversation with @steipete about reducing memory when forking processes in Node-based tools.",
@@ -215,14 +215,14 @@
   "date": "2026-12-04"
  },
  "nateberkopec": {
-  "text": "Banter with @kieranklaassen in a thread with @paolino.",
-  "tweet_id": "2129871953746186391",
-  "date": "2026-12-07"
+  "text": "Joke about telling a client to drop Stimulus and rewrite the frontend in React.",
+  "tweet_id": "2130629817926386131",
+  "date": "2026-12-10"
  },
  "danshipper": {
-  "text": "\"Many such cases\" post shared with an image; content not described in the text.",
-  "tweet_id": "2130285814655660172",
-  "date": "2026-12-08"
+  "text": "Every experiment: can AI detect \"slop chop\", AI writing where sentences don't follow from each other? Yes.",
+  "tweet_id": "2130712074187657332",
+  "date": "2026-12-09"
  },
  "eugeneyan": {
   "text": "Audit of ~20 widely cited public AI benchmarks: impossible tasks, grader errors, models penalized for careful work.",
@@ -235,8 +235,8 @@
   "date": "2026-11-26"
  },
  "liambush20": {
-  "text": "Persistent agents pitch plus LangChain's open source Persistent Agent template (an always-on team Slack bot).",
-  "tweet_id": "2130464338049978725",
+  "text": "Says a non-technical friend deployed 70 LangSmith managed agents at his firm in a week.",
+  "tweet_id": "2130734230007419010",
   "date": "2026-12-09"
  },
  "rblalock": {
@@ -295,9 +295,9 @@
   "date": "2026-11-28"
  },
  "wesbos": {
-  "text": "Conversation with @mitsuhiko about handheld vacuum cleaners.",
-  "tweet_id": "2126713973818950063",
-  "date": "2026-11-28"
+  "text": "Conversation with @mitsuhiko, who \"approved\" something Wes Bos shared.",
+  "tweet_id": "2130313490040778992",
+  "date": "2026-12-09"
  },
  "_cartermp": {
   "text": "Conversation with @geoffreyhuntley about meeting up for lunch and beers.",
@@ -310,9 +310,9 @@
   "date": "2026-12-08"
  },
  "bebischof": {
-  "text": "Conversation with @dexhorthy about putting agents to work overnight while you sleep.",
-  "tweet_id": "2130457422108266920",
-  "date": "2026-12-09"
+  "text": "Announces the business bakeoff hackathon grand prize: an RTX 5090 donated by NVIDIA.",
+  "tweet_id": "2130796258046713955",
+  "date": "2026-12-10"
  },
  "grashalm_": {
   "text": "Conversation with @mitchellh about which product category Rex fits in and shipping something concrete first.",
@@ -335,9 +335,9 @@
   "date": "2026-12-01"
  },
  "pepicrft": {
-  "text": "Conversation with @geoffreyhuntley about things to do in Ottawa.",
-  "tweet_id": "2127519853284134945",
-  "date": "2026-11-30"
+  "text": "Conversation with @sqs about what can be learned from a coding tool he shared.",
+  "tweet_id": "2130794497466310692",
+  "date": "2026-12-10"
  },
  "sama": {
   "text": "Suggests asking ChatGPT's 'dot' agent to cancel subscriptions and find refunds to pay for Plus.",
@@ -445,8 +445,8 @@
   "date": "2026-12-03"
  },
  "anthropicai": {
-  "text": "A PhD student used Claude to find a new dwarf planet candidate in public telescope data.",
-  "tweet_id": "2130380794904317956",
+  "text": "Alignment Science post: pretraining data can contribute to misalignment; recommends filtering high-risk data.",
+  "tweet_id": "2130790798488994004",
   "date": "2026-12-09"
  },
  "awesomekling": {
@@ -550,9 +550,9 @@
   "date": "2026-12-06"
  },
  "omarsar0": {
-  "text": "Urges teams to build their own evals tied to business outcomes, starting with traces or simple process-level evals.",
-  "tweet_id": "2129637887700308179",
-  "date": "2026-12-07"
+  "text": "Warns against \"evals are dead\" claims: evals are hard and need human-in-the-loop and domain expertise.",
+  "tweet_id": "2130693415792742404",
+  "date": "2026-12-09"
  },
  "paw_lean": {
   "text": "Off-topic chat with @GeoffreyHuntley about World of Warcraft.",
@@ -575,9 +575,9 @@
   "date": "2026-12-08"
  },
  "stefania_druga": {
-  "text": "Recap of @swyx's AIE Sydney keynote on systems thinking for AI engineering beyond vibe-coded apps.",
-  "tweet_id": "2129739750013825284",
-  "date": "2026-12-07"
+  "text": "Releases AutoSim: generates scientific simulators from data as readable, editable code and equations.",
+  "tweet_id": "2130539517790826697",
+  "date": "2026-12-09"
  },
  "varungodbole": {
   "text": "Conversation with @dexhorthy about the Bombadil livestream with @owickstrom on Twitch.",
@@ -610,8 +610,58 @@
   "date": "2026-12-09"
  },
  "shubhamintech": {
-  "text": "Conversation with @luhsnaa pushing back on the claim that evals are dead; the hard part is still human-driven.",
-  "tweet_id": "2130343867107209608",
+  "text": "Conversation with @hamelhusain about apologies after a controversy in the evals community.",
+  "tweet_id": "2130598914223141258",
+  "date": "2026-12-09"
+ },
+ "dannolan": {
+  "text": "Short celebratory post with an image (\"Its legal baby\"); no technical content.",
+  "tweet_id": "2130549227529109571",
+  "date": "2026-12-09"
+ },
+ "emollick": {
+  "text": "Call to build AI that helps the world (tutoring, healthcare) and to augment rather than automate work.",
+  "tweet_id": "2130723449656242584",
+  "date": "2026-12-09"
+ },
+ "j_schottenstein": {
+  "text": "Launch of LangSmith Managed Agents: always-on, proactive persistent agents, as used inside LangChain.",
+  "tweet_id": "2130727638574764248",
+  "date": "2026-12-09"
+ },
+ "jakebroekhuizen": {
+  "text": "Conversation with @hamelhusain about fitting evals into an existing codebase and trace storage.",
+  "tweet_id": "2130826934280188063",
+  "date": "2026-12-10"
+ },
+ "migueldeicaza": {
+  "text": "Conversation with @mitsuhiko about the combative tone of online tech discussions.",
+  "tweet_id": "2130814659355680884",
+  "date": "2026-12-10"
+ },
+ "salbareesh": {
+  "text": "Conversation with @luhsnaa comparing Hermes (an agent harness) and Langfuse (evals/monitoring).",
+  "tweet_id": "2130741610355011989",
+  "date": "2026-12-09"
+ },
+ "sherryyanjiang": {
+  "text": "Asks who is solving persistent agents degrading after about a month (stale memory, lost context).",
+  "tweet_id": "2130648910276534769",
+  "date": "2026-12-09"
+ },
+ "steven_computer": {
+  "text": "Conversation with @steipete about the wording of a sentence.",
+  "tweet_id": "2130704983808979347",
+  "date": "2026-12-09"
+ },
+ "trashpandaemoji": {
+  "text": "Meme about how software is developed with AI in 2026.",
+  "tweet_id": "2130737072063561975",
+  "date": "2026-12-09"
+ },
+ "verrsane": {
+  "text": "Reply to LangChain saying OpenClaw was ahead of its time on persistent agents.",
+  "tweet_id": "2130528528420462899",
   "date": "2026-12-09"
  }
 }
