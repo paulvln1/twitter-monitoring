@@ -1,64 +1,70 @@
 {
- "date": "2026-12-10",
- "projects": [
-  {
-   "title": "LangSmith Managed Agents: persistent agents deployable in 5 minutes",
-   "tag": "paid",
-   "tweet_url": "https://x.com/LangChain/status/2130722471506596181",
-   "links": [
+  "date": "2026-12-11",
+  "projects": [
     {
-     "label": "Site",
-     "url": "https://smith.langchain.com/try/studio/"
+      "title": "Claude Duet: a 'chief of staff' agent that works without being asked",
+      "tag": "paid",
+      "tweet_url": "https://x.com/claudeai/status/2131090969177334183",
+      "links": [
+        {
+          "label": "Site",
+          "url": "https://claude.com/product/claude-duet"
+        }
+      ],
+      "what": "A proactive agent from Anthropic that watches your connected tools (email, calendar, Slack, docs) and picks up tasks on its own. In short: an AI executive assistant that never clocks out.",
+      "how": "Duet has its own computer and browser in the cloud, so it keeps working when your laptop is closed. Every morning it sends a brief (priorities, meeting prep, overnight updates). During the day it handles follow-ups: finding a transcript, doing research, updating a doc, drafting an email. Then it hands the work back for review. It now asks for approval about a third less often on email, calendar and document tasks, and you can tell it once what it may do without asking. It still asks before higher-risk actions (payments, deletions), and you can take over its browser at any time. It runs on Claude Opus 5.5 by default.",
+      "who": "Ops people: it is the mainstream example of a persistent agent (one that runs continuously in the background instead of only answering when spoken to). Worth testing for portfolio follow-ups, committee prep and reminders.",
+      "try": "Out of research preview, no waitlist, 150+ countries on Pro, Max, Ultra and Team plans. Enterprise: private beta through sales. Not yet available in the EEA, UK or Switzerland."
     },
     {
-     "label": "Paper",
-     "url": "https://www.langchain.com/blog/building-persistent-agents"
-    }
-   ],
-   "what": "A LangChain platform to build agents that run continuously inside your company (Slack, email, CRM...) without managing servers. In short: a Claude Duet / OpenAI Dots you configure yourself, with the model of your choice.",
-   "how": "You describe the agent in natural language in Studio (the web UI), or write a small code folder (instructions, skills, tools, MCP connectors) and deploy it with the mda command. LangSmith runs it inside the Deep Agents harness (the engine that loops: plan, call a tool, read the result, repeat, and delegate to subagents). Around it the platform provides memory (the agent remembers across conversations), schedules (it wakes up on its own, e.g. a morning brief), channels (it lives in Slack, email...), sandboxes (an isolated computer where it can safely run code), per-user auth (it acts with the rights of the person talking to it), plus traces and evals (automatic quality tests).",
-   "who": "Building an always-on agent used to take months of infrastructure work. LangChain's own example: their GTM Agent watches new leads, sends a daily brief and drafts outbound emails from Slack. A non-technical friend of @LiamBush20 reportedly deployed 70 of them at his firm in a week. Very relevant for ops automation (deal watch, follow-ups, reporting).",
-   "try": "Beta, on Cloud, BYOC (your own cloud) or self-hosted. Free for new users through 12/31. Any model."
-  },
-  {
-   "title": "Warp Factories: define your agent workflow as code, not prose",
-   "tag": "paid",
-   "tweet_url": "https://x.com/zachlloydtweets/status/2130779213808689422",
-   "links": [],
-   "what": "Warp (the terminal) offers software factories, chains of agents that produce code end to end. New: the chain's stages are described in a structured format (code), with a visualizer, instead of long free-text skill files.",
-   "how": "Before, who-does-what (write code, test, review, ship) was scattered across prompt paragraphs, hard to read or change. Now each stage is a declared block, which enables a blueprint panel showing the flow, where work piles up (bottlenecks), and human gates: precise points where the agent must stop and ask a human before a sensitive action. They also have pre-warmed sandboxes: repo, setup commands, skills and MCP servers prepared ahead of time, so agents start up to 4x faster.",
-   "who": "When several agents hand work to each other, you want metrics and control, like on a production line. The lesson applies beyond Warp: an agent process is better written as an explicit flowchart than as a novel.",
-   "try": "Built into Warp Factories (commercial product). No docs link in the tweet, details limited to the tweet."
-  },
-  {
-   "title": "Claude Explore: an internal app store for your company's artifacts",
-   "tag": "paid",
-   "tweet_url": "https://x.com/claudeai/status/2130738235211129256",
-   "links": [
+      "title": "Open Factory Spec (Warp): define an agent 'software factory' as files",
+      "tag": "open source",
+      "tweet_url": "https://x.com/warpdotdev/status/2131089309084029166",
+      "links": [
+        {
+          "label": "Repo",
+          "url": "https://github.com/warpdotdev/open-factory-spec"
+        }
+      ],
+      "what": "An open specification for describing a software factory (a system of several agents that builds code as a team) as Markdown and YAML files versioned in Git. In short: the factory's blueprint written down instead of scattered across prompts.",
+      "how": "A my-factory/ folder contains: a foreman (the lead agent that receives tasks and dispatches them); specialist workers (triage, spec, implementation, review), each with skills (reusable playbooks); runners (isolated sandboxes where each agent works without breaking anything); automations (triggers from Slack, a ticket, or a cron schedule); blueprints (the path work follows: triage, spec, code, review) with gates where a human must approve; and scorers (LLM-as-judge) plus benchmarks that replay past tasks to compare two factory configurations. Blueprint rules are written in natural language ('if it touches the database schema, require an infra review') and interpreted by the agent, not by a rigid Zapier-style automaton.",
+      "who": "Teams moving from one agent per person to a shared system of agents, where nobody knows how the whole thing fits together anymore. Everything becomes versioned, reproducible and measurable. The clearest mental model right now for how companies organise agents as a team.",
+      "try": "MIT license; it is only a spec (Warp Factories implements it). GitHub stars not checked. A live demo session was announced by @BHolmesDev."
+    },
     {
-     "label": "Site",
-     "url": "https://claude.com/resources/articles/explore-artifacts"
-    }
-   ],
-   "what": "A new page in Claude where coworkers share their artifacts (dashboards, calculators, trackers made by describing them to Claude), and where you can click Make your own to get your own modified copy.",
-   "how": "You turn on Show on Explore for an artifact. Coworkers find it, use it as is, or make a private copy and ask Claude to adapt it (e.g. different approval stages). An admin can feature the most useful ones (e.g. for new hires). There is also a public page with examples picked by Anthropic.",
-   "who": "Stops three teams from rebuilding the same tool. Example: Klaviyo made more than 7,000 artifacts this year (Black Friday dashboards, internal calculators, customer escalation playbooks). A simple way to spread home-made tools across a company.",
-   "try": "Beta on web and desktop, Team and Enterprise plans (off by default on Enterprise until an owner turns it on). The public page is not available in the EU or UK."
-  },
-  {
-   "title": "Compound Engineering Packs: separate know-how (skills) from knowledge (packs)",
-   "tag": "open source",
-   "tweet_url": "https://x.com/kieranklaassen/status/2130779886298296737",
-   "links": [
+      "title": "LangSmith Managed Agents: hosted persistent agents with no infra to run",
+      "tag": "paid",
+      "tweet_url": "https://x.com/caspar_br/status/2130726923311657422",
+      "links": [
+        {
+          "label": "Site",
+          "url": "https://docs.langchain.com/langsmith/managed-agents"
+        }
+      ],
+      "what": "LangChain's platform for building and deploying agents that run 24/7. In short: a custom Claude Duet you configure for your own business.",
+      "how": "Two ways to build: in Studio, you describe the agent in natural language and an assistant drafts its configuration; in code, you define it (Python/TS) and deploy with the mda CLI. Underneath, LangSmith provides the Deep Agents harness (the loop that plans, calls tools, manages files and delegates to subagents), a managed server, memory, channels (Slack, etc.), schedules (planned tasks such as a daily digest) and evals. Every action is traced, and agents can analyse those traces to find issues and improve.",
+      "who": "Anyone with a business agent idea (monitoring, CRM, reporting) but no engineer to run servers, memory and monitoring. @jeffrschneider calls it a micro-pivot: LangChain now ships agentic applications, not just building blocks.",
+      "try": "Beta on LangSmith Cloud, BYOC (host in your own cloud) and self-hosted. Pricing not stated in the docs read."
+    },
     {
-     "label": "Site",
-     "url": "https://every.to/compound-engineering/guides/packs"
+      "title": "Raindrop: an alarm that finds your production agents' bugs on its own",
+      "tag": "paid",
+      "tweet_url": "https://x.com/benhylak/status/2131097929310171316",
+      "links": [],
+      "what": "A real-time, unsupervised issue detection system for agents in production. Unsupervised means you don't have to tell it in advance what to look for.",
+      "how": "According to the tweet, it continuously analyses your agents' conversations and actions and surfaces most issues within 15 minutes. Technical details were not readable here (site not accessible).",
+      "who": "The longer agents run alone, the more their mistakes go unnoticed. It complements evals: evals test what you planned for, Raindrop looks for what you didn't.",
+      "try": "Commercial product, price unknown. Site not accessible (raindrop.ai), limited details."
+    },
+    {
+      "title": "/afg (Every): agents that pick their own work every hour",
+      "tag": "paid",
+      "tweet_url": "https://x.com/every/status/2131165833577845135",
+      "links": [],
+      "what": "A new command in @kieranklaassen's Compound Engineering kit. Before (/lfg), he still told his agents when to start. With /afg, they pick a task themselves about once an hour: a failing build, a bug, a security fix.",
+      "how": "It is an agent on a scheduled loop: it looks at the project's state, chooses the most useful task, does it and submits a PR (a code change request, reviewed before being merged).",
+      "who": "Reported result: 1,078 changes merged in 5 days, none reverted. It is the coding version of what Claude Duet does for ops: the agent no longer waits for instructions.",
+      "try": "Details in Every's article (site not accessible here, limited details)."
     }
-   ],
-   "what": "Kieran Klaassen (Every) proposes to stop putting company knowledge inside agent skills and to put it in separate packs that the skills pull in.",
-   "how": "A skill is a recipe (how to do a code review). If it also holds knowledge (rules, clients...), it goes stale, has no versions, and you would need thousands of them. So: skills are the workflow, packs are the knowledge loaded when needed.",
-   "who": "Any team piling up skills and prompts for its agents. An extension of their Compound Engineering plugin.",
-   "try": "Guide on every.to. Site not reachable during this run, details limited."
-  }
- ]
+  ]
 }
