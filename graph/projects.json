@@ -1,70 +1,73 @@
 {
-  "date": "2026-12-11",
-  "projects": [
+ "date": "2026-12-12",
+ "projects": [
+  {
+   "title": "LangSmith Engine: an agent that fixes your production agents",
+   "tag": "paid",
+   "tweet_url": "https://x.com/LiamBush20/status/2131198097619632531",
+   "links": [
     {
-      "title": "Claude Duet: a 'chief of staff' agent that works without being asked",
-      "tag": "paid",
-      "tweet_url": "https://x.com/claudeai/status/2131090969177334183",
-      "links": [
-        {
-          "label": "Site",
-          "url": "https://claude.com/product/claude-duet"
-        }
-      ],
-      "what": "A proactive agent from Anthropic that watches your connected tools (email, calendar, Slack, docs) and picks up tasks on its own. In short: an AI executive assistant that never clocks out.",
-      "how": "Duet has its own computer and browser in the cloud, so it keeps working when your laptop is closed. Every morning it sends a brief (priorities, meeting prep, overnight updates). During the day it handles follow-ups: finding a transcript, doing research, updating a doc, drafting an email. Then it hands the work back for review. It now asks for approval about a third less often on email, calendar and document tasks, and you can tell it once what it may do without asking. It still asks before higher-risk actions (payments, deletions), and you can take over its browser at any time. It runs on Claude Opus 5.5 by default.",
-      "who": "Ops people: it is the mainstream example of a persistent agent (one that runs continuously in the background instead of only answering when spoken to). Worth testing for portfolio follow-ups, committee prep and reminders.",
-      "try": "Out of research preview, no waitlist, 150+ countries on Pro, Max, Ultra and Team plans. Enterprise: private beta through sales. Not yet available in the EEA, UK or Switzerland."
-    },
-    {
-      "title": "Open Factory Spec (Warp): define an agent 'software factory' as files",
-      "tag": "open source",
-      "tweet_url": "https://x.com/warpdotdev/status/2131089309084029166",
-      "links": [
-        {
-          "label": "Repo",
-          "url": "https://github.com/warpdotdev/open-factory-spec"
-        }
-      ],
-      "what": "An open specification for describing a software factory (a system of several agents that builds code as a team) as Markdown and YAML files versioned in Git. In short: the factory's blueprint written down instead of scattered across prompts.",
-      "how": "A my-factory/ folder contains: a foreman (the lead agent that receives tasks and dispatches them); specialist workers (triage, spec, implementation, review), each with skills (reusable playbooks); runners (isolated sandboxes where each agent works without breaking anything); automations (triggers from Slack, a ticket, or a cron schedule); blueprints (the path work follows: triage, spec, code, review) with gates where a human must approve; and scorers (LLM-as-judge) plus benchmarks that replay past tasks to compare two factory configurations. Blueprint rules are written in natural language ('if it touches the database schema, require an infra review') and interpreted by the agent, not by a rigid Zapier-style automaton.",
-      "who": "Teams moving from one agent per person to a shared system of agents, where nobody knows how the whole thing fits together anymore. Everything becomes versioned, reproducible and measurable. The clearest mental model right now for how companies organise agents as a team.",
-      "try": "MIT license; it is only a spec (Warp Factories implements it). GitHub stars not checked. A live demo session was announced by @BHolmesDev."
-    },
-    {
-      "title": "LangSmith Managed Agents: hosted persistent agents with no infra to run",
-      "tag": "paid",
-      "tweet_url": "https://x.com/caspar_br/status/2130726923311657422",
-      "links": [
-        {
-          "label": "Site",
-          "url": "https://docs.langchain.com/langsmith/managed-agents"
-        }
-      ],
-      "what": "LangChain's platform for building and deploying agents that run 24/7. In short: a custom Claude Duet you configure for your own business.",
-      "how": "Two ways to build: in Studio, you describe the agent in natural language and an assistant drafts its configuration; in code, you define it (Python/TS) and deploy with the mda CLI. Underneath, LangSmith provides the Deep Agents harness (the loop that plans, calls tools, manages files and delegates to subagents), a managed server, memory, channels (Slack, etc.), schedules (planned tasks such as a daily digest) and evals. Every action is traced, and agents can analyse those traces to find issues and improve.",
-      "who": "Anyone with a business agent idea (monitoring, CRM, reporting) but no engineer to run servers, memory and monitoring. @jeffrschneider calls it a micro-pivot: LangChain now ships agentic applications, not just building blocks.",
-      "try": "Beta on LangSmith Cloud, BYOC (host in your own cloud) and self-hosted. Pricing not stated in the docs read."
-    },
-    {
-      "title": "Raindrop: an alarm that finds your production agents' bugs on its own",
-      "tag": "paid",
-      "tweet_url": "https://x.com/benhylak/status/2131097929310171316",
-      "links": [],
-      "what": "A real-time, unsupervised issue detection system for agents in production. Unsupervised means you don't have to tell it in advance what to look for.",
-      "how": "According to the tweet, it continuously analyses your agents' conversations and actions and surfaces most issues within 15 minutes. Technical details were not readable here (site not accessible).",
-      "who": "The longer agents run alone, the more their mistakes go unnoticed. It complements evals: evals test what you planned for, Raindrop looks for what you didn't.",
-      "try": "Commercial product, price unknown. Site not accessible (raindrop.ai), limited details."
-    },
-    {
-      "title": "/afg (Every): agents that pick their own work every hour",
-      "tag": "paid",
-      "tweet_url": "https://x.com/every/status/2131165833577845135",
-      "links": [],
-      "what": "A new command in @kieranklaassen's Compound Engineering kit. Before (/lfg), he still told his agents when to start. With /afg, they pick a task themselves about once an hour: a failing build, a bug, a security fix.",
-      "how": "It is an agent on a scheduled loop: it looks at the project's state, chooses the most useful task, does it and submits a PR (a code change request, reviewed before being merged).",
-      "who": "Reported result: 1,078 changes merged in 5 days, none reverted. It is the coding version of what Claude Duet does for ops: the agent no longer waits for instructions.",
-      "try": "Details in Every's article (site not accessible here, limited details)."
+     "label": "Site",
+     "url": "https://www.langchain.com/blog/introducing-langsmith-engine"
     }
-  ]
+   ],
+   "what": "An on-call doctor for your agents: it watches what they do in production, spots what goes wrong and proposes the fix as a PR. Basically, a Sentry that also writes the fix.",
+   "how": "1) It reads traces, the detailed log of each agent run (which tool was called, with what, what the model answered). 2) It looks for signals: tool errors, timeouts, latency spikes, negative user feedback, low scores from online evals (tests that automatically grade real answers in production). 3) It clusters similar failures into one named issue, e.g. 'the support agent mishandles cancellation requests', 12% of sessions affected, since a deployment 4 days ago. 4) With your repo connected, it reads the code, finds the root cause (here, an ambiguous tool description) and opens a PR. 5) It also creates an evaluator for that exact issue and adds the failing traces to your test dataset, so the bug cannot silently come back.",
+   "who": "Any team with an agent in production (support, ops, sales). Improving an agent today means reading hundreds of traces by hand; Engine automates that loop. A good example of the 'agent watching an agent' architecture.",
+   "try": "Public beta (launched in May, highlighted again today by @hwchase17). Requires LangSmith, LangChain's paid product. Price not stated in the post."
+  },
+  {
+   "title": "Warp Factory Blueprints: describe a team of agents in YAML",
+   "tag": "open source",
+   "tweet_url": "https://x.com/zachlloydtweets/status/2131433906608197986",
+   "links": [
+    {
+     "label": "Repo",
+     "url": "https://github.com/warpdotdev/warp-factory-examples"
+    },
+    {
+     "label": "Site",
+     "url": "https://github.com/warpdotdev/open-factory-spec"
+    }
+   ],
+   "what": "A format to write a software factory as code: which agents work at which station, and when a human must approve. Basically, an org chart plus a quality procedure for agents, versioned in GitHub.",
+   "how": "A foreman (the team lead, one per factory) takes requests from Slack, Linear, Jira or GitHub and hands them to specialized workers (implementation, research, review). The blueprint has three parts: Stages (what the agent does at each station, e.g. triage or review), Transitions (when to move from one stage to the next, written in plain language, e.g. 'go straight from triage to implementation if the issue is simple') and Gates (when to wait for a human's approval). Rules are semantic: the agent interprets them instead of following rigid if/else logic. The repo has 20+ ready-to-copy examples: Slack to PR, Jira to PR, code review only, CVE fixes with human approval, multi-harness (Claude Code writes, Codex reviews), plus scorers (evals) to measure runs. The 'poteto-factory' example is a parody of over-engineered agent factories (9 agents, 20 governance stages, one poteto.txt as output).",
+   "who": "A concrete answer to 'how do agents hand work to each other in a company'. Even without Warp, the foreman / workers / stages / gates structure is a great mental model for any multi-agent ops workflow. Other tools such as SuperQode are already adopting it.",
+   "try": "The spec (Open Factory Spec) and examples are MIT licensed. Running them requires Warp Factories; price not stated. Star count not checked."
+  },
+  {
+   "title": "GPT-6.3 Astra Persistent Mode: give the agent a time budget",
+   "tag": "paid",
+   "tweet_url": "https://x.com/jxnlco/status/2131467472536781021",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    }
+   ],
+   "what": "OpenAI's new model ships in Codex with a mode where you no longer pick a reasoning level but a duration: 'work for 30 minutes', '8 hours overnight', up to 24 hours on a single prompt.",
+   "how": "It is a different way to set test-time compute, the amount of computation the model spends thinking before answering. Instead of an abstract slider (low/high/max), you set a time, and the agent plans, tries, checks and iterates until the budget runs out. In the Codex desktop app, it is the infinity button.",
+   "who": "This is the shift to persistent agents you hand a whole task to while you are in meetings. Examples: @jxnlco rewrote his Instructor library in 24 hours (31,378 to 15,683 lines); Amp suggests prompts like 'instrument the app, wait 12 hours for data, then prepare the fixes'.",
+   "try": "Available in Codex and ChatGPT, and also in Amp and OpenClaw. According to jxnl (who works at OpenAI), per-token prices match Claude Fable 5.2 but with 5-10x fewer tokens on many tasks, to be verified. The OpenAI site was not reachable, so details are limited."
+  },
+  {
+   "title": "Bombadil: a bot that tries to break your web app",
+   "tag": "open source",
+   "tweet_url": "https://x.com/UzaAft/status/2131449376878809282",
+   "links": [
+    {
+     "label": "Repo",
+     "url": "https://github.com/antithesishq/bombadil"
+    },
+    {
+     "label": "Site",
+     "url": "https://antithesishq.github.io/bombadil/"
+    }
+   ],
+   "what": "A tool by Antithesis that chaotically clicks around your interface to find the bugs nobody thought of. Basically, a tireless QA tester who follows no script.",
+   "how": "Instead of writing 'click here, check there' tests (Playwright, Cypress), you write properties, rules that must always hold (e.g. 'the cart never shows a negative total'). Bombadil then loops: reads the page state, checks every rule, picks an action, waits for the reaction, and repeats. When a rule breaks, it automatically shrinks the action sequence to the smallest scenario that reproduces the bug. No LLM, only deterministic algorithms: per the podcast with @dexhorthy, random walks pick the next action better than LLMs. Yesterday it targeted macOS and iOS apps, today Linux ones (Ghostty, Ladybird, T3 Code).",
+   "who": "When you vibe code, your agent writes tests that only cover 'normal' cases. Bombadil tests everything else: weird timings, strange inputs, unexpected sequences.",
+   "try": "npm install --save-dev @antithesishq/bombadil, then bombadil browser test --time-limit=1m https://your-app. Specs are written in TypeScript; runs on macOS, Linux and in CI. License and stars not checked."
+  }
+ ]
 }

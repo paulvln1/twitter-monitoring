@@ -134,6 +134,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1795633924598632448/rGow-XWo_400x400.jpg",
   "profile_url": "https://x.com/astuyve"
  },
+ "avery_jones": {
+  "bio": "tokens don't grow on trees. \ncontext engineering.\nmade https://t.co/oLyqQ8MQeR",
+  "display_name": "Avery Jones",
+  "fetched_at": "2026-12-12",
+  "followers": 128,
+  "handle": "Avery_Jones",
+  "photo": "https://pbs.twimg.com/profile_images/2092814264155426816/O_D7TkY1_400x400.jpg",
+  "profile_url": "https://x.com/Avery_Jones"
+ },
  "awesomekling": {
   "bio": "building @ladybirdbrowser. recovering addict. husband of @katalinkult. uncle. gymnasium brother.",
   "display_name": "Andreas Kling",
@@ -251,6 +260,15 @@
   "photo": "https://pbs.twimg.com/profile_images/2044472418815893504/xf14RxM8_400x400.png",
   "profile_url": "https://x.com/ClaudeDevs"
  },
+ "claytonfarr": {
+  "bio": "A designer who builds\nhttps://t.co/kpzXFmUrCM",
+  "display_name": "Clayton Farr",
+  "fetched_at": "2026-12-12",
+  "followers": 697,
+  "handle": "ClaytonFarr",
+  "photo": "https://pbs.twimg.com/profile_images/2061180070069411840/qmg4x-8J_400x400.jpg",
+  "profile_url": "https://x.com/ClaytonFarr"
+ },
  "completeskeptic": {
   "bio": "Sane + 🌶️ takes in an insane AI world... AI capabilities researcher: co-created RLHF/ChatGPT @ @openai now trying to right the wrong 🤭 (ceo @typesafeai)",
   "display_name": "Diogo Almeida",
@@ -268,6 +286,15 @@
   "handle": "creatine_cycle",
   "photo": "https://pbs.twimg.com/profile_images/1905420963128508417/tnL4ltal_400x400.jpg",
   "profile_url": "https://x.com/creatine_cycle"
+ },
+ "danielkoller_": {
+  "bio": "💻 Engineer & freier Schreiberling und Papa\n🚲 Wenn nicht vor dem Computer, dann entweder auf Kurztrip oder dem Radl",
+  "display_name": "Daniel Koller",
+  "fetched_at": "2026-12-12",
+  "followers": 2167,
+  "handle": "DanielKoller_",
+  "photo": "https://pbs.twimg.com/profile_images/1859293517966692352/ahihgEdg_400x400.jpg",
+  "profile_url": "https://x.com/DanielKoller_"
  },
  "dannolan": {
   "bio": "Harris farm nationalist",
@@ -331,6 +358,24 @@
   "handle": "dillon_mulroy",
   "photo": "https://pbs.twimg.com/profile_images/2092640156020817920/FcBklR0l_400x400.jpg",
   "profile_url": "https://x.com/dillon_mulroy"
+ },
+ "dimillian": {
+  "bio": "Developer Experience, Codex  @OpenAI\nBuilder, Entrepreneur, iOS/macOS, Swift/SwiftUI & more",
+  "display_name": "Thomas Ricouard",
+  "fetched_at": "2026-12-12",
+  "followers": 65122,
+  "handle": "Dimillian",
+  "photo": "https://pbs.twimg.com/profile_images/1983517942378536960/M04vxP2O_400x400.jpg",
+  "profile_url": "https://x.com/Dimillian"
+ },
+ "dkundel": {
+  "bio": "@OpenAI DevX, Codex, gpt-oss, TS Agents SDK - he/him - Opinions my own",
+  "display_name": "dominik kundel",
+  "fetched_at": "2026-12-12",
+  "followers": 25872,
+  "handle": "dkundel",
+  "photo": "https://pbs.twimg.com/profile_images/2079764128701235201/FlBQvwQS_400x400.jpg",
+  "profile_url": "https://x.com/dkundel"
  },
  "dsp_": {
   "bio": "Member of Technical Staff @AnthropicAI. Co-Creator of https://t.co/cn31cNYQD3. Ex-Meta. Playing with computers and tech",
@@ -710,6 +755,15 @@
   "photo": "https://pbs.twimg.com/profile_images/2067034860947124224/fuJSVGEI_400x400.jpg",
   "profile_url": "https://x.com/LiamBush20"
  },
+ "lucasmeijer": {
+  "bio": "Exploring coding agent workflows.  Previously hacker, executive and public face @ Unity. From 10 people to $20B ipo",
+  "display_name": "Lucas Meijer",
+  "fetched_at": "2026-12-12",
+  "followers": 11341,
+  "handle": "lucasmeijer",
+  "photo": "https://pbs.twimg.com/profile_images/454185508868878336/VM57sPhk_400x400.png",
+  "profile_url": "https://x.com/lucasmeijer"
+ },
  "luciascarlet": {
   "bio": "✢ listless vampire ✧ people dni ✧ enquiries: hello@lucia.red ✧ pfp: @Ougiikun ✧ check highlights ✢",
   "display_name": "† lucia scarlet 🩸",
@@ -781,6 +835,15 @@
   "handle": "mattzcarey",
   "photo": "https://pbs.twimg.com/profile_images/1894484656403156992/nkkUdAyZ_400x400.jpg",
   "profile_url": "https://x.com/mattzcarey"
+ },
+ "maxjendrall": {
+  "bio": "founder @rowruns - the easiest business workflow platform |\n\n@OpenAIDevs codex ambassador lead, europe | cerebras ambassador",
+  "display_name": "max.berlin",
+  "fetched_at": "2026-12-12",
+  "followers": 3141,
+  "handle": "maxjendrall",
+  "photo": "https://pbs.twimg.com/profile_images/2011491901640491010/aTtqN1cJ_400x400.jpg",
+  "profile_url": "https://x.com/maxjendrall"
  },
  "mckaywrigley": {
   "bio": "I build & teach AI stuff.",
@@ -881,6 +944,15 @@
   "photo": "https://pbs.twimg.com/profile_images/2051823244832083968/Nr0pT8-V_400x400.jpg",
   "profile_url": "https://x.com/natolambert"
  },
+ "naveennaidu_m": {
+  "bio": "Building @usemonologue | @every | IITB",
+  "display_name": "Naveen Naidu",
+  "fetched_at": "2026-12-12",
+  "followers": 2670,
+  "handle": "naveennaidu_m",
+  "photo": "https://pbs.twimg.com/profile_images/1863204864215375872/gUIcmR6a_400x400.jpg",
+  "profile_url": "https://x.com/naveennaidu_m"
+ },
  "nayshins": {
   "bio": "The bug in your code | MTS @reflection_ai | Ex-Netflix",
   "display_name": "Jake Nations",
@@ -934,6 +1006,15 @@
   "handle": "onelucasfaria",
   "photo": "https://pbs.twimg.com/profile_images/1831706183893221377/4-zDkag3_400x400.jpg",
   "profile_url": "https://x.com/onelucasfaria"
+ },
+ "openai": {
+  "bio": "OpenAI’s mission is to ensure that artificial general intelligence benefits all of humanity. We’re hiring: https://t.co/dJGr6LgzPA",
+  "display_name": "OpenAI",
+  "fetched_at": "2026-12-12",
+  "followers": 5628225,
+  "handle": "OpenAI",
+  "photo": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_400x400.jpg",
+  "profile_url": "https://x.com/OpenAI"
  },
  "pamelafox": {
   "bio": "(she/her) Currently a Principal Cloud Advocate in Python at Microsoft.\nHappy Pride! 🏳️‍🌈 🏳️‍🌈 👩🏽‍❤️‍💋‍👩🏼 👨🏼‍❤️‍👨🏿",
@@ -1034,6 +1115,15 @@
   "photo": "https://pbs.twimg.com/profile_images/2037322823111409664/STSYgCyo_400x400.jpg",
   "profile_url": "https://x.com/raveeshbhalla"
  },
+ "rayfernando1337": {
+  "bio": "12+ years at Apple. Now building live and getting to 10% body fat. Come build with me 👉 https://t.co/bLQN8rA7DV",
+  "display_name": "Ray Fernando",
+  "fetched_at": "2026-12-12",
+  "followers": 40964,
+  "handle": "RayFernando1337",
+  "photo": "https://pbs.twimg.com/profile_images/1764104074772000768/XcLXXaib_400x400.jpg",
+  "profile_url": "https://x.com/RayFernando1337"
+ },
  "rblalock": {
   "bio": "Founder Agentuity / The Agent Company\nBon archer, bonnes flèches",
   "display_name": "Rick Blalock",
@@ -1069,6 +1159,15 @@
   "handle": "robinebers",
   "photo": "https://pbs.twimg.com/profile_images/2047163163536498688/vRd6CUhl_400x400.jpg",
   "profile_url": "https://x.com/robinebers"
+ },
+ "rockatanescu": {
+  "bio": "Junior applied AI engineer, ex-Ruby developer",
+  "display_name": "Andrei Maxim",
+  "fetched_at": "2026-12-12",
+  "followers": 803,
+  "handle": "rockatanescu",
+  "photo": "https://pbs.twimg.com/profile_images/2094511041765883904/b5n8bFxk_400x400.jpg",
+  "profile_url": "https://x.com/rockatanescu"
  },
  "ryancarson": {
   "bio": "Dad, Dev, CEO, 4x Founder. \nBuilding @HelloUntangle - AI for family law",
@@ -1384,6 +1483,15 @@
   "handle": "typesafeai",
   "photo": "https://pbs.twimg.com/profile_images/2100293691227447296/bVoZ2u00_400x400.jpg",
   "profile_url": "https://x.com/typesafeai"
+ },
+ "typesfast": {
+  "bio": "Founder and CEO of Flexport. Tariff whisperer",
+  "display_name": "Ryan Petersen",
+  "fetched_at": "2026-12-12",
+  "followers": 751206,
+  "handle": "typesfast",
+  "photo": "https://pbs.twimg.com/profile_images/1905038055935037440/3QXcfuSu_400x400.jpg",
+  "profile_url": "https://x.com/typesfast"
  },
  "varungodbole": {
   "bio": "ex-@GoogleDeepMind. Used to work on Gemini. Taking a sabbatical to explore my curiosity.",
