@@ -1,8 +1,8 @@
 {
  "badlogicgames": {
-  "text": "Reacts to OpenAI adding a new kind of thinking level (persistent reasoning) with GPT-6.3 Astra.",
-  "tweet_id": "2131480908494741941",
-  "date": "2026-12-11"
+  "text": "Argues SOTA models build spaghetti code beyond CRUD apps; strong system primitives as guardrails are the only fix.",
+  "tweet_id": "2131829794702516336",
+  "date": "2026-12-13"
  },
  "hammer_mt": {
   "text": "Conversation with @kieranklaassen about where self-improvement belongs: skills vs knowledge.",
@@ -30,14 +30,14 @@
   "date": "2026-12-06"
  },
  "poteto": {
-  "text": "\"Generational prompter\" video post, widely shared.",
-  "tweet_id": "2131297203998036158",
-  "date": "2026-12-11"
+  "text": "Conversation with @swyx about the Coding Career book's layers-of-the-stack mental model.",
+  "tweet_id": "2131865802949165378",
+  "date": "2026-12-12"
  },
  "simonw": {
-  "text": "Conversation with @HamelHusain about learning new AI topics.",
-  "tweet_id": "2128189454158582210",
-  "date": "2026-12-02"
+  "text": "Conversation with @kieranklaassen about what a team built in a few weeks.",
+  "tweet_id": "2131886021113713028",
+  "date": "2026-12-13"
  },
  "tenderlove": {
   "text": "Asked how Rex's terminal knows program icons; @mitchellh says icons are human-curated.",
@@ -50,9 +50,9 @@
   "date": "2026-11-29"
  },
  "aidotengineer": {
-  "text": "AI Engineer's 2027 calendar of flagship and partner events, starting in London in February.",
-  "tweet_id": "2131122671383695608",
-  "date": "2026-12-10"
+  "text": "Factory talk: track merges needing no revert or repair, compare human vs agent PRs to set agent autonomy.",
+  "tweet_id": "2131762572680741052",
+  "date": "2026-12-12"
  },
  "gergelyorosz": {
   "text": "Claims IBM's CEO vetoed HashiCorp's public comms 52 hours into an ongoing incident.",
@@ -125,9 +125,9 @@
   "date": "2026-12-02"
  },
  "thorstenball": {
-  "text": "Shares a link for a Sydney meetup.",
-  "tweet_id": "2130919933794025491",
-  "date": "2026-12-10"
+  "text": "GPT-6.3 Astra Persistent mode in Amp: model tracks time spent; a 6-hour run removed 80k lines of code.",
+  "tweet_id": "2132006670649758088",
+  "date": "2026-12-13"
  },
  "agrimsingh": {
   "text": "Conversation with @jxnlco, who asked for a link to a shared resource.",
@@ -170,9 +170,9 @@
   "date": "2026-11-24"
  },
  "hanchunglee": {
-  "text": "Conversation with @hamelhusain about agent evals and looking at the data.",
-  "tweet_id": "2130905229944397880",
-  "date": "2026-12-10"
+  "text": "Blog post on analytics for MCP servers and agent-computer interfaces.",
+  "tweet_id": "2131908720816963614",
+  "date": "2026-12-13"
  },
  "ivanleomk": {
   "text": "Conversation with @GeoffreyHuntley; a short agreement reply, topic not stated.",
@@ -190,9 +190,9 @@
   "date": "2026-12-09"
  },
  "charliermarsh": {
-  "text": "Conversation with @steipete about reducing memory when forking processes in Node-based tools.",
-  "tweet_id": "2125333328207413458",
-  "date": "2026-11-24"
+  "text": "Notes big efficiency gains from native audio and video understanding in GPT-6.3.",
+  "tweet_id": "2131470818005918196",
+  "date": "2026-12-12"
  },
  "claudedevs": {
   "text": "Claude artifacts can now be installed as Mac and Windows desktop apps, with connectors, notifications and menu bar items.",
@@ -200,9 +200,9 @@
   "date": "2026-11-24"
  },
  "dsp_": {
-  "text": "Conversation with @swyx, who wishes them a happy anniversary.",
-  "tweet_id": "2125280855061045621",
-  "date": "2026-11-25"
+  "text": "Conversation with @swyx about AI's impact on mathematicians after OpenAI's math repo update.",
+  "tweet_id": "2131715126419997154",
+  "date": "2026-12-13"
  },
  "katelyn_lesse": {
   "text": "Conversation with @GeoffreyHuntley, a short agreement in a thread.",
@@ -235,9 +235,9 @@
   "date": "2026-11-26"
  },
  "liambush20": {
-  "text": "Conversation with @sydneyrunkle about miles ridden.",
-  "tweet_id": "2131436462021423446",
-  "date": "2026-12-11"
+  "text": "Says he has agents running his work and personal life.",
+  "tweet_id": "2131871177102753854",
+  "date": "2026-12-13"
  },
  "rblalock": {
   "text": "Conversation with @dexhorthy, a joking reply about Factory.",
@@ -340,9 +340,9 @@
   "date": "2026-12-10"
  },
  "sama": {
-  "text": "Suggests asking ChatGPT's 'dot' agent to cancel subscriptions and find refunds to pay for Plus.",
-  "tweet_id": "2129644484980085159",
-  "date": "2026-12-07"
+  "text": "Announces GPT-6.3 for end-to-end building, with 3x subscription limits vs GPT-6.2.",
+  "tweet_id": "2131470545187221862",
+  "date": "2026-12-13"
  },
  "theprimeagen": {
   "text": "Conversation with @zachlloydtweets about what a software factory is: infra to codify and measure agent use.",
@@ -405,9 +405,9 @@
   "date": "2026-12-11"
  },
  "traskjd": {
-  "text": "Casual food banter with @GeoffreyHuntley.",
-  "tweet_id": "2129629869734842769",
-  "date": "2026-12-06"
+  "text": "Conversation with @GeoffreyHuntley about scheduled Google Takeout backups.",
+  "tweet_id": "2131871893678665754",
+  "date": "2026-12-12"
  },
  "abyssroku": {
   "text": "Conversation with @geoffreyhuntley about food and being a foodie.",
@@ -495,9 +495,9 @@
   "date": "2026-12-04"
  },
  "thestalwart": {
-  "text": "Conversation with @swyx reacting to news involving Lina Khan.",
-  "tweet_id": "2130665044245647672",
-  "date": "2026-12-10"
+  "text": "Calls a recent AI robotics video one of the most jarring things he has seen.",
+  "tweet_id": "2131873032016666768",
+  "date": "2026-12-12"
  },
  "yikesawjeez": {
   "text": "Conversation with @dexhorthy (emoji reply, topic unclear).",
@@ -520,19 +520,19 @@
   "date": "2026-12-05"
  },
  "onelucasfaria": {
-  "text": "Notes on @CompleteSkeptic's talk 'Where is all the automation': LLMs keep humans in the loop; true automation needs new software.",
-  "tweet_id": "2129416763729211575",
-  "date": "2026-12-06"
+  "text": "Complains that 'software factory' is the latest agent buzzword, at the expense of focusing on customers.",
+  "tweet_id": "2131800720269582490",
+  "date": "2026-12-12"
  },
  "rhyssullivan": {
-  "text": "Conversation with @steipete about scaling agents, noting Codex and Claude both offer cloud sessions.",
-  "tweet_id": "2131536602703048843",
+  "text": "Joke exchange with @dexhorthy about an agent finding a rent-controlled apartment.",
+  "tweet_id": "2131790488755966300",
   "date": "2026-12-12"
  },
  "xeophon": {
-  "text": "Conversation with @HamelHusain, who asks a short clarifying question.",
-  "tweet_id": "2129733014800486599",
-  "date": "2026-12-07"
+  "text": "Praises OpenAI's /persistent reasoning mode in GPT-6.3 as obvious in hindsight but hard to pull off.",
+  "tweet_id": "2131771905766256887",
+  "date": "2026-12-12"
  },
  "dboskovic": {
   "text": "Conversation with @dexhorthy, who asks what gave something away.",
@@ -763,5 +763,45 @@
   "text": "Joke about needing a horse for decision making, riffing on a viral Anthropic parody account.",
   "tweet_id": "2131415521639977383",
   "date": "2026-12-11"
+ },
+ "anothercodingx": {
+  "text": "Conversation with @sydneyrunkle about LangChain's internal agent, forked from Open SWE and soon open sourced.",
+  "tweet_id": "2131859471446188149",
+  "date": "2026-12-12"
+ },
+ "daniellenton1": {
+  "text": "Conversation with @hwchase17 about LangChain's task routing write-up.",
+  "tweet_id": "2131837210832101619",
+  "date": "2026-12-12"
+ },
+ "deepfates": {
+  "text": "Built inky, an MLX loom app for a new base model running on a laptop, with tools to inspect looped layers.",
+  "tweet_id": "2131596417621967294",
+  "date": "2026-12-12"
+ },
+ "harishbalasubr": {
+  "text": "Conversation with @hwchase17 and @sydneyrunkle about model routing (frontier main agent, cheaper subagents) and taste.",
+  "tweet_id": "2131824622861709413",
+  "date": "2026-12-12"
+ },
+ "johnkutay": {
+  "text": "Conversation with @dexhorthy, who called the tweet a banger.",
+  "tweet_id": "2131802664870785215",
+  "date": "2026-12-12"
+ },
+ "nicbstme": {
+  "text": "Predicts agents will rewrite software in Solid and Rust in 2027 as React's ecosystem moat erodes.",
+  "tweet_id": "2131629351250821493",
+  "date": "2026-12-12"
+ },
+ "shipwithjay": {
+  "text": "Conversation with @hwchase17 about LangChain's task routing and paying for it as a feature.",
+  "tweet_id": "2131823992633962574",
+  "date": "2026-12-12"
+ },
+ "stableshaman": {
+  "text": "Photo of friends using 'orbs' (Amp) at Christmas lunch.",
+  "tweet_id": "2131966206924214692",
+  "date": "2026-12-13"
  }
 }

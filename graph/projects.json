@@ -1,73 +1,70 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "projects": [
   {
-   "title": "LangSmith Engine: an agent that fixes your production agents",
+   "title": "Robin (LangChain): an internal agent made 42% cheaper by routing",
+   "tag": "research",
+   "tweet_url": "https://x.com/hwchase17/status/2131822875237912928",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://www.langchain.com/blog/open-swe-an-open-source-framework-for-internal-coding-agents"
+    }
+   ],
+   "what": "LangChain explains how its internal agent Robin went from $1.94 to $1.13 per conversation on average, with no measurable quality drop. A concrete case of an in-company agent whose bill gets optimized.",
+   "how": "Before each task, a small cheap 'decision model' asks one question: is the request well specified or open-ended? Clear requests go to a cheaper model, vague ones go to the frontier model (the most capable and expensive). The team expected to route on task type (bug fix, question...), but the clarity of the request is what mattered. Robin is derived from Open SWE, their open source framework for internal agents (one isolated cloud sandbox per task, curated tools, invoked from Slack/Linear/GitHub, subagents), and Sydney Runkle says the latest version will be open sourced.",
+   "who": "Any company running agents continuously sees its token bill grow. Direct lesson: a well-written request costs less (the 'ambiguity tax').",
+   "try": "The write-up is an X Article; x.com was not reachable, so details are limited to the tweets. Open SWE (Robin's base) is open source; the new version is not published yet."
+  },
+  {
+   "title": "LangSmith Managed Agents: ready-to-deploy agent templates",
    "tag": "paid",
-   "tweet_url": "https://x.com/LiamBush20/status/2131198097619632531",
+   "tweet_url": "https://x.com/hwchase17/status/2131860752529272905",
    "links": [
     {
      "label": "Site",
-     "url": "https://www.langchain.com/blog/introducing-langsmith-engine"
+     "url": "https://ls-agents.pages.dev"
     }
    ],
-   "what": "An on-call doctor for your agents: it watches what they do in production, spots what goes wrong and proposes the fix as a PR. Basically, a Sentry that also writes the fix.",
-   "how": "1) It reads traces, the detailed log of each agent run (which tool was called, with what, what the model answered). 2) It looks for signals: tool errors, timeouts, latency spikes, negative user feedback, low scores from online evals (tests that automatically grade real answers in production). 3) It clusters similar failures into one named issue, e.g. 'the support agent mishandles cancellation requests', 12% of sessions affected, since a deployment 4 days ago. 4) With your repo connected, it reads the code, finds the root cause (here, an ambiguous tool description) and opens a PR. 5) It also creates an evaluator for that exact issue and adds the failing traces to your test dataset, so the bug cannot silently come back.",
-   "who": "Any team with an agent in production (support, ops, sales). Improving an agent today means reading hundreds of traces by hand; Engine automates that loop. A good example of the 'agent watching an agent' architecture.",
-   "try": "Public beta (launched in May, highlighted again today by @hwchase17). Requires LangSmith, LangChain's paid product. Price not stated in the post."
+   "what": "A gallery of agent templates for LangSmith Managed Agents, LangChain's service for hosting persistent agents. Like Notion templates, but for agents you launch in one click.",
+   "how": "Managed Agents hosts the agent for you (server, memory, long-running execution). A persistent agent keeps running and keeps its state between sessions instead of starting from scratch each time. Templates provide the starting config (prompt, tools), similar to Grok bot templates. Harrison Chase is asking which templates people want and looking for contributors.",
+   "who": "For people who want an ops agent (monitoring, reporting, triage) without managing infrastructure. A good entry point to see how a business agent is structured.",
+   "try": "Available; per the LangChain site, new users can build for free through 12/31. The template site was not reachable, so details are limited."
   },
   {
-   "title": "Warp Factory Blueprints: describe a team of agents in YAML",
-   "tag": "open source",
-   "tweet_url": "https://x.com/zachlloydtweets/status/2131433906608197986",
-   "links": [
-    {
-     "label": "Repo",
-     "url": "https://github.com/warpdotdev/warp-factory-examples"
-    },
-    {
-     "label": "Site",
-     "url": "https://github.com/warpdotdev/open-factory-spec"
-    }
-   ],
-   "what": "A format to write a software factory as code: which agents work at which station, and when a human must approve. Basically, an org chart plus a quality procedure for agents, versioned in GitHub.",
-   "how": "A foreman (the team lead, one per factory) takes requests from Slack, Linear, Jira or GitHub and hands them to specialized workers (implementation, research, review). The blueprint has three parts: Stages (what the agent does at each station, e.g. triage or review), Transitions (when to move from one stage to the next, written in plain language, e.g. 'go straight from triage to implementation if the issue is simple') and Gates (when to wait for a human's approval). Rules are semantic: the agent interprets them instead of following rigid if/else logic. The repo has 20+ ready-to-copy examples: Slack to PR, Jira to PR, code review only, CVE fixes with human approval, multi-harness (Claude Code writes, Codex reviews), plus scorers (evals) to measure runs. The 'poteto-factory' example is a parody of over-engineered agent factories (9 agents, 20 governance stages, one poteto.txt as output).",
-   "who": "A concrete answer to 'how do agents hand work to each other in a company'. Even without Warp, the foreman / workers / stages / gates structure is a great mental model for any multi-agent ops workflow. Other tools such as SuperQode are already adopting it.",
-   "try": "The spec (Open Factory Spec) and examples are MIT licensed. Running them requires Warp Factories; price not stated. Star count not checked."
-  },
-  {
-   "title": "GPT-6.3 Astra Persistent Mode: give the agent a time budget",
+   "title": "GPT-6.3 Astra Persistent mode in Amp: an agent that works for a set time",
    "tag": "paid",
-   "tweet_url": "https://x.com/jxnlco/status/2131467472536781021",
+   "tweet_url": "https://x.com/thorstenball/status/2132006670649758088",
    "links": [
     {
      "label": "Site",
-     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+     "url": "https://ampcode.com"
     }
    ],
-   "what": "OpenAI's new model ships in Codex with a mode where you no longer pick a reasoning level but a duration: 'work for 30 minutes', '8 hours overnight', up to 24 hours on a single prompt.",
-   "how": "It is a different way to set test-time compute, the amount of computation the model spends thinking before answering. Instead of an abstract slider (low/high/max), you set a time, and the agent plans, tries, checks and iterates until the budget runs out. In the Codex desktop app, it is the infinity button.",
-   "who": "This is the shift to persistent agents you hand a whole task to while you are in meetings. Examples: @jxnlco rewrote his Instructor library in 24 hours (31,378 to 15,683 lines); Amp suggests prompts like 'instrument the app, wait 12 hours for data, then prepare the fixes'.",
-   "try": "Available in Codex and ChatGPT, and also in Amp and OpenClaw. According to jxnl (who works at OpenAI), per-token prices match Claude Fable 5.2 but with 5-10x fewer tokens on many tasks, to be verified. The OpenAI site was not reachable, so details are limited."
+   "what": "Amp (Sourcegraph's coding agent) now supports the new Persistent mode of OpenAI's GPT-6.3 Astra. Instead of saying 'do this', you say 'work on this for 6 hours'.",
+   "how": "The model now has a clock: it knows how long it has been working. You give it a goal plus a time budget and it does not stop before the end, iterating on its own (try, test, retry). Thorsten Ball asked it to reduce the lines of code in a codebase without removing functionality, with a 6-hour budget: it ran overnight and removed 80,000 lines, while his control thread had to be poked 3 times.",
+   "who": "The big flaw of agents is stopping too early. This mode targets long tasks: refactoring, optimization, cleanup. Quinn Slack finds such new model features more interesting than incremental intelligence gains.",
+   "try": "In Amp, for now only with an OpenAI API key (not yet with subscriptions). Cost = API usage."
   },
   {
-   "title": "Bombadil: a bot that tries to break your web app",
+   "title": "'Fix the fix' at Factory: measuring how much autonomy an agent earned",
+   "tag": "research",
+   "tweet_url": "https://x.com/aiDotEngineer/status/2131762572680741052",
+   "links": [],
+   "what": "A talk by Luke Alvoeiro (Factory, coding agent company) at the AI Engineer Code Summit. A simple KPI to decide whether an agent can be left to work alone.",
+   "how": "Track merged changes that did not need a revert or a later repair. Compare that rate between human-written and agent-written PRs. If agents do as well, give them more autonomy.",
+   "who": "The number one question in companies is how far to trust the agent. The metric transposes well to ops: how many of the agent's tasks did I have to redo?",
+   "try": "Talk video linked in the tweet (free)."
+  },
+  {
+   "title": "Baku: headless Blender for agents with snapshots and rollback",
    "tag": "open source",
-   "tweet_url": "https://x.com/UzaAft/status/2131449376878809282",
-   "links": [
-    {
-     "label": "Repo",
-     "url": "https://github.com/antithesishq/bombadil"
-    },
-    {
-     "label": "Site",
-     "url": "https://antithesishq.github.io/bombadil/"
-    }
-   ],
-   "what": "A tool by Antithesis that chaotically clicks around your interface to find the bugs nobody thought of. Basically, a tireless QA tester who follows no script.",
-   "how": "Instead of writing 'click here, check there' tests (Playwright, Cypress), you write properties, rules that must always hold (e.g. 'the cart never shows a negative total'). Bombadil then loops: reads the page state, checks every rule, picks an action, waits for the reaction, and repeats. When a rule breaks, it automatically shrinks the action sequence to the smallest scenario that reproduces the bug. No LLM, only deterministic algorithms: per the podcast with @dexhorthy, random walks pick the next action better than LLMs. Yesterday it targeted macOS and iOS apps, today Linux ones (Ghostty, Ladybird, T3 Code).",
-   "who": "When you vibe code, your agent writes tests that only cover 'normal' cases. Bombadil tests everything else: weird timings, strange inputs, unexpected sequences.",
-   "try": "npm install --save-dev @antithesishq/bombadil, then bombadil browser test --time-limit=1m https://your-app. Specs are written in TypeScript; runs on macOS, Linux and in CI. License and stars not checked."
+   "tweet_url": "https://x.com/kmdrfx/status/2131825649447043423",
+   "links": [],
+   "what": "A headless Blender (3D software driven by code, no screen) built for agents, with instant snapshots to roll back exactly if the agent breaks the scene. Skip unless curious.",
+   "how": "Agents write scripts that drive Blender; snapshots let you return to a previous state exactly.",
+   "who": "Niche (3D), but the snapshot plus rollback idea for letting an agent experiment safely is general.",
+   "try": "Shown in a demo video; availability not stated."
   }
  ]
 }
