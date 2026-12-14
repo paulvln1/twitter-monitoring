@@ -71,6 +71,15 @@
   "photo": "https://pbs.twimg.com/profile_images/2123872040524357632/t_GcQ2er_400x400.jpg",
   "profile_url": "https://x.com/ajambrosino"
  },
+ "alexmichael": {
+  "bio": "I post interesting things from the internet\nworking on @slopranks",
+  "display_name": "Alex",
+  "fetched_at": "2026-12-14",
+  "followers": 6436,
+  "handle": "alexmichael",
+  "photo": "https://pbs.twimg.com/profile_images/2102545078887530496/DFaZHwA4_400x400.jpg",
+  "profile_url": "https://x.com/alexmichael"
+ },
  "allietheicon": {
   "bio": "Doing iconic shit\nDevRel at @TypeSafeAI\nQueer as fuck",
   "display_name": "Allie the Icon",
@@ -520,6 +529,15 @@
   "handle": "grok",
   "photo": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_400x400.jpg",
   "profile_url": "https://x.com/grok"
+ },
+ "hackgoofer": {
+  "bio": "Dancer. Cofounder @typesafeai - all things model capability.\n\nPrev: @AIatMeta",
+  "display_name": "Sasha Dog (Hiring) 🫶🏼",
+  "fetched_at": "2026-12-14",
+  "followers": 10155,
+  "handle": "hackgoofer",
+  "photo": "https://pbs.twimg.com/profile_images/1815413306267750400/ETZxbmbu_400x400.jpg",
+  "profile_url": "https://x.com/hackgoofer"
  },
  "hamelhusain": {
   "bio": "Evals Evals Evals @OpenAI \n\nAbout Me: https://t.co/P6WyeKk13C",
@@ -1024,6 +1042,15 @@
   "handle": "nichochar",
   "photo": "https://pbs.twimg.com/profile_images/1662264495077748736/C5QwHjvR_400x400.jpg",
   "profile_url": "https://x.com/nichochar"
+ },
+ "nicolaygerold": {
+  "bio": "member of technical staff @AmpCode xsourcegraph\npodcast @howaiisbuilt\nventures @aisbach",
+  "display_name": "Nicolay Gerold",
+  "fetched_at": "2026-12-14",
+  "followers": 3360,
+  "handle": "nicolaygerold",
+  "photo": "https://pbs.twimg.com/profile_images/1978730614544044033/hgT_g-hh_400x400.jpg",
+  "profile_url": "https://x.com/nicolaygerold"
  },
  "notch": {
   "bio": "Currently working on Levers and Chests, a dungeon crawler roguelike roguelite.",
@@ -1618,6 +1645,15 @@
   "handle": "zachlloydtweets",
   "photo": "https://pbs.twimg.com/profile_images/1937620050254454785/flAAHtFa_400x400.jpg",
   "profile_url": "https://x.com/zachlloydtweets"
+ },
+ "zack_overflow": {
+  "bio": "gamedev, prev @bunjavascript",
+  "display_name": "zack",
+  "fetched_at": "2026-12-14",
+  "followers": 30951,
+  "handle": "zack_overflow",
+  "photo": "https://pbs.twimg.com/profile_images/1937708558906458115/0u6K5h4M_400x400.jpg",
+  "profile_url": "https://x.com/zack_overflow"
  },
  "zeeg": {
   "bio": "fractional executive, full time founder @sentry\n\nhttps://t.co/quHCKoHZtu\n\nlike whisky? @peated_app",
