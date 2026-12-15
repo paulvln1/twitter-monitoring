@@ -5,9 +5,9 @@
   "date": "2026-12-13"
  },
  "hammer_mt": {
-  "text": "Conversation with @kieranklaassen about where self-improvement belongs: skills vs knowledge.",
-  "tweet_id": "2131088514955808970",
-  "date": "2026-12-10"
+  "text": "Conversation with @dbreunig (short approval reply).",
+  "tweet_id": "2132655588060631317",
+  "date": "2026-12-15"
  },
  "sydneyrunkle": {
   "text": "Lessons learned building proactive agents that react to live events and schedule their own work; memory and UX are key.",
@@ -65,9 +65,9 @@
   "date": "2026-12-09"
  },
  "zeeg": {
-  "text": "Conversation with @mitsuhiko, joking that agents overuse the bell emoji due to RL.",
-  "tweet_id": "2131949527083225206",
-  "date": "2026-12-13"
+  "text": "Conversation with @steipete about a shadow market for some tools.",
+  "tweet_id": "2132657385223471300",
+  "date": "2026-12-15"
  },
  "ajambrosino": {
   "text": "Conversation with @steipete about trying something with Sol before cleaning it up.",
@@ -80,9 +80,9 @@
   "date": "2026-11-20"
  },
  "petergyang": {
-  "text": "Conversation with @kieranklaassen about meeting at a Linear event.",
-  "tweet_id": "2130712947660128713",
-  "date": "2026-12-09"
+  "text": "Demo of Skydive playing StarCraft II, ordering an SCV rush.",
+  "tweet_id": "2132641235609542823",
+  "date": "2026-12-15"
  },
  "bentlegen": {
   "text": "State of Agentic Coding #13 with @mitsuhiko and @zeeg: Cursor, Grok Build, Sentry's agent, bubble talk.",
@@ -100,9 +100,9 @@
   "date": "2026-11-23"
  },
  "joelhooks": {
-  "text": "Conversation with @geoffreyhuntley about gaming on the go (Steam Deck, GTA).",
-  "tweet_id": "2129291972011831469",
-  "date": "2026-12-05"
+  "text": "Conversation with @dexhorthy (off-topic banter).",
+  "tweet_id": "2132534128222572663",
+  "date": "2026-12-14"
  },
  "pvncher": {
   "text": "Conversation with @mckaywrigley about keeping agents working until done (isProjectComplete flag hack, /goal modes).",
@@ -125,9 +125,9 @@
   "date": "2026-12-02"
  },
  "thorstenball": {
-  "text": "GPT-6.3 Astra Persistent mode in Amp: model tracks time spent; a 6-hour run removed 80k lines of code.",
-  "tweet_id": "2132006670649758088",
-  "date": "2026-12-13"
+  "text": "Conversation with @GeoffreyHuntley (joke reply).",
+  "tweet_id": "2132445317467406703",
+  "date": "2026-12-14"
  },
  "agrimsingh": {
   "text": "Conversation with @jxnlco, who asked for a link to a shared resource.",
@@ -150,9 +150,9 @@
   "date": "2026-11-24"
  },
  "benhylak": {
-  "text": "Raindrop launches real-time unsupervised issue detection for agents, catching most issues in 15 min.",
-  "tweet_id": "2131097929310171316",
-  "date": "2026-12-10"
+  "text": "Conversation with @CompleteSkeptic: Skydive computer use is fast, but the coding part of the demo looked fake.",
+  "tweet_id": "2132720887371829718",
+  "date": "2026-12-15"
  },
  "dillon_mulroy": {
   "text": "Conversation with @geoffreyhuntley about air travel (SFO to ORD flight).",
@@ -170,9 +170,9 @@
   "date": "2026-11-24"
  },
  "hanchunglee": {
-  "text": "Blog post on analytics for MCP servers and agent-computer interfaces.",
-  "tweet_id": "2131908720816963614",
-  "date": "2026-12-13"
+  "text": "Story of Claude failing to maximize shareholder value at Theory VC's business bake-off hackathon.",
+  "tweet_id": "2131968426566709422",
+  "date": "2026-12-15"
  },
  "ivanleomk": {
   "text": "Conversation with @GeoffreyHuntley; a short agreement reply, topic not stated.",
@@ -180,9 +180,9 @@
   "date": "2026-12-08"
  },
  "langchain": {
-  "text": "2027 State of Agent Engineering: security is now the #1 blocker; 76% use off-the-shelf harnesses.",
-  "tweet_id": "2131086329073066019",
-  "date": "2026-12-10"
+  "text": "LangChain rebuilt its in-app assistant into a persistent agent with goals, follow-ups and Slack.",
+  "tweet_id": "2132535604470841673",
+  "date": "2026-12-14"
  },
  "timsweeneyepic": {
   "text": "Criticizes a proposed KYC requirement for open-weights models as \"the definition of not open\".",
@@ -215,9 +215,9 @@
   "date": "2026-12-04"
  },
  "nateberkopec": {
-  "text": "Argues for shared software with a solid core and plugin APIs rather than everyone building their own.",
-  "tweet_id": "2132284591931293715",
-  "date": "2026-12-14"
+  "text": "Conversation with @dbreunig on tech, UX and empathy in solving organizational problems.",
+  "tweet_id": "2132697136584343712",
+  "date": "2026-12-15"
  },
  "danshipper": {
   "text": "Every reproduced 'The Bitter Lesson for Agent Memory': raw log search plus a cache cut Claude's answers from 23s to 8s.",
@@ -225,9 +225,9 @@
   "date": "2026-12-12"
  },
  "eugeneyan": {
-  "text": "Quote: agent teams' job has shifted from \"DX engineering\" to \"eval engineering\".",
-  "tweet_id": "2131430052252557343",
-  "date": "2026-12-11"
+  "text": "Slides and transcript of his NeurIPS talk on evals: the rest of the iceberg.",
+  "tweet_id": "2132304065619226889",
+  "date": "2026-12-14"
  },
  "itamar_mar": {
   "text": "Conversation with @karpathy: his Civ-style US map side project ran on his regular Claude subscription.",
@@ -235,9 +235,9 @@
   "date": "2026-11-26"
  },
  "liambush20": {
-  "text": "Says he has agents running his work and personal life.",
-  "tweet_id": "2131871177102753854",
-  "date": "2026-12-13"
+  "text": "LangSmith Engine in Slack: create goals, daily issue digests with fix PRs, proactive tasks.",
+  "tweet_id": "2132554805038227728",
+  "date": "2026-12-14"
  },
  "rblalock": {
   "text": "Conversation with @dexhorthy, a joking reply about Factory.",
@@ -270,9 +270,9 @@
   "date": "2026-12-04"
  },
  "astuyve": {
-  "text": "Conversation with @GeoffreyHuntley about his foldable iPhone's inner screen failing.",
-  "tweet_id": "2126403688377856257",
-  "date": "2026-11-27"
+  "text": "Conversation with @mitsuhiko about deterministic RNG fingerprinting of LLM outputs for detection.",
+  "tweet_id": "2132529018880815353",
+  "date": "2026-12-14"
  },
  "kenwheeler": {
   "text": "Conversation with @dexhorthy, banter reply.",
@@ -300,9 +300,9 @@
   "date": "2026-12-09"
  },
  "_cartermp": {
-  "text": "Conversation with @geoffreyhuntley about meeting up for lunch and beers.",
-  "tweet_id": "2127411182466470150",
-  "date": "2026-11-30"
+  "text": "Conversation with @HamelHusain, who credits him with getting something started.",
+  "tweet_id": "2132638012945404294",
+  "date": "2026-12-15"
  },
  "allietheicon": {
   "text": "Short comment on why a person named Diogo is fun to watch in interviews.",
@@ -310,9 +310,9 @@
   "date": "2026-12-08"
  },
  "bebischof": {
-  "text": "Teaser for a Theory Ventures event featuring a game and easter eggs.",
-  "tweet_id": "2131210637468725359",
-  "date": "2026-12-11"
+  "text": "Says an earlier talk is still how he approaches the topic.",
+  "tweet_id": "2132530316875382969",
+  "date": "2026-12-14"
  },
  "grashalm_": {
   "text": "Conversation with @mitchellh about which product category Rex fits in and shipping something concrete first.",
@@ -340,9 +340,9 @@
   "date": "2026-12-13"
  },
  "sama": {
-  "text": "Announces GPT-6.3 for end-to-end building, with 3x subscription limits vs GPT-6.2.",
-  "tweet_id": "2131470545187221862",
-  "date": "2026-12-13"
+  "text": "Says Skydive is very fast and makes you feel like a superhero when it works.",
+  "tweet_id": "2132570430586376613",
+  "date": "2026-12-14"
  },
  "theprimeagen": {
   "text": "Conversation with @zachlloydtweets about what a software factory is: infra to codify and measure agent use.",
@@ -375,9 +375,9 @@
   "date": "2026-12-03"
  },
  "lennysan": {
-  "text": "Launches a tool for podcast hosts to track Apple Podcasts and Spotify rankings, including internationally.",
-  "tweet_id": "2131482989649621344",
-  "date": "2026-12-11"
+  "text": "Joke: looking at someone's vibe-coded app is like looking at photos of their kids.",
+  "tweet_id": "2132592082573521062",
+  "date": "2026-12-14"
  },
  "lulumeservey": {
   "text": "Conversation with @dbreunig about attempts that fall apart when several examples are compared side by side.",
@@ -525,9 +525,9 @@
   "date": "2026-12-12"
  },
  "rhyssullivan": {
-  "text": "Joke exchange with @dexhorthy about an agent finding a rent-controlled apartment.",
-  "tweet_id": "2131790488755966300",
-  "date": "2026-12-12"
+  "text": "Conversation with @jxnlco about model speed settings.",
+  "tweet_id": "2132680536753856548",
+  "date": "2026-12-15"
  },
  "xeophon": {
   "text": "Praises OpenAI's /persistent reasoning mode in GPT-6.3 as obvious in hindsight but hard to pull off.",
@@ -720,9 +720,9 @@
   "date": "2026-12-11"
  },
  "dimillian": {
-  "text": "GPT-6.3 Astra demo: a Blender reconstruction of London's destroyed Crystal Palace, with video and audio understanding.",
-  "tweet_id": "2131468152685121921",
-  "date": "2026-12-11"
+  "text": "Says Skydive is the craziest tech since agentic coding, faster than controlling a computer by hand.",
+  "tweet_id": "2132553960477388815",
+  "date": "2026-12-14"
  },
  "dkundel": {
   "text": "Conversation with @swyx, who praised the post as a very good breakdown.",
@@ -745,9 +745,9 @@
   "date": "2026-12-11"
  },
  "openai": {
-  "text": "Launches GPT-6.3 Astra, claiming frontier results in coding, visual design and professional work, with 3x usage on plans.",
-  "tweet_id": "2131466959531442389",
-  "date": "2026-12-11"
+  "text": "Testimonial on Skydive in ChatGPT as an accessibility tool for a user with physical decline.",
+  "tweet_id": "2132580140375040288",
+  "date": "2026-12-15"
  },
  "rayfernando1337": {
   "text": "Video comparing his new AI-built game with the one he threw away.",
@@ -815,13 +815,123 @@
   "date": "2026-12-13"
  },
  "nicolaygerold": {
-  "text": "Conversation with @GeoffreyHuntley about Australian iced coffee drinks.",
-  "tweet_id": "2132298261696520678",
+  "text": "Conversation with @sqs about Amp bug fixes being shipped.",
+  "tweet_id": "2132548064049271072",
   "date": "2026-12-14"
  },
  "zack_overflow": {
   "text": "Argues reading agent-written code is now a waste of time; use verification tools to gain confidence instead.",
   "tweet_id": "2132045027962405027",
   "date": "2026-12-13"
+ },
+ "__ruiters": {
+  "text": "Conversation with @mckaywrigley about xQc vibe-coding memes.",
+  "tweet_id": "2132549517883129950",
+  "date": "2026-12-14"
+ },
+ "a1zhang": {
+  "text": "Pushes back on gloomy NeurIPS takes: conferences remain a good place for new ideas and 1:1s.",
+  "tweet_id": "2132352866010439767",
+  "date": "2026-12-14"
+ },
+ "aizkmusic": {
+  "text": "Conversation with @sqs on how Skydive voice computer use reshapes interaction and its attack vectors.",
+  "tweet_id": "2132589156006334808",
+  "date": "2026-12-14"
+ },
+ "alexfinn": {
+  "text": "Demo of ChatGPT Skydive live-annotating a presidential debate with fact checks and body-language notes.",
+  "tweet_id": "2132624959583461882",
+  "date": "2026-12-15"
+ },
+ "amritwt": {
+  "text": "Calls OpenAI's Skydive the best tech demo in a long time.",
+  "tweet_id": "2132557185964212726",
+  "date": "2026-12-15"
+ },
+ "bnj": {
+  "text": "Short exchange with @jxnlco (reply, topic unclear).",
+  "tweet_id": "2132524870957519000",
+  "date": "2026-12-14"
+ },
+ "bradwmorris": {
+  "text": "Predicts agent memory shift in 2027: keep raw traces, and call LLMs or decision models from SQL.",
+  "tweet_id": "2132647212027126083",
+  "date": "2026-12-15"
+ },
+ "chandancks4u": {
+  "text": "Conversation with @luhsnaa about connecting on voice AI.",
+  "tweet_id": "2132181313407123864",
+  "date": "2026-12-15"
+ },
+ "cognition": {
+  "text": "Launch of Devin Outcomes: measurable goals Devin bots own; claims $7.8M/yr cloud savings found.",
+  "tweet_id": "2132539722706956389",
+  "date": "2026-12-14"
+ },
+ "dannyaziz97": {
+  "text": "NYC subway simulator used as a benchmark for agents' systems thinking.",
+  "tweet_id": "2132558665383043494",
+  "date": "2026-12-14"
+ },
+ "dummerspast39": {
+  "text": "Recap of xQc vibe coding a Roblox game with Claude orchestrating GPT-6.3 Astra subagents.",
+  "tweet_id": "2131718074302640347",
+  "date": "2026-12-14"
+ },
+ "galelmalah": {
+  "text": "Conversation with @mitsuhiko: AI companies are writing their own everything, even languages.",
+  "tweet_id": "2132473484068446423",
+  "date": "2026-12-14"
+ },
+ "hollylawly": {
+  "text": "Conversation with @mitsuhiko, who says his team does the same thing and enjoys it.",
+  "tweet_id": "2132302078202818986",
+  "date": "2026-12-14"
+ },
+ "ivanburazin": {
+  "text": "Conversation with @swyx, who welcomes DeepInfra ranking well.",
+  "tweet_id": "2132482501146735008",
+  "date": "2026-12-14"
+ },
+ "julienblanchon": {
+  "text": "Conversation with @swyx, who argues underhyping is a worse error than overhyping.",
+  "tweet_id": "2132553656159354977",
+  "date": "2026-12-14"
+ },
+ "kyliebytes": {
+  "text": "Conversation with @swyx (banter about fame).",
+  "tweet_id": "2132610548189782140",
+  "date": "2026-12-15"
+ },
+ "lotte_verheyden": {
+  "text": "Video on using implicit user signals to sample high-value traces for eval error analysis.",
+  "tweet_id": "2132553225635336285",
+  "date": "2026-12-14"
+ },
+ "markgurman": {
+  "text": "Calls OpenAI's Skydive voice Mac control the biggest AI feature since the original ChatGPT.",
+  "tweet_id": "2132584745385251142",
+  "date": "2026-12-14"
+ },
+ "samwhoo": {
+  "text": "Conversation with @GeoffreyHuntley (one-word reply).",
+  "tweet_id": "2132403881669804519",
+  "date": "2026-12-14"
+ },
+ "shashikant86": {
+  "text": "Conversation with @sydneyrunkle (light banter).",
+  "tweet_id": "2132496080273342755",
+  "date": "2026-12-14"
+ },
+ "sigkitten": {
+  "text": "Conversation with @GeoffreyHuntley about a game that trained generations of red teamers.",
+  "tweet_id": "2132588534683115931",
+  "date": "2026-12-14"
+ },
+ "skalskip92": {
+  "text": "Conversation with @swyx about reconstructing content from video footage with GPT-6.3 Astra.",
+  "tweet_id": "2132520587511644605",
+  "date": "2026-12-14"
  }
 }

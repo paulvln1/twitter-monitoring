@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "edges": [
   {
    "source": "swyx",
@@ -18,12 +18,28 @@
    "weight": 1
   },
   {
+   "source": "dexhorthy",
+   "target": "__ruiters",
+   "types": [
+    "quote"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "mckaywrigley",
+   "target": "__ruiters",
+   "types": [
+    "reply"
+   ],
+   "weight": 1
+  },
+  {
    "source": "hamelhusain",
    "target": "_cartermp",
    "types": [
     "reply"
    ],
-   "weight": 1
+   "weight": 2
   },
   {
    "source": "geoffreyhuntley",
@@ -48,6 +64,22 @@
     "reply"
    ],
    "weight": 3
+  },
+  {
+   "source": "rlancemartin",
+   "target": "a1zhang",
+   "types": [
+    "reply"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "swyx",
+   "target": "a1zhang",
+   "types": [
+    "quote"
+   ],
+   "weight": 1
   },
   {
    "source": "geoffreyhuntley",
@@ -141,6 +173,22 @@
    "weight": 1
   },
   {
+   "source": "jxnlco",
+   "target": "aizkmusic",
+   "types": [
+    "reply"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "sqs",
+   "target": "aizkmusic",
+   "types": [
+    "reply"
+   ],
+   "weight": 1
+  },
+  {
    "source": "kieranklaassen",
    "target": "ajambrosino",
    "types": [
@@ -165,6 +213,22 @@
    "weight": 1
   },
   {
+   "source": "mckaywrigley",
+   "target": "alexfinn",
+   "types": [
+    "reply"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "jxnlco",
+   "target": "alexfinn",
+   "types": [
+    "rt"
+   ],
+   "weight": 1
+  },
+  {
    "source": "jxnlco",
    "target": "alexmichael",
    "types": [
@@ -178,6 +242,14 @@
    "target": "alexmichael",
    "types": [
     "rt"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "swyx",
+   "target": "alexmichael",
+   "types": [
+    "quote"
    ],
    "weight": 1
   },
@@ -236,6 +308,23 @@
    "target": "amal_irgashev",
    "types": [
     "rt"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "dexhorthy",
+   "target": "amritwt",
+   "types": [
+    "reply",
+    "rt"
+   ],
+   "weight": 2
+  },
+  {
+   "source": "jxnlco",
+   "target": "amritwt",
+   "types": [
+    "quote"
    ],
    "weight": 1
   },
@@ -326,7 +415,7 @@
    "types": [
     "reply"
    ],
-   "weight": 1
+   "weight": 2
   },
   {
    "source": "geoffreyhuntley",
@@ -349,23 +438,6 @@
    "target": "avery_jones",
    "types": [
     "reply"
-   ],
-   "weight": 1
-  },
-  {
-   "source": "geoffreyhuntley",
-   "target": "awesomekling",
-   "types": [
-    "reply",
-    "rt"
-   ],
-   "weight": 2
-  },
-  {
-   "source": "steipete",
-   "target": "awesomekling",
-   "types": [
-    "rt"
    ],
    "weight": 1
   },
@@ -454,7 +526,7 @@
     "reply",
     "rt"
    ],
-   "weight": 16
+   "weight": 17
   },
   {
    "source": "dbreunig",
@@ -487,7 +559,7 @@
    "types": [
     "reply"
    ],
-   "weight": 1
+   "weight": 2
   },
   {
    "source": "mitsuhiko",
@@ -531,6 +603,38 @@
    "weight": 1
   },
   {
+   "source": "dexhorthy",
+   "target": "bnj",
+   "types": [
+    "reply"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "jxnlco",
+   "target": "bnj",
+   "types": [
+    "reply"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "dbreunig",
+   "target": "bradwmorris",
+   "types": [
+    "reply"
+   ],
+   "weight": 3
+  },
+  {
+   "source": "hamelhusain",
+   "target": "bradwmorris",
+   "types": [
+    "rt"
+   ],
+   "weight": 1
+  },
+  {
    "source": "mckaywrigley",
    "target": "build",
    "types": [
@@ -563,6 +667,22 @@
     "rt"
    ],
    "weight": 3
+  },
+  {
+   "source": "hamelhusain",
+   "target": "chandancks4u",
+   "types": [
+    "reply"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "luhsnaa",
+   "target": "chandancks4u",
+   "types": [
+    "reply"
+   ],
+   "weight": 1
   },
   {
    "source": "steipete",
@@ -647,6 +767,23 @@
    "weight": 1
   },
   {
+   "source": "swyx",
+   "target": "cognition",
+   "types": [
+    "quote"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "hwchase17",
+   "target": "cognition",
+   "types": [
+    "quote",
+    "rt"
+   ],
+   "weight": 2
+  },
+  {
    "source": "completeskeptic",
    "target": "creatine_cycle",
    "types": [
@@ -718,6 +855,22 @@
     "rt"
    ],
    "weight": 2
+  },
+  {
+   "source": "kieranklaassen",
+   "target": "dannyaziz97",
+   "types": [
+    "reply"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "hamelhusain",
+   "target": "dannyaziz97",
+   "types": [
+    "rt"
+   ],
+   "weight": 1
   },
   {
    "source": "kieranklaassen",
@@ -838,9 +991,10 @@
    "target": "dimillian",
    "types": [
     "quote",
+    "reply",
     "rt"
    ],
-   "weight": 2
+   "weight": 4
   },
   {
    "source": "kieranklaassen",
@@ -881,6 +1035,22 @@
     "reply"
    ],
    "weight": 2
+  },
+  {
+   "source": "steipete",
+   "target": "dummerspast39",
+   "types": [
+    "rt"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "swyx",
+   "target": "dummerspast39",
+   "types": [
+    "quote"
+   ],
+   "weight": 1
   },
   {
    "source": "mitchellh",
@@ -954,7 +1124,7 @@
     "reply",
     "rt"
    ],
-   "weight": 4
+   "weight": 5
   },
   {
    "source": "swyx",
@@ -1003,6 +1173,22 @@
     "reply"
    ],
    "weight": 1
+  },
+  {
+   "source": "sqs",
+   "target": "galelmalah",
+   "types": [
+    "reply"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "mitsuhiko",
+   "target": "galelmalah",
+   "types": [
+    "reply"
+   ],
+   "weight": 2
   },
   {
    "source": "steipete",
@@ -1137,7 +1323,7 @@
     "reply",
     "rt"
    ],
-   "weight": 11
+   "weight": 13
   },
   {
    "source": "kieranklaassen",
@@ -1174,7 +1360,7 @@
     "reply",
     "rt"
    ],
-   "weight": 15
+   "weight": 16
   },
   {
    "source": "dbreunig",
@@ -1250,6 +1436,22 @@
    "weight": 1
   },
   {
+   "source": "geoffreyhuntley",
+   "target": "hollylawly",
+   "types": [
+    "reply"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "mitsuhiko",
+   "target": "hollylawly",
+   "types": [
+    "reply"
+   ],
+   "weight": 1
+  },
+  {
    "source": "dexhorthy",
    "target": "ibuildthecloud",
    "types": [
@@ -1310,6 +1512,30 @@
    "target": "itspdfu",
    "types": [
     "quote"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "jxnlco",
+   "target": "ivanburazin",
+   "types": [
+    "rt"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "kieranklaassen",
+   "target": "ivanburazin",
+   "types": [
+    "quote"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "swyx",
+   "target": "ivanburazin",
+   "types": [
+    "reply"
    ],
    "weight": 1
   },
@@ -1423,7 +1649,7 @@
    "types": [
     "reply"
    ],
-   "weight": 2
+   "weight": 3
   },
   {
    "source": "swyx",
@@ -1498,6 +1724,22 @@
    "weight": 1
   },
   {
+   "source": "completeskeptic",
+   "target": "julienblanchon",
+   "types": [
+    "reply"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "swyx",
+   "target": "julienblanchon",
+   "types": [
+    "reply"
+   ],
+   "weight": 1
+  },
+  {
    "source": "sqs",
    "target": "karlclement",
    "types": [
@@ -1563,13 +1805,29 @@
    "weight": 2
   },
   {
+   "source": "dexhorthy",
+   "target": "kyliebytes",
+   "types": [
+    "reply"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "swyx",
+   "target": "kyliebytes",
+   "types": [
+    "reply"
+   ],
+   "weight": 1
+  },
+  {
    "source": "hwchase17",
    "target": "langchain",
    "types": [
     "quote",
     "rt"
    ],
-   "weight": 21
+   "weight": 23
   },
   {
    "source": "completeskeptic",
@@ -1592,9 +1850,10 @@
    "source": "steipete",
    "target": "lennysan",
    "types": [
-    "reply"
+    "reply",
+    "rt"
    ],
-   "weight": 1
+   "weight": 2
   },
   {
    "source": "hamelhusain",
@@ -1620,11 +1879,29 @@
     "quote",
     "rt"
    ],
-   "weight": 8
+   "weight": 9
   },
   {
    "source": "sydneyrunkle",
    "target": "liambush20",
+   "types": [
+    "quote",
+    "reply",
+    "rt"
+   ],
+   "weight": 4
+  },
+  {
+   "source": "luhsnaa",
+   "target": "lotte_verheyden",
+   "types": [
+    "rt"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "hamelhusain",
+   "target": "lotte_verheyden",
    "types": [
     "quote",
     "reply",
@@ -1696,6 +1973,22 @@
    "target": "madisonkanna",
    "types": [
     "reply"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "steipete",
+   "target": "markgurman",
+   "types": [
+    "rt"
+   ],
+   "weight": 2
+  },
+  {
+   "source": "jxnlco",
+   "target": "markgurman",
+   "types": [
+    "rt"
    ],
    "weight": 1
   },
@@ -1900,7 +2193,7 @@
     "reply",
     "rt"
    ],
-   "weight": 4
+   "weight": 5
   },
   {
    "source": "dbreunig",
@@ -1909,7 +2202,7 @@
     "quote",
     "reply"
    ],
-   "weight": 3
+   "weight": 5
   },
   {
    "source": "steipete",
@@ -2014,9 +2307,10 @@
    "source": "sqs",
    "target": "nicolaygerold",
    "types": [
-    "quote"
+    "quote",
+    "reply"
    ],
-   "weight": 2
+   "weight": 3
   },
   {
    "source": "geoffreyhuntley",
@@ -2113,12 +2407,37 @@
    "source": "jxnlco",
    "target": "openai",
    "types": [
+    "quote",
     "rt"
    ],
-   "weight": 3
+   "weight": 7
   },
   {
    "source": "kieranklaassen",
+   "target": "openai",
+   "types": [
+    "quote"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "steipete",
+   "target": "openai",
+   "types": [
+    "quote"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "swyx",
+   "target": "openai",
+   "types": [
+    "quote"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "completeskeptic",
    "target": "openai",
    "types": [
     "quote"
@@ -2215,6 +2534,15 @@
     "reply"
    ],
    "weight": 1
+  },
+  {
+   "source": "jxnlco",
+   "target": "petergyang",
+   "types": [
+    "quote",
+    "rt"
+   ],
+   "weight": 2
   },
   {
    "source": "dexhorthy",
@@ -2425,6 +2753,14 @@
    "weight": 1
   },
   {
+   "source": "jxnlco",
+   "target": "rhyssullivan",
+   "types": [
+    "reply"
+   ],
+   "weight": 1
+  },
+  {
    "source": "dexhorthy",
    "target": "robinebers",
    "types": [
@@ -2561,13 +2897,29 @@
    "types": [
     "rt"
    ],
-   "weight": 1
+   "weight": 2
   },
   {
    "source": "hamelhusain",
    "target": "sama",
    "types": [
     "rt"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "mitsuhiko",
+   "target": "samwhoo",
+   "types": [
+    "reply"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "geoffreyhuntley",
+   "target": "samwhoo",
+   "types": [
+    "reply"
    ],
    "weight": 1
   },
@@ -2582,6 +2934,22 @@
   {
    "source": "dexhorthy",
    "target": "seldo",
+   "types": [
+    "reply"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "zachlloydtweets",
+   "target": "shashikant86",
+   "types": [
+    "quote"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "sydneyrunkle",
+   "target": "shashikant86",
    "types": [
     "reply"
    ],
@@ -2668,6 +3036,22 @@
    "weight": 1
   },
   {
+   "source": "dexhorthy",
+   "target": "sigkitten",
+   "types": [
+    "reply"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "geoffreyhuntley",
+   "target": "sigkitten",
+   "types": [
+    "reply"
+   ],
+   "weight": 2
+  },
+  {
    "source": "swyx",
    "target": "simonw",
    "types": [
@@ -2695,6 +3079,22 @@
   {
    "source": "kieranklaassen",
    "target": "simonw",
+   "types": [
+    "reply"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "steipete",
+   "target": "skalskip92",
+   "types": [
+    "rt"
+   ],
+   "weight": 1
+  },
+  {
+   "source": "swyx",
+   "target": "skalskip92",
    "types": [
     "reply"
    ],
@@ -2972,7 +3372,7 @@
     "quote",
     "rt"
    ],
-   "weight": 6
+   "weight": 7
   },
   {
    "source": "mitsuhiko",
@@ -2988,7 +3388,7 @@
    "types": [
     "reply"
    ],
-   "weight": 2
+   "weight": 3
   },
   {
    "source": "steipete",
@@ -3245,7 +3645,7 @@
     "quote",
     "reply"
    ],
-   "weight": 9
+   "weight": 10
   },
   {
    "source": "mitsuhiko",
@@ -3254,9 +3654,17 @@
     "reply"
    ],
    "weight": 3
+  },
+  {
+   "source": "steipete",
+   "target": "zeeg",
+   "types": [
+    "reply"
+   ],
+   "weight": 2
   }
  ],
- "generated_at": "2026-12-14T07:09:26+00:00",
+ "generated_at": "2026-12-15T07:10:04+00:00",
  "nodes": [
   {
    "bio": "@LangChain\n\nAlways hiring: https://t.co/D5Ut3loFO7",
@@ -3497,24 +3905,52 @@
    "tweets": 2
   },
   {
+   "bio": "Co-Founder / CTO @hybrd_app (YC F24) |  Health & Fitness tech | Perpetually Injured | https://t.co/Y3Hqf4z0Bt",
+   "display_name": "ruiters",
+   "followers": 423,
+   "handle": "__ruiters",
+   "id": "__ruiters",
+   "interactions": 2,
+   "kind": "candidate",
+   "latest": {
+    "by": [
+     "mckaywrigley"
+    ],
+    "date": "2026-12-14",
+    "tweet_url": "https://x.com/__ruiters/status/2132549517883129950",
+    "types": [
+     "reply"
+    ]
+   },
+   "oneliner": "Conversation with @mckaywrigley about xQc vibe-coding memes.",
+   "photo": "https://pbs.twimg.com/profile_images/1796842236044263425/ChaJBxJR_400x400.jpg",
+   "profile_url": "https://x.com/__ruiters",
+   "relayed_by": [
+    "dexhorthy",
+    "mckaywrigley"
+   ],
+   "since": "2026-12-14",
+   "tweets": 2
+  },
+  {
    "bio": "Copilot Platform @GitHub. Formerly Observability @Honeycombio and F# lang/.NET tools @Microsoft",
    "display_name": "Phillip Carter",
    "followers": 5966,
    "handle": "_cartermp",
    "id": "_cartermp",
-   "interactions": 3,
+   "interactions": 4,
    "kind": "candidate",
    "latest": {
     "by": [
-     "geoffreyhuntley"
+     "hamelhusain"
     ],
-    "date": "2026-11-30",
-    "tweet_url": "https://x.com/_cartermp/status/2127411182466470150",
+    "date": "2026-12-15",
+    "tweet_url": "https://x.com/_cartermp/status/2132638012945404294",
     "types": [
      "reply"
     ]
    },
-   "oneliner": "Conversation with @geoffreyhuntley about meeting up for lunch and beers.",
+   "oneliner": "Conversation with @HamelHusain, who credits him with getting something started.",
    "photo": "https://pbs.twimg.com/profile_images/2082865003712167936/1KNVvZ-9_400x400.jpg",
    "profile_url": "https://x.com/_cartermp",
    "relayed_by": [
@@ -3522,7 +3958,7 @@
     "hamelhusain"
    ],
    "since": "2026-11-30",
-   "tweets": 3
+   "tweets": 4
   },
   {
    "bio": "🎯  Building https://t.co/3G3n0iVnIn\n📻  https://t.co/MMIvlQpzwD\n🍊  Karl Pilkington is my spirit animal\n🫎  #1 ranked Canadian Football DFS",
@@ -3551,6 +3987,34 @@
    ],
    "since": "2026-12-03",
    "tweets": 5
+  },
+  {
+   "bio": "professional student @mit_csail @nlp_mit",
+   "display_name": "alex zhang",
+   "followers": 41625,
+   "handle": "a1zhang",
+   "id": "a1zhang",
+   "interactions": 2,
+   "kind": "candidate",
+   "latest": {
+    "by": [
+     "swyx"
+    ],
+    "date": "2026-12-14",
+    "tweet_url": "https://x.com/a1zhang/status/2132352866010439767",
+    "types": [
+     "quote"
+    ]
+   },
+   "oneliner": "Pushes back on gloomy NeurIPS takes: conferences remain a good place for new ideas and 1:1s.",
+   "photo": "https://pbs.twimg.com/profile_images/1985433557448216576/qwc8NvJ9_400x400.jpg",
+   "profile_url": "https://x.com/a1zhang",
+   "relayed_by": [
+    "rlancemartin",
+    "swyx"
+   ],
+   "since": "2026-12-14",
+   "tweets": 2
   },
   {
    "bio": "Co-founder & CEO @abysshub_com\nZero employees. Just me and AI. Agents ship nonstop, and I'm the bottleneck.",
@@ -3668,6 +4132,34 @@
    "tweets": 17
   },
   {
+   "bio": "Follow for legal, medical, and financial advice.\nViews are my own.\n@featherlessai",
+   "display_name": "aizk ✡️",
+   "followers": 7104,
+   "handle": "Aizkmusic",
+   "id": "aizkmusic",
+   "interactions": 2,
+   "kind": "candidate",
+   "latest": {
+    "by": [
+     "sqs"
+    ],
+    "date": "2026-12-14",
+    "tweet_url": "https://x.com/aizkmusic/status/2132589156006334808",
+    "types": [
+     "reply"
+    ]
+   },
+   "oneliner": "Conversation with @sqs on how Skydive voice computer use reshapes interaction and its attack vectors.",
+   "photo": "https://pbs.twimg.com/profile_images/1908233615755866112/ids7bN-1_400x400.jpg",
+   "profile_url": "https://x.com/Aizkmusic",
+   "relayed_by": [
+    "jxnlco",
+    "sqs"
+   ],
+   "since": "2026-12-14",
+   "tweets": 2
+  },
+  {
    "bio": "Codex & ChatGPT @OpenAI",
    "display_name": "Andrew Ambrosino",
    "followers": 105743,
@@ -3697,12 +4189,40 @@
    "tweets": 3
   },
   {
+   "bio": "Founder/CEO of Henry Intelligent Machines and Creator Buddy ($300k ARR). Building a 100 trillion dollar economic engine\n\nAI use cases: https://t.co/ovTDKYMqRt",
+   "display_name": "Alex Finn",
+   "followers": 491591,
+   "handle": "AlexFinn",
+   "id": "alexfinn",
+   "interactions": 2,
+   "kind": "candidate",
+   "latest": {
+    "by": [
+     "jxnlco"
+    ],
+    "date": "2026-12-15",
+    "tweet_url": "https://x.com/alexfinn/status/2132624959583461882",
+    "types": [
+     "rt"
+    ]
+   },
+   "oneliner": "Demo of ChatGPT Skydive live-annotating a presidential debate with fact checks and body-language notes.",
+   "photo": "https://pbs.twimg.com/profile_images/1745232634278461440/7gQcr_R__400x400.jpg",
+   "profile_url": "https://x.com/AlexFinn",
+   "relayed_by": [
+    "jxnlco",
+    "mckaywrigley"
+   ],
+   "since": "2026-12-15",
+   "tweets": 2
+  },
+  {
    "bio": "I post interesting things from the internet\nworking on @slopranks",
    "display_name": "Alex",
    "followers": 6436,
    "handle": "alexmichael",
    "id": "alexmichael",
-   "interactions": 5,
+   "interactions": 6,
    "kind": "candidate",
    "latest": {
     "by": [
@@ -3720,10 +4240,11 @@
    "profile_url": "https://x.com/alexmichael",
    "relayed_by": [
     "geoffreyhuntley",
-    "jxnlco"
+    "jxnlco",
+    "swyx"
    ],
    "since": "2026-12-14",
-   "tweets": 4
+   "tweets": 5
   },
   {
    "bio": "Doing iconic shit\nDevRel at @TypeSafeAI\nQueer as fuck",
@@ -3808,6 +4329,34 @@
     "sydneyrunkle"
    ],
    "since": "2026-12-05",
+   "tweets": 2
+  },
+  {
+   "bio": "mostly a member of technical staff",
+   "display_name": "amrit",
+   "followers": 49485,
+   "handle": "amritwt",
+   "id": "amritwt",
+   "interactions": 3,
+   "kind": "candidate",
+   "latest": {
+    "by": [
+     "jxnlco"
+    ],
+    "date": "2026-12-15",
+    "tweet_url": "https://x.com/amritwt/status/2132557185964212726",
+    "types": [
+     "quote"
+    ]
+   },
+   "oneliner": "Calls OpenAI's Skydive the best tech demo in a long time.",
+   "photo": "https://pbs.twimg.com/profile_images/2087246736800825344/WrdJnvyF_400x400.jpg",
+   "profile_url": "https://x.com/amritwt",
+   "relayed_by": [
+    "dexhorthy",
+    "jxnlco"
+   ],
+   "since": "2026-12-15",
    "tweets": 2
   },
   {
@@ -3930,19 +4479,19 @@
    "followers": 14053,
    "handle": "astuyve",
    "id": "astuyve",
-   "interactions": 2,
+   "interactions": 3,
    "kind": "candidate",
    "latest": {
     "by": [
-     "geoffreyhuntley"
+     "mitsuhiko"
     ],
-    "date": "2026-11-27",
-    "tweet_url": "https://x.com/astuyve/status/2126403688377856257",
+    "date": "2026-12-14",
+    "tweet_url": "https://x.com/astuyve/status/2132529018880815353",
     "types": [
      "reply"
     ]
    },
-   "oneliner": "Conversation with @GeoffreyHuntley about his foldable iPhone's inner screen failing.",
+   "oneliner": "Conversation with @mitsuhiko about deterministic RNG fingerprinting of LLM outputs for detection.",
    "photo": "https://pbs.twimg.com/profile_images/1795633924598632448/rGow-XWo_400x400.jpg",
    "profile_url": "https://x.com/astuyve",
    "relayed_by": [
@@ -3950,7 +4499,7 @@
     "mitsuhiko"
    ],
    "since": "2026-11-27",
-   "tweets": 2
+   "tweets": 3
   },
   {
    "bio": "tokens don't grow on trees. \ncontext engineering.\nmade https://t.co/oLyqQ8MQeR",
@@ -3978,34 +4527,6 @@
     "dexhorthy"
    ],
    "since": "2026-12-12",
-   "tweets": 2
-  },
-  {
-   "bio": "building @ladybirdbrowser. recovering addict. husband of @katalinkult. uncle. gymnasium brother.",
-   "display_name": "Andreas Kling",
-   "followers": 68300,
-   "handle": "awesomekling",
-   "id": "awesomekling",
-   "interactions": 3,
-   "kind": "candidate",
-   "latest": {
-    "by": [
-     "geoffreyhuntley"
-    ],
-    "date": "2026-12-05",
-    "tweet_url": "https://x.com/awesomekling/status/2129002219584536598",
-    "types": [
-     "reply"
-    ]
-   },
-   "oneliner": "Conversation with @GeoffreyHuntley about whether small or big teams win when building is commoditized.",
-   "photo": "https://pbs.twimg.com/profile_images/2000586443077373955/2BQTH8rC_400x400.jpg",
-   "profile_url": "https://x.com/awesomekling",
-   "relayed_by": [
-    "geoffreyhuntley",
-    "steipete"
-   ],
-   "since": "2026-12-05",
    "tweets": 2
   },
   {
@@ -4078,19 +4599,19 @@
    "followers": 5716,
    "handle": "BEBischof",
    "id": "bebischof",
-   "interactions": 20,
+   "interactions": 21,
    "kind": "candidate",
    "latest": {
     "by": [
      "hamelhusain"
     ],
-    "date": "2026-12-11",
-    "tweet_url": "https://x.com/bebischof/status/2131210637468725359",
+    "date": "2026-12-14",
+    "tweet_url": "https://x.com/bebischof/status/2132530316875382969",
     "types": [
      "rt"
     ]
    },
-   "oneliner": "Teaser for a Theory Ventures event featuring a game and easter eggs.",
+   "oneliner": "Says an earlier talk is still how he approaches the topic.",
    "photo": "https://pbs.twimg.com/profile_images/1934388359297978368/65JnkRc2_400x400.jpg",
    "profile_url": "https://x.com/BEBischof",
    "relayed_by": [
@@ -4099,7 +4620,7 @@
     "hamelhusain"
    ],
    "since": "2026-11-30",
-   "tweets": 18
+   "tweets": 19
   },
   {
    "bio": "aspiring optimist. cto @raindrop_ai, prev @apple design, @spacex avionics",
@@ -4107,19 +4628,19 @@
    "followers": 54137,
    "handle": "benhylak",
    "id": "benhylak",
-   "interactions": 6,
+   "interactions": 7,
    "kind": "candidate",
    "latest": {
     "by": [
-     "hamelhusain"
+     "completeskeptic"
     ],
-    "date": "2026-12-10",
-    "tweet_url": "https://x.com/benhylak/status/2131097929310171316",
+    "date": "2026-12-15",
+    "tweet_url": "https://x.com/benhylak/status/2132720887371829718",
     "types": [
-     "rt"
+     "reply"
     ]
    },
-   "oneliner": "Raindrop launches real-time unsupervised issue detection for agents, catching most issues in 15 min.",
+   "oneliner": "Conversation with @CompleteSkeptic: Skydive computer use is fast, but the coding part of the demo looked fake.",
    "photo": "https://pbs.twimg.com/profile_images/2016053929583521792/MNeDZthF_400x400.jpg",
    "profile_url": "https://x.com/benhylak",
    "relayed_by": [
@@ -4127,7 +4648,7 @@
     "hamelhusain"
    ],
    "since": "2026-11-23",
-   "tweets": 6
+   "tweets": 7
   },
   {
    "bio": "Co-founder @modemdev. Before: founding engineer then VPE at @sentry. Builds https://t.co/lRZKcrfjO0. Runs @devtoolsTO. 🇨🇦",
@@ -4187,6 +4708,62 @@
    "tweets": 2
   },
   {
+   "bio": "Building @Gestalt",
+   "display_name": "Ben South",
+   "followers": 121953,
+   "handle": "bnj",
+   "id": "bnj",
+   "interactions": 2,
+   "kind": "candidate",
+   "latest": {
+    "by": [
+     "jxnlco"
+    ],
+    "date": "2026-12-14",
+    "tweet_url": "https://x.com/bnj/status/2132524870957519000",
+    "types": [
+     "reply"
+    ]
+   },
+   "oneliner": "Short exchange with @jxnlco (reply, topic unclear).",
+   "photo": "https://pbs.twimg.com/profile_images/1998569313058635776/9SQRyLRG_400x400.jpg",
+   "profile_url": "https://x.com/bnj",
+   "relayed_by": [
+    "dexhorthy",
+    "jxnlco"
+   ],
+   "since": "2026-12-14",
+   "tweets": 2
+  },
+  {
+   "bio": "studying econ @ UNE, building https://t.co/5f8oOLui7H",
+   "display_name": "BradWMorris",
+   "followers": 1126,
+   "handle": "bradwmorris",
+   "id": "bradwmorris",
+   "interactions": 4,
+   "kind": "candidate",
+   "latest": {
+    "by": [
+     "hamelhusain"
+    ],
+    "date": "2026-12-15",
+    "tweet_url": "https://x.com/bradwmorris/status/2132647212027126083",
+    "types": [
+     "rt"
+    ]
+   },
+   "oneliner": "Predicts agent memory shift in 2027: keep raw traces, and call LLMs or decision models from SQL.",
+   "photo": "https://pbs.twimg.com/profile_images/1687482850105270273/MgjW3ML__400x400.jpg",
+   "profile_url": "https://x.com/bradwmorris",
+   "relayed_by": [
+    "dbreunig",
+    "hamelhusain"
+   ],
+   "since": "2026-12-15",
+   "tweets": 3
+  },
+  {
    "bio": "Coding agent for building ambitious software",
    "display_name": "Grok Build",
    "followers": 522041,
@@ -4243,6 +4820,34 @@
    ],
    "since": "2026-11-18",
    "tweets": 9
+  },
+  {
+   "bio": "Founder, Zoroval | Evals from your production AI failures | Writing about LLM evals, agent traces and eval gates | Built compressGPT",
+   "display_name": "Chandan K S",
+   "followers": 63,
+   "handle": "chandancks4u",
+   "id": "chandancks4u",
+   "interactions": 2,
+   "kind": "candidate",
+   "latest": {
+    "by": [
+     "luhsnaa"
+    ],
+    "date": "2026-12-15",
+    "tweet_url": "https://x.com/chandancks4u/status/2132181313407123864",
+    "types": [
+     "reply"
+    ]
+   },
+   "oneliner": "Conversation with @luhsnaa about connecting on voice AI.",
+   "photo": "https://pbs.twimg.com/profile_images/2012581736538841088/G6YpEQjv_400x400.jpg",
+   "profile_url": "https://x.com/chandancks4u",
+   "relayed_by": [
+    "hamelhusain",
+    "luhsnaa"
+   ],
+   "since": "2026-12-15",
+   "tweets": 2
   },
   {
    "bio": "@OpenAI. Building Ruff, uv, ty, and other high-performance Python tools with the @astral_sh team.",
@@ -4359,6 +4964,35 @@
    "tweets": 9
   },
   {
+   "bio": "Makers of Devin, the first AI software engineer. We are an applied AI lab building end-to-end software agents. Join us: https://t.co/4Ss9hvpjRG",
+   "display_name": "Cognition",
+   "followers": 206029,
+   "handle": "cognition",
+   "id": "cognition",
+   "interactions": 3,
+   "kind": "candidate",
+   "latest": {
+    "by": [
+     "hwchase17"
+    ],
+    "date": "2026-12-14",
+    "tweet_url": "https://x.com/cognition/status/2132539722706956389",
+    "types": [
+     "quote",
+     "rt"
+    ]
+   },
+   "oneliner": "Launch of Devin Outcomes: measurable goals Devin bots own; claims $7.8M/yr cloud savings found.",
+   "photo": "https://pbs.twimg.com/profile_images/1765909640364068865/MvH-m0gd_400x400.jpg",
+   "profile_url": "https://x.com/cognition",
+   "relayed_by": [
+    "hwchase17",
+    "swyx"
+   ],
+   "since": "2026-12-14",
+   "tweets": 2
+  },
+  {
    "bio": "HOST @mots_pod he/him",
    "display_name": "atlas",
    "followers": 46618,
@@ -4471,6 +5105,34 @@
    ],
    "since": "2026-12-09",
    "tweets": 3
+  },
+  {
+   "bio": "I make things | Englishman in New York",
+   "display_name": "Danny Aziz",
+   "followers": 2364,
+   "handle": "DannyAziz97",
+   "id": "dannyaziz97",
+   "interactions": 2,
+   "kind": "candidate",
+   "latest": {
+    "by": [
+     "hamelhusain"
+    ],
+    "date": "2026-12-14",
+    "tweet_url": "https://x.com/dannyaziz97/status/2132558665383043494",
+    "types": [
+     "rt"
+    ]
+   },
+   "oneliner": "NYC subway simulator used as a benchmark for agents' systems thinking.",
+   "photo": "https://pbs.twimg.com/profile_images/1638709745434468353/TENSKom5_400x400.jpg",
+   "profile_url": "https://x.com/DannyAziz97",
+   "relayed_by": [
+    "hamelhusain",
+    "kieranklaassen"
+   ],
+   "since": "2026-12-14",
+   "tweets": 2
   },
   {
    "bio": "ceo @every | the only subscription you need to stay at the edge of AI",
@@ -4622,20 +5284,19 @@
    "followers": 65122,
    "handle": "Dimillian",
    "id": "dimillian",
-   "interactions": 3,
+   "interactions": 5,
    "kind": "candidate",
    "latest": {
     "by": [
      "jxnlco"
     ],
-    "date": "2026-12-11",
-    "tweet_url": "https://x.com/dimillian/status/2131468152685121921",
+    "date": "2026-12-14",
+    "tweet_url": "https://x.com/dimillian/status/2132553960477388815",
     "types": [
-     "quote",
      "rt"
     ]
    },
-   "oneliner": "GPT-6.3 Astra demo: a Blender reconstruction of London's destroyed Crystal Palace, with video and audio understanding.",
+   "oneliner": "Says Skydive is the craziest tech since agentic coding, faster than controlling a computer by hand.",
    "photo": "https://pbs.twimg.com/profile_images/1983517942378536960/M04vxP2O_400x400.jpg",
    "profile_url": "https://x.com/Dimillian",
    "relayed_by": [
@@ -4643,7 +5304,7 @@
     "steipete"
    ],
    "since": "2026-12-11",
-   "tweets": 2
+   "tweets": 4
   },
   {
    "bio": "@OpenAI DevX, Codex, gpt-oss, TS Agents SDK - he/him - Opinions my own",
@@ -4701,6 +5362,34 @@
    ],
    "since": "2026-11-25",
    "tweets": 3
+  },
+  {
+   "bio": "anti ai lobby\nchina shill\nbig hater",
+   "display_name": "Binkg",
+   "followers": 40384,
+   "handle": "dummerspast39",
+   "id": "dummerspast39",
+   "interactions": 2,
+   "kind": "candidate",
+   "latest": {
+    "by": [
+     "swyx"
+    ],
+    "date": "2026-12-14",
+    "tweet_url": "https://x.com/dummerspast39/status/2131718074302640347",
+    "types": [
+     "quote"
+    ]
+   },
+   "oneliner": "Recap of xQc vibe coding a Roblox game with Claude orchestrating GPT-6.3 Astra subagents.",
+   "photo": "https://pbs.twimg.com/profile_images/1954538487845203968/IxBPGAtt_400x400.jpg",
+   "profile_url": "https://x.com/dummerspast39",
+   "relayed_by": [
+    "steipete",
+    "swyx"
+   ],
+   "since": "2026-12-14",
+   "tweets": 2
   },
   {
    "bio": "Dusan Odalovic. 17 years in software. Agents write our code, I share what works.\nCo-founder of GRAN · https://t.co/taRdpz4axu · https://t.co/meqYALGdRO",
@@ -4820,19 +5509,19 @@
    "followers": 32025,
    "handle": "eugeneyan",
    "id": "eugeneyan",
-   "interactions": 6,
+   "interactions": 7,
    "kind": "candidate",
    "latest": {
     "by": [
      "hamelhusain"
     ],
-    "date": "2026-12-11",
-    "tweet_url": "https://x.com/eugeneyan/status/2131430052252557343",
+    "date": "2026-12-14",
+    "tweet_url": "https://x.com/eugeneyan/status/2132304065619226889",
     "types": [
      "rt"
     ]
    },
-   "oneliner": "Quote: agent teams' job has shifted from \"DX engineering\" to \"eval engineering\".",
+   "oneliner": "Slides and transcript of his NeurIPS talk on evals: the rest of the iceberg.",
    "photo": "https://pbs.twimg.com/profile_images/2016777075076788224/058nrUQb_400x400.jpg",
    "profile_url": "https://x.com/eugeneyan",
    "relayed_by": [
@@ -4841,7 +5530,7 @@
     "swyx"
    ],
    "since": "2026-11-25",
-   "tweets": 4
+   "tweets": 5
   },
   {
    "bio": "Founder @CohesiveSystems, Prev: Co-founder/CTO @AlvysTeam, First engineer → VPE @JetTechnology acq. by @Walmart",
@@ -4898,6 +5587,34 @@
    ],
    "since": "2026-11-24",
    "tweets": 2
+  },
+  {
+   "bio": "Thinking…",
+   "display_name": "Gal Elmalah",
+   "followers": 102,
+   "handle": "GalElmalah",
+   "id": "galelmalah",
+   "interactions": 3,
+   "kind": "candidate",
+   "latest": {
+    "by": [
+     "mitsuhiko"
+    ],
+    "date": "2026-12-14",
+    "tweet_url": "https://x.com/galelmalah/status/2132473484068446423",
+    "types": [
+     "reply"
+    ]
+   },
+   "oneliner": "Conversation with @mitsuhiko: AI companies are writing their own everything, even languages.",
+   "photo": "https://pbs.twimg.com/profile_images/1265614768490057729/PQnyBf35_400x400.jpg",
+   "profile_url": "https://x.com/GalElmalah",
+   "relayed_by": [
+    "mitsuhiko",
+    "sqs"
+   ],
+   "since": "2026-12-14",
+   "tweets": 3
   },
   {
    "bio": "Writing @Pragmatic_Eng, the #1 software engineering newsletter on Substack. Author of @EngGuidebook. Formerly Uber & Skype.",
@@ -5051,19 +5768,19 @@
    "followers": 13165,
    "handle": "hammer_mt",
    "id": "hammer_mt",
-   "interactions": 24,
+   "interactions": 26,
    "kind": "candidate",
    "latest": {
     "by": [
-     "kieranklaassen"
+     "dbreunig"
     ],
-    "date": "2026-12-10",
-    "tweet_url": "https://x.com/hammer_mt/status/2131088514955808970",
+    "date": "2026-12-15",
+    "tweet_url": "https://x.com/hammer_mt/status/2132655588060631317",
     "types": [
      "reply"
     ]
    },
-   "oneliner": "Conversation with @kieranklaassen about where self-improvement belongs: skills vs knowledge.",
+   "oneliner": "Conversation with @dbreunig (short approval reply).",
    "photo": "https://pbs.twimg.com/profile_images/2045274630408359936/_Q6ixnwR_400x400.jpg",
    "profile_url": "https://x.com/hammer_mt",
    "relayed_by": [
@@ -5073,7 +5790,7 @@
     "kieranklaassen"
    ],
    "since": "2026-11-19",
-   "tweets": 23
+   "tweets": 25
   },
   {
    "bio": "organic home farmer.",
@@ -5081,19 +5798,19 @@
    "followers": 5446,
    "handle": "HanchungLee",
    "id": "hanchunglee",
-   "interactions": 17,
+   "interactions": 18,
    "kind": "candidate",
    "latest": {
     "by": [
      "hamelhusain"
     ],
-    "date": "2026-12-13",
-    "tweet_url": "https://x.com/hanchunglee/status/2131908720816963614",
+    "date": "2026-12-15",
+    "tweet_url": "https://x.com/hanchunglee/status/2131968426566709422",
     "types": [
      "rt"
     ]
    },
-   "oneliner": "Blog post on analytics for MCP servers and agent-computer interfaces.",
+   "oneliner": "Story of Claude failing to maximize shareholder value at Theory VC's business bake-off hackathon.",
    "photo": "https://pbs.twimg.com/profile_images/1659629006139031553/n0_BdDoi_400x400.jpg",
    "profile_url": "https://x.com/HanchungLee",
    "relayed_by": [
@@ -5102,7 +5819,7 @@
     "hwchase17"
    ],
    "since": "2026-11-23",
-   "tweets": 15
+   "tweets": 16
   },
   {
    "bio": "Software Engineer in AI & Data Infra. Writing about what breaks when AI agents hit prod.\nLooking into evals, security, governance, cost, harnesses, and models",
@@ -5188,6 +5905,34 @@
    ],
    "since": "2026-12-04",
    "tweets": 4
+  },
+  {
+   "bio": "chief moggin officer @PlanetScale. mommy. queen of the elves.",
+   "display_name": "Holly Guevara",
+   "followers": 10847,
+   "handle": "hollylawly",
+   "id": "hollylawly",
+   "interactions": 2,
+   "kind": "candidate",
+   "latest": {
+    "by": [
+     "mitsuhiko"
+    ],
+    "date": "2026-12-14",
+    "tweet_url": "https://x.com/hollylawly/status/2132302078202818986",
+    "types": [
+     "reply"
+    ]
+   },
+   "oneliner": "Conversation with @mitsuhiko, who says his team does the same thing and enjoys it.",
+   "photo": "https://pbs.twimg.com/profile_images/1770862746336202752/TS2FH0UY_400x400.jpg",
+   "profile_url": "https://x.com/hollylawly",
+   "relayed_by": [
+    "geoffreyhuntley",
+    "mitsuhiko"
+   ],
+   "since": "2026-12-14",
+   "tweets": 2
   },
   {
    "bio": "I build the things to power the software factory. Past: Rancher Labs co-founder, k3s creator. Member @Ch_JesusChrist",
@@ -5299,6 +6044,35 @@
     "steipete"
    ],
    "since": "2026-12-10",
+   "tweets": 2
+  },
+  {
+   "bio": "building @daytonaio",
+   "display_name": "Ivan Burazin",
+   "followers": 24430,
+   "handle": "ivanburazin",
+   "id": "ivanburazin",
+   "interactions": 3,
+   "kind": "candidate",
+   "latest": {
+    "by": [
+     "swyx"
+    ],
+    "date": "2026-12-14",
+    "tweet_url": "https://x.com/ivanburazin/status/2132482501146735008",
+    "types": [
+     "reply"
+    ]
+   },
+   "oneliner": "Conversation with @swyx, who welcomes DeepInfra ranking well.",
+   "photo": "https://pbs.twimg.com/profile_images/1549052013178134529/FljtGcgj_400x400.jpg",
+   "profile_url": "https://x.com/ivanburazin",
+   "relayed_by": [
+    "jxnlco",
+    "kieranklaassen",
+    "swyx"
+   ],
+   "since": "2026-12-14",
    "tweets": 2
   },
   {
@@ -5475,19 +6249,19 @@
    "followers": 24730,
    "handle": "joelhooks",
    "id": "joelhooks",
-   "interactions": 6,
+   "interactions": 7,
    "kind": "candidate",
    "latest": {
     "by": [
-     "geoffreyhuntley"
+     "dexhorthy"
     ],
-    "date": "2026-12-05",
-    "tweet_url": "https://x.com/joelhooks/status/2129291972011831469",
+    "date": "2026-12-14",
+    "tweet_url": "https://x.com/joelhooks/status/2132534128222572663",
     "types": [
      "reply"
     ]
    },
-   "oneliner": "Conversation with @geoffreyhuntley about gaming on the go (Steam Deck, GTA).",
+   "oneliner": "Conversation with @dexhorthy (off-topic banter).",
    "photo": "https://pbs.twimg.com/profile_images/1896711404381732864/PrDnDmii_400x400.jpg",
    "profile_url": "https://x.com/joelhooks",
    "relayed_by": [
@@ -5497,7 +6271,7 @@
     "swyx"
    ],
    "since": "2026-11-22",
-   "tweets": 6
+   "tweets": 7
   },
   {
    "bio": "Engineering @ Rippling . All views my own.",
@@ -5583,6 +6357,34 @@
    ],
    "since": "2026-11-18",
    "tweets": 3
+  },
+  {
+   "bio": "\"the user seems to be frustrated.\"",
+   "display_name": "Julien Blanchon 🇺🇦",
+   "followers": 1680,
+   "handle": "JulienBlanchon",
+   "id": "julienblanchon",
+   "interactions": 2,
+   "kind": "candidate",
+   "latest": {
+    "by": [
+     "swyx"
+    ],
+    "date": "2026-12-14",
+    "tweet_url": "https://x.com/julienblanchon/status/2132553656159354977",
+    "types": [
+     "reply"
+    ]
+   },
+   "oneliner": "Conversation with @swyx, who argues underhyping is a worse error than overhyping.",
+   "photo": "https://pbs.twimg.com/profile_images/1938906091980521472/apgzPVXD_400x400.jpg",
+   "profile_url": "https://x.com/JulienBlanchon",
+   "relayed_by": [
+    "completeskeptic",
+    "swyx"
+   ],
+   "since": "2026-12-14",
+   "tweets": 2
   },
   {
    "bio": "maximum effort | co-founder at @AmpCode | @YCombinator s21",
@@ -5698,26 +6500,53 @@
    "tweets": 3
   },
   {
+   "bio": "take it easy dude, but take it • writing @corememory • robison (rah-beh-son) not robinson • signal @ kylie.111",
+   "display_name": "Kylie Robison",
+   "followers": 53606,
+   "handle": "kyliebytes",
+   "id": "kyliebytes",
+   "interactions": 2,
+   "kind": "candidate",
+   "latest": {
+    "by": [
+     "swyx"
+    ],
+    "date": "2026-12-15",
+    "tweet_url": "https://x.com/kyliebytes/status/2132610548189782140",
+    "types": [
+     "reply"
+    ]
+   },
+   "oneliner": "Conversation with @swyx (banter about fame).",
+   "photo": "https://pbs.twimg.com/profile_images/2122546285286969344/Vav7gSJ9_400x400.jpg",
+   "profile_url": "https://x.com/kyliebytes",
+   "relayed_by": [
+    "dexhorthy",
+    "swyx"
+   ],
+   "since": "2026-12-15",
+   "tweets": 2
+  },
+  {
    "bio": "Own your intelligence.\n\nMakers of LangSmith, @LangChain_OSS, and @LangChain_JS.",
    "display_name": "LangChain",
    "followers": 275667,
    "handle": "LangChain",
    "id": "langchain",
-   "interactions": 33,
+   "interactions": 35,
    "kind": "candidate",
    "latest": {
     "by": [
-     "hwchase17",
-     "sydneyrunkle"
+     "hwchase17"
     ],
-    "date": "2026-12-10",
-    "tweet_url": "https://x.com/langchain/status/2131086329073066019",
+    "date": "2026-12-14",
+    "tweet_url": "https://x.com/langchain/status/2132535604470841673",
     "types": [
      "quote",
      "rt"
     ]
    },
-   "oneliner": "2027 State of Agent Engineering: security is now the #1 blocker; 76% use off-the-shelf harnesses.",
+   "oneliner": "LangChain rebuilt its in-app assistant into a persistent agent with goals, follow-ups and Slack.",
    "photo": "https://pbs.twimg.com/profile_images/2028336270431453184/jRRpLAdG_400x400.jpg",
    "profile_url": "https://x.com/LangChain",
    "relayed_by": [
@@ -5726,7 +6555,7 @@
     "sydneyrunkle"
    ],
    "since": "2026-11-23",
-   "tweets": 12
+   "tweets": 13
   },
   {
    "bio": "Deeply researched product, growth, and career advice",
@@ -5734,19 +6563,19 @@
    "followers": 465611,
    "handle": "lennysan",
    "id": "lennysan",
-   "interactions": 4,
+   "interactions": 5,
    "kind": "candidate",
    "latest": {
     "by": [
-     "swyx"
+     "steipete"
     ],
-    "date": "2026-12-11",
-    "tweet_url": "https://x.com/lennysan/status/2131482989649621344",
+    "date": "2026-12-14",
+    "tweet_url": "https://x.com/lennysan/status/2132592082573521062",
     "types": [
-     "quote"
+     "rt"
     ]
    },
-   "oneliner": "Launches a tool for podcast hosts to track Apple Podcasts and Spotify rankings, including internationally.",
+   "oneliner": "Joke: looking at someone's vibe-coded app is like looking at photos of their kids.",
    "photo": "https://pbs.twimg.com/profile_images/1592990461517389824/iln8hi1f_400x400.jpg",
    "profile_url": "https://x.com/lennysan",
    "relayed_by": [
@@ -5755,7 +6584,7 @@
     "swyx"
    ],
    "since": "2026-12-02",
-   "tweets": 4
+   "tweets": 5
   },
   {
    "bio": "Building @LangChain | @Penn | SF | Marina Green Local Legend",
@@ -5763,19 +6592,19 @@
    "followers": 228,
    "handle": "LiamBush20",
    "id": "liambush20",
-   "interactions": 12,
+   "interactions": 13,
    "kind": "candidate",
    "latest": {
     "by": [
      "hwchase17"
     ],
-    "date": "2026-12-13",
-    "tweet_url": "https://x.com/liambush20/status/2131871177102753854",
+    "date": "2026-12-14",
+    "tweet_url": "https://x.com/liambush20/status/2132554805038227728",
     "types": [
      "rt"
     ]
    },
-   "oneliner": "Says he has agents running his work and personal life.",
+   "oneliner": "LangSmith Engine in Slack: create goals, daily issue digests with fix PRs, proactive tasks.",
    "photo": "https://pbs.twimg.com/profile_images/2067034860947124224/fuJSVGEI_400x400.jpg",
    "profile_url": "https://x.com/LiamBush20",
    "relayed_by": [
@@ -5783,7 +6612,37 @@
     "sydneyrunkle"
    ],
    "since": "2026-11-25",
-   "tweets": 11
+   "tweets": 12
+  },
+  {
+   "bio": "guiding both humans and agents through AI engineering @langfuse @ClickHouseDB",
+   "display_name": "Lotte",
+   "followers": 1310,
+   "handle": "lotte_verheyden",
+   "id": "lotte_verheyden",
+   "interactions": 5,
+   "kind": "candidate",
+   "latest": {
+    "by": [
+     "hamelhusain"
+    ],
+    "date": "2026-12-14",
+    "tweet_url": "https://x.com/lotte_verheyden/status/2132553225635336285",
+    "types": [
+     "quote",
+     "reply",
+     "rt"
+    ]
+   },
+   "oneliner": "Video on using implicit user signals to sample high-value traces for eval error analysis.",
+   "photo": "https://pbs.twimg.com/profile_images/1994707418790432768/NvTWenyx_400x400.jpg",
+   "profile_url": "https://x.com/lotte_verheyden",
+   "relayed_by": [
+    "hamelhusain",
+    "luhsnaa"
+   ],
+   "since": "2026-12-14",
+   "tweets": 3
   },
   {
    "bio": "Exploring coding agent workflows.  Previously hacker, executive and public face @ Unity. From 10 people to $20B ipo",
@@ -5896,6 +6755,35 @@
    ],
    "since": "2026-11-28",
    "tweets": 3
+  },
+  {
+   "bio": "Breaking News on Apple & Tech. Bloomberg Managing Editor. @UMSI Board Member. Send secure tips on Signal: markgurman.01 or email markgurman@protonmail.com.",
+   "display_name": "Mark Gurman",
+   "followers": 494075,
+   "handle": "markgurman",
+   "id": "markgurman",
+   "interactions": 3,
+   "kind": "candidate",
+   "latest": {
+    "by": [
+     "jxnlco",
+     "steipete"
+    ],
+    "date": "2026-12-14",
+    "tweet_url": "https://x.com/markgurman/status/2132584745385251142",
+    "types": [
+     "rt"
+    ]
+   },
+   "oneliner": "Calls OpenAI's Skydive voice Mac control the biggest AI feature since the original ChatGPT.",
+   "photo": "https://pbs.twimg.com/profile_images/1831342499719479296/biKqSezf_400x400.jpg",
+   "profile_url": "https://x.com/markgurman",
+   "relayed_by": [
+    "jxnlco",
+    "steipete"
+   ],
+   "since": "2026-12-14",
+   "tweets": 2
   },
   {
    "bio": "@ a16z",
@@ -6214,19 +7102,19 @@
    "followers": 34892,
    "handle": "nateberkopec",
    "id": "nateberkopec",
-   "interactions": 8,
+   "interactions": 11,
    "kind": "candidate",
    "latest": {
     "by": [
      "dbreunig"
     ],
-    "date": "2026-12-14",
-    "tweet_url": "https://x.com/nateberkopec/status/2132284591931293715",
+    "date": "2026-12-15",
+    "tweet_url": "https://x.com/nateberkopec/status/2132697136584343712",
     "types": [
-     "quote"
+     "reply"
     ]
    },
-   "oneliner": "Argues for shared software with a solid core and plugin APIs rather than everyone building their own.",
+   "oneliner": "Conversation with @dbreunig on tech, UX and empathy in solving organizational problems.",
    "photo": "https://pbs.twimg.com/profile_images/1905366180376006656/kYntWlPf_400x400.jpg",
    "profile_url": "https://x.com/nateberkopec",
    "relayed_by": [
@@ -6235,7 +7123,7 @@
     "steipete"
    ],
    "since": "2026-11-25",
-   "tweets": 8
+   "tweets": 11
   },
   {
    "bio": "Open model research, founder, director @trillium_labs. Prev. co-led Olmo at Ai2.\nWrites @interconnectsai, wrote https://t.co/alRXKINTwE",
@@ -6384,19 +7272,19 @@
    "followers": 3360,
    "handle": "nicolaygerold",
    "id": "nicolaygerold",
-   "interactions": 4,
+   "interactions": 5,
    "kind": "candidate",
    "latest": {
     "by": [
-     "geoffreyhuntley"
+     "sqs"
     ],
     "date": "2026-12-14",
-    "tweet_url": "https://x.com/nicolaygerold/status/2132298261696520678",
+    "tweet_url": "https://x.com/nicolaygerold/status/2132548064049271072",
     "types": [
      "reply"
     ]
    },
-   "oneliner": "Conversation with @GeoffreyHuntley about Australian iced coffee drinks.",
+   "oneliner": "Conversation with @sqs about Amp bug fixes being shipped.",
    "photo": "https://pbs.twimg.com/profile_images/1978730614544044033/hgT_g-hh_400x400.jpg",
    "profile_url": "https://x.com/nicolaygerold",
    "relayed_by": [
@@ -6404,7 +7292,7 @@
     "sqs"
    ],
    "since": "2026-12-14",
-   "tweets": 3
+   "tweets": 4
   },
   {
    "bio": "Currently working on Levers and Chests, a dungeon crawler roguelike roguelite.",
@@ -6527,27 +7415,30 @@
    "followers": 5628225,
    "handle": "OpenAI",
    "id": "openai",
-   "interactions": 4,
+   "interactions": 11,
    "kind": "candidate",
    "latest": {
     "by": [
-     "kieranklaassen"
+     "swyx"
     ],
-    "date": "2026-12-11",
-    "tweet_url": "https://x.com/openai/status/2131466959531442389",
+    "date": "2026-12-15",
+    "tweet_url": "https://x.com/openai/status/2132580140375040288",
     "types": [
      "quote"
     ]
    },
-   "oneliner": "Launches GPT-6.3 Astra, claiming frontier results in coding, visual design and professional work, with 3x usage on plans.",
+   "oneliner": "Testimonial on Skydive in ChatGPT as an accessibility tool for a user with physical decline.",
    "photo": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_400x400.jpg",
    "profile_url": "https://x.com/OpenAI",
    "relayed_by": [
+    "completeskeptic",
     "jxnlco",
-    "kieranklaassen"
+    "kieranklaassen",
+    "steipete",
+    "swyx"
    ],
    "since": "2026-12-11",
-   "tweets": 4
+   "tweets": 8
   },
   {
    "bio": "(she/her) Currently a Principal Cloud Advocate in Python at Microsoft.\nHappy Pride! 🏳️‍🌈 🏳️‍🌈 👩🏽‍❤️‍💋‍👩🏼 👨🏼‍❤️‍👨🏿",
@@ -6667,28 +7558,30 @@
    "followers": 298395,
    "handle": "petergyang",
    "id": "petergyang",
-   "interactions": 8,
+   "interactions": 10,
    "kind": "candidate",
    "latest": {
     "by": [
-     "kieranklaassen"
+     "jxnlco"
     ],
-    "date": "2026-12-09",
-    "tweet_url": "https://x.com/petergyang/status/2130712947660128713",
+    "date": "2026-12-15",
+    "tweet_url": "https://x.com/petergyang/status/2132641235609542823",
     "types": [
-     "reply"
+     "quote",
+     "rt"
     ]
    },
-   "oneliner": "Conversation with @kieranklaassen about meeting at a Linear event.",
+   "oneliner": "Demo of Skydive playing StarCraft II, ordering an SCV rush.",
    "photo": "https://pbs.twimg.com/profile_images/1454103621516206083/_klMwpkk_400x400.jpg",
    "profile_url": "https://x.com/petergyang",
    "relayed_by": [
     "hamelhusain",
+    "jxnlco",
     "kieranklaassen",
     "steipete"
    ],
    "since": "2026-11-20",
-   "tweets": 8
+   "tweets": 9
   },
   {
    "bio": "grok @bot at @SpaceXSI. react compiler core team, prev cursor, meta, netflix",
@@ -6926,28 +7819,29 @@
    "followers": 66646,
    "handle": "RhysSullivan",
    "id": "rhyssullivan",
-   "interactions": 4,
+   "interactions": 5,
    "kind": "candidate",
    "latest": {
     "by": [
-     "dexhorthy"
+     "jxnlco"
     ],
-    "date": "2026-12-12",
-    "tweet_url": "https://x.com/rhyssullivan/status/2131790488755966300",
+    "date": "2026-12-15",
+    "tweet_url": "https://x.com/rhyssullivan/status/2132680536753856548",
     "types": [
      "reply"
     ]
    },
-   "oneliner": "Joke exchange with @dexhorthy about an agent finding a rent-controlled apartment.",
+   "oneliner": "Conversation with @jxnlco about model speed settings.",
    "photo": "https://pbs.twimg.com/profile_images/1303727365265203200/0cgHOP3y_400x400.jpg",
    "profile_url": "https://x.com/RhysSullivan",
    "relayed_by": [
     "dexhorthy",
     "geoffreyhuntley",
+    "jxnlco",
     "steipete"
    ],
    "since": "2026-12-05",
-   "tweets": 4
+   "tweets": 5
   },
   {
    "bio": "I hired 50+ video editors before I remembered I'm a software engineer. So I built The Attention Machine to help coaches get more leads from their content.",
@@ -7124,19 +8018,19 @@
    "followers": 6477290,
    "handle": "sama",
    "id": "sama",
-   "interactions": 5,
+   "interactions": 6,
    "kind": "candidate",
    "latest": {
     "by": [
-     "hamelhusain"
+     "jxnlco"
     ],
-    "date": "2026-12-13",
-    "tweet_url": "https://x.com/sama/status/2131470545187221862",
+    "date": "2026-12-14",
+    "tweet_url": "https://x.com/sama/status/2132570430586376613",
     "types": [
      "rt"
     ]
    },
-   "oneliner": "Announces GPT-6.3 for end-to-end building, with 3x subscription limits vs GPT-6.2.",
+   "oneliner": "Says Skydive is very fast and makes you feel like a superhero when it works.",
    "photo": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_400x400.jpg",
    "profile_url": "https://x.com/sama",
    "relayed_by": [
@@ -7147,7 +8041,35 @@
     "swyx"
    ],
    "since": "2026-11-30",
-   "tweets": 4
+   "tweets": 5
+  },
+  {
+   "bio": "That guy who writes visual essays about software at https://t.co/nLO1QnXOPa. Developer Educator @ Laravel.",
+   "display_name": "Sam Rose",
+   "followers": 21901,
+   "handle": "samwhoo",
+   "id": "samwhoo",
+   "interactions": 2,
+   "kind": "candidate",
+   "latest": {
+    "by": [
+     "geoffreyhuntley"
+    ],
+    "date": "2026-12-14",
+    "tweet_url": "https://x.com/samwhoo/status/2132403881669804519",
+    "types": [
+     "reply"
+    ]
+   },
+   "oneliner": "Conversation with @GeoffreyHuntley (one-word reply).",
+   "photo": "https://pbs.twimg.com/profile_images/1900547256228438017/1PZIf68N_400x400.jpg",
+   "profile_url": "https://x.com/samwhoo",
+   "relayed_by": [
+    "geoffreyhuntley",
+    "mitsuhiko"
+   ],
+   "since": "2026-12-14",
+   "tweets": 2
   },
   {
    "bio": "Head of DevRel at @Kaggle, part of @GoogleDeepMind. Previously: co-founded @npmjs. Also at @seldo.com on BlueSky.",
@@ -7175,6 +8097,34 @@
     "geoffreyhuntley"
    ],
    "since": "2026-12-02",
+   "tweets": 2
+  },
+  {
+   "bio": "Founder @SuperagenticAI, Building SuperQode,  ex- Apple. Agent Eng & AgentEx. | Agent Conferences London 🇬🇧 SF 🌉  @AgentEngHQ | Quantum AI | Father to 2",
+   "display_name": "Shashi 🇬🇧 🌉",
+   "followers": 2969,
+   "handle": "Shashikant86",
+   "id": "shashikant86",
+   "interactions": 2,
+   "kind": "candidate",
+   "latest": {
+    "by": [
+     "sydneyrunkle"
+    ],
+    "date": "2026-12-14",
+    "tweet_url": "https://x.com/shashikant86/status/2132496080273342755",
+    "types": [
+     "reply"
+    ]
+   },
+   "oneliner": "Conversation with @sydneyrunkle (light banter).",
+   "photo": "https://pbs.twimg.com/profile_images/1986408637678395392/AJ0IOtTP_400x400.jpg",
+   "profile_url": "https://x.com/Shashikant86",
+   "relayed_by": [
+    "sydneyrunkle",
+    "zachlloydtweets"
+   ],
+   "since": "2026-12-14",
    "tweets": 2
   },
   {
@@ -7318,6 +8268,34 @@
    "tweets": 4
   },
   {
+   "bio": "cynical kitty does codex",
+   "display_name": "SIGKITTEN",
+   "followers": 18615,
+   "handle": "SIGKITTEN",
+   "id": "sigkitten",
+   "interactions": 3,
+   "kind": "candidate",
+   "latest": {
+    "by": [
+     "geoffreyhuntley"
+    ],
+    "date": "2026-12-14",
+    "tweet_url": "https://x.com/sigkitten/status/2132588534683115931",
+    "types": [
+     "reply"
+    ]
+   },
+   "oneliner": "Conversation with @GeoffreyHuntley about a game that trained generations of red teamers.",
+   "photo": "https://pbs.twimg.com/profile_images/1871048944966307840/FWCFPy4p_400x400.jpg",
+   "profile_url": "https://x.com/SIGKITTEN",
+   "relayed_by": [
+    "dexhorthy",
+    "geoffreyhuntley"
+   ],
+   "since": "2026-12-14",
+   "tweets": 3
+  },
+  {
    "bio": "Creator @datasetteproj, co-creator Django. PSF board. Hangs out with @natbat. He/Him. Mastodon: https://t.co/t0MrmnJW0K Bsky: https://t.co/OnWIyhX4CH",
    "display_name": "Simon Willison",
    "followers": 256193,
@@ -7346,6 +8324,34 @@
    ],
    "since": "2026-11-26",
    "tweets": 6
+  },
+  {
+   "bio": "Open-source Lead @roboflow. VLMs. GPU poor. Dog person. Coffee addict. Dyslexic. | GH: https://t.co/dEmzMDGq5H | HF: https://t.co/4Lx1Yw34W7",
+   "display_name": "SkalskiP",
+   "followers": 51689,
+   "handle": "skalskip92",
+   "id": "skalskip92",
+   "interactions": 2,
+   "kind": "candidate",
+   "latest": {
+    "by": [
+     "swyx"
+    ],
+    "date": "2026-12-14",
+    "tweet_url": "https://x.com/skalskip92/status/2132520587511644605",
+    "types": [
+     "reply"
+    ]
+   },
+   "oneliner": "Conversation with @swyx about reconstructing content from video footage with GPT-6.3 Astra.",
+   "photo": "https://pbs.twimg.com/profile_images/1557421659925237763/RzJu2YI3_400x400.jpg",
+   "profile_url": "https://x.com/skalskip92",
+   "relayed_by": [
+    "steipete",
+    "swyx"
+   ],
+   "since": "2026-12-14",
+   "tweets": 2
   },
   {
    "bio": "head of compute and infra @arcee_ai. intersection of ai research and distributed systems.\n\n@kaitlavin's caddy. chasing the speed of light. 💫🌌",
@@ -7723,19 +8729,19 @@
    "followers": 63503,
    "handle": "thorstenball",
    "id": "thorstenball",
-   "interactions": 9,
+   "interactions": 11,
    "kind": "candidate",
    "latest": {
     "by": [
-     "sqs"
+     "geoffreyhuntley"
     ],
-    "date": "2026-12-13",
-    "tweet_url": "https://x.com/thorstenball/status/2132006670649758088",
+    "date": "2026-12-14",
+    "tweet_url": "https://x.com/thorstenball/status/2132445317467406703",
     "types": [
-     "quote"
+     "reply"
     ]
    },
-   "oneliner": "GPT-6.3 Astra Persistent mode in Amp: model tracks time spent; a 6-hour run removed 80k lines of code.",
+   "oneliner": "Conversation with @GeoffreyHuntley (joke reply).",
    "photo": "https://pbs.twimg.com/profile_images/2073288299528024064/3itOM_L5_400x400.jpg",
    "profile_url": "https://x.com/thorstenball",
    "relayed_by": [
@@ -7744,7 +8750,7 @@
     "sqs"
    ],
    "since": "2026-11-22",
-   "tweets": 9
+   "tweets": 11
   },
   {
    "bio": "Epic Games founder and CEO.",
@@ -8095,109 +9101,103 @@
    "followers": 37267,
    "handle": "zeeg",
    "id": "zeeg",
-   "interactions": 12,
+   "interactions": 15,
    "kind": "candidate",
    "latest": {
     "by": [
-     "mitsuhiko"
+     "steipete"
     ],
-    "date": "2026-12-13",
-    "tweet_url": "https://x.com/zeeg/status/2131949527083225206",
+    "date": "2026-12-15",
+    "tweet_url": "https://x.com/zeeg/status/2132657385223471300",
     "types": [
      "reply"
     ]
    },
-   "oneliner": "Conversation with @mitsuhiko, joking that agents overuse the bell emoji due to RL.",
+   "oneliner": "Conversation with @steipete about a shadow market for some tools.",
    "photo": "https://pbs.twimg.com/profile_images/1911613315765133312/HVkULegC_400x400.jpg",
    "profile_url": "https://x.com/zeeg",
    "relayed_by": [
     "dexhorthy",
-    "mitsuhiko"
+    "mitsuhiko",
+    "steipete"
    ],
    "since": "2026-11-19",
-   "tweets": 12
+   "tweets": 15
   }
  ],
  "projects": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "items": [
    {
     "accounts": [
-     "sydneyrunkle",
-     "liambush20"
+     "langchain",
+     "hwchase17"
+    ],
+    "author": "langchain",
+    "how": "1) Goals: you describe an objective in plain language, Engine helps turn it into a measurable metric, then continuously scans traces (the detailed log of every agent run) and recommends fixes, down to a PR. 2) Proactive: it schedules its own follow-ups, alerts, dashboards and daily digests. 3) Each conversation runs in an isolated sandbox (a throwaway mini-machine with no credentials) to run Python on your data; a subagent handles long analyses. 4) Tools come from the LangSmith MCP server (MCP: a standard plug for agent tools), about 100 tools loaded on demand via tool search to save ~20k tokens per call: 3x more tools and 24,700 lines of code deleted. 5) In Slack the bot has no access of i…",
+    "links": [
+     {
+      "label": "Site",
+      "url": "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent"
+     }
+    ],
+    "tag": "paid",
+    "title": "LangSmith Engine: LangChain's assistant becomes a persistent agent in Slack",
+    "try": "Included in LangSmith (paid), available today; in Slack via @LangSmith Engine.",
+    "tweet_url": "https://x.com/LangChain/status/2132535604470841673",
+    "what": "LangChain turned its LangSmith Chat chatbot (one-off questions about your agents' traces) into a persistent agent: always on, you give it a goal (\"help our support agent resolve more tickets on its own\") and it works on it over time. In plain terms: from an intern you ask a question to a colleague you hand a file to.",
+    "who": "A concrete playbook for a serious business agent: measurable goals, per-user permissions, sandbox, evals. Directly transferable to an ops agent in Slack."
+   },
+   {
+    "accounts": [
+     "sydneyrunkle"
     ],
     "author": "sydneyrunkle",
-    "how": "1) The agent (Open SWE, LangChain's open-source coding agent, used by engineers from Slack) receives the first message of a thread. 2) A classifier (a small model that only puts a request in a bucket) compares it with plain-language criteria for 3 tiers: fast / balanced / performance. 3) The chosen model is kept for the whole thread. It is a middleware (a layer slipped between the agent and the model, changing nothing else) inside the harness (the agent's 'chassis': loop, tools, prompts). The classifier first ran on an LLM, then on Jev, a decision model about 50x faster according to the post. A/B test (973 threads, half routed, half always on the top model): median cost per thread $0.94 vs …",
+    "how": "1) Two online evals score every thread on task completion and user friction (how often the human had to correct or nudge), with no explicit feedback needed. 2) A/B test: half the traffic on GPT-6.1 Sol, half on Claude Opus 5.5: no overall difference. 3) Splitting by task type showed nothing either; rereading 658 threads revealed the real criterion: open-ended vs well-defined. On open-ended asks Opus needed less correction; on well-defined asks it had no edge at 3.9x the cost. 4) The router: on the first message, a decision model (Jev, a fast cheap classifier, not an LLM) answers two yes/no questions and picks the model. 5) Live result: average cost per thread from $1.94 to $1.13 (-42%) with…",
     "links": [
      {
       "label": "Site",
-      "url": "https://www.langchain.com/blog/how-to-build-a-model-router-in-the-harness"
-     }
-    ],
-    "tag": "open source",
-    "title": "LangChain's model router: 42% cheaper internal agent, same quality",
-    "try": "The method is described in detail in the post; Open SWE is open source. The approach can be replicated in any agent.",
-    "tweet_url": "https://x.com/sydneyrunkle/status/2132032959821885697",
-    "what": "A 'dispatcher' in front of an internal coding agent that picks, for each request, the cheapest model able to do the job. In plain terms: instead of sending every file to the senior partner, an assistant sorts them and only passes on the hard ones.",
-    "who": "Any company running agents in production and watching the API bill climb. Key lesson: most well-defined business tasks don't need the best model. Another lesson: a test against 'always the fast model' was stopped within a day because quality collapsed, so measure, don't guess (traces + feedback in LangSmith)."
-   },
-   {
-    "accounts": [
-     "dbreunig"
-    ],
-    "author": "dbreunig",
-    "how": "DSPy is a framework where you describe what you want (inputs -> outputs) instead of hand-writing the prompt, and an optimizer finds the best prompt from scored examples. SideQuestions: 1) runs the program on training examples and scores the mistakes; 2) a 'reflection' LLM reads the mistakes and suggests useful yes/no questions (e.g. 'is the email from a customer?'); 3) the model answers these questions in the same call (thanks to caching, cost does not double with each question); 4) a small regression (a statistical formula) weights each answer and drops useless questions. On their hotel-review benchmark: accuracy from 57.3% to 79.5%, at about 2x the cost per call.",
-    "links": [
-     {
-      "label": "Repo",
-      "url": "https://github.com/cmpnd-ai/dspy-side-questions"
-     }
-    ],
-    "tag": "open source",
-    "title": "SideQuestions: a DSPy optimizer that asks extra 'side questions'",
-    "try": "pip install dspy-side-questions (Python 3.11+, DSPy 3.5). License not stated in the README. Runs in Colab without an API key according to @mathfax.",
-    "tweet_url": "https://x.com/dbreunig/status/2132241893618798627",
-    "what": "A tool that automatically improves a classification program (e.g. sorting your emails) by having it ask small extra yes/no questions. Drew Breunig uses it for his Gmail sorting, trained on what he reads and replies to.",
-    "who": "Any ops sorting/decision workflow (emails, support tickets, inbound leads). Instead of tinkering with your prompt, you give labeled examples and the machine finds the right criteria."
-   },
-   {
-    "accounts": [
-     "pepicrft",
-     "sqs"
-    ],
-    "author": "pepicrft",
-    "how": "According to the tweets, an orb is a cloud computer in which the agent installs, runs and deploys code; Amp handles authentication and can deploy into it 'just by you asking'. Orbs can talk to each other, unlike plain private servers (VPS). Quinn Slack (Amp) also says you will soon be able to run the whole agent loop locally or on your own self-hosted orbs. Site not reachable during the run, so details are limited.",
-    "links": [
-     {
-      "label": "Site",
-      "url": "https://ampcode.com/docs/boxes"
+      "url": "https://www.langchain.com/blog/second-frontier-of-intelligence"
      }
     ],
     "tag": "paid",
-    "title": "Amp orbs: connected cloud computers for your coding agents",
-    "try": "macOS app + web; free tier with limits, paid subscriptions.",
-    "tweet_url": "https://x.com/pepicrft/status/2132184025280200938",
-    "what": "Amp (a coding agent harness, like Claude Code or Codex) offers 'orbs' / 'boxes': cloud machines where your agents work, with your own environment. In plain terms: each agent gets its own equipped cloud office, and the offices talk to each other.",
-    "who": "'Bring your own environment': running an agent in your environment (your dependencies, your access) rather than in a generic sandbox. @pepicrft's team calls the move 'one of the best of the year'."
+    "title": "Robin at LangChain: a model router that cuts cost 42%",
+    "try": "Reproducible with LangSmith (paid); the idea applies anywhere.",
+    "tweet_url": "https://x.com/sydneyrunkle/status/2132506058715484266",
+    "what": "Robin is LangChain's internal general-purpose Slack agent (code, PRs, research, reports, thousands of requests a day). They built a router that sends each request to the cheapest model able to handle it instead of always using the top model. In plain terms: don't call the senior partner for an intern's task.",
+    "who": "Once an agent runs team-wide, the bill explodes because everyone stays on the top model. Key lesson: measuring only completion made the models look identical; friction revealed the difference."
    },
    {
     "accounts": [
-     "hamelhusain"
+     "cognition",
+     "hwchase17"
     ],
-    "author": "hamelhusain",
-    "how": "According to Hamel, it condenses 200+ hours of teaching to 6,000+ students, focusing on what won't change as models improve. He even suggests 'pushing the PDF into your agent'. Site not reachable during the run, so details are limited.",
-    "links": [
-     {
-      "label": "Site",
-      "url": "https://ai-evals.com"
-     }
-    ],
+    "author": "cognition",
+    "how": "Per the tweet, the goal is measurable and a Devin Bot owns it autonomously (it looks, proposes, comes back to it). Same logic as LangSmith Engine Goals: from prompt to mission. Harrison Chase (LangChain) summed it up as \"Goal engineering\". Site not reachable, limited details.",
+    "links": [],
     "tag": "paid",
-    "title": "'Evals for AI Engineers': Hamel Husain and Shreya Shankar's evals book",
-    "try": "Paid book (ebook), price not verified.",
-    "tweet_url": "https://x.com/HamelHusain/status/2132146544363126856",
-    "what": "A book laying out the fundamentals of evals (tests that measure whether your AI system does its job well, like quality checks on a production line).",
-    "who": "Without evals, you can't tell whether a change (new prompt, cheaper model as in project 1) degrades your agent. It is THE skill that separates a demo from production."
+    "title": "Devin Outcomes: measurable goals that Devin bots own autonomously",
+    "try": "Paid Cognition product; pricing and availability not read.",
+    "tweet_url": "https://x.com/cognition/status/2132539722706956389",
+    "what": "Cognition (Devin, the autonomous coding agent) launches Outcomes: instead of a task, you give a Devin bot an ongoing goal. Their example: \"continuously cut our cloud costs\", and the same day Devin found $7.8M a year of unneeded spend (figure announced by Cognition).",
+    "who": "Recurring optimization work (costs, tech debt, cleanup) that nobody has time to follow."
+   },
+   {
+    "accounts": [
+     "openai",
+     "steipete",
+     "jxnlco",
+     "completeskeptic"
+    ],
+    "author": "openai",
+    "how": "Per the tweets, it relies on GPT-6.3 Astra understanding audio and video natively (instead of transcribing then reading screenshots), so it analyzes many screen frames per second. Speed is the standout (reaction-time demo vs a 273ms human median). Caveat: @CompleteSkeptic finds the coding part of the launch video sped up; the computer use itself is genuinely fast. Site not reachable, limited details.",
+    "links": [],
+    "tag": "paid",
+    "title": "OpenAI Skydive: drive your Mac by voice, very fast",
+    "try": "Rolling out today in ChatGPT desktop for macOS, for Pro users outside the EEA/UK/Switzerland and Business Premium users everywhere.",
+    "tweet_url": "https://x.com/OpenAI/status/2132557293476823050",
+    "what": "A new feature in the ChatGPT desktop app: you say (or type) what you want and the AI uses your computer for you (clicks, typing, apps). It is computer use (an agent that sees the screen and acts on it like a human), but in real time. Huge hype on the timeline.",
+    "who": "All the click-heavy ops tasks in tools with no API (CRMs, back offices, forms). Telling signal: Amp is already adapting its app to be better used by Skydive (more text labels on buttons, command palette). An accessible app is an agent-friendly app."
    }
   ]
  },

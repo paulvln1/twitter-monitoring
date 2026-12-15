@@ -1,65 +1,55 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "projects": [
   {
-   "title": "LangChain's model router: 42% cheaper internal agent, same quality",
-   "tag": "open source",
-   "tweet_url": "https://x.com/sydneyrunkle/status/2132032959821885697",
-   "links": [
-    {
-     "label": "Site",
-     "url": "https://www.langchain.com/blog/how-to-build-a-model-router-in-the-harness"
-    }
-   ],
-   "what": "A 'dispatcher' in front of an internal coding agent that picks, for each request, the cheapest model able to do the job. In plain terms: instead of sending every file to the senior partner, an assistant sorts them and only passes on the hard ones.",
-   "how": "1) The agent (Open SWE, LangChain's open-source coding agent, used by engineers from Slack) receives the first message of a thread. 2) A classifier (a small model that only puts a request in a bucket) compares it with plain-language criteria for 3 tiers: fast / balanced / performance. 3) The chosen model is kept for the whole thread. It is a middleware (a layer slipped between the agent and the model, changing nothing else) inside the harness (the agent's 'chassis': loop, tools, prompts). The classifier first ran on an LLM, then on Jev, a decision model about 50x faster according to the post. A/B test (973 threads, half routed, half always on the top model): median cost per thread $0.94 vs $2.61 (-64%), mean cost -42%, and an equivalent merged-PR rate (29.2% vs 27.3%, not significant). Today's tweet sums up: mean cost from $1.94 to $1.13, about 70% of threads sent to a cheaper model, and on well-specified asks the top model brought nothing at 3.9x the price.",
-   "who": "Any company running agents in production and watching the API bill climb. Key lesson: most well-defined business tasks don't need the best model. Another lesson: a test against 'always the fast model' was stopped within a day because quality collapsed, so measure, don't guess (traces + feedback in LangSmith).",
-   "try": "The method is described in detail in the post; Open SWE is open source. The approach can be replicated in any agent."
-  },
-  {
-   "title": "SideQuestions: a DSPy optimizer that asks extra 'side questions'",
-   "tag": "open source",
-   "tweet_url": "https://x.com/dbreunig/status/2132241893618798627",
-   "links": [
-    {
-     "label": "Repo",
-     "url": "https://github.com/cmpnd-ai/dspy-side-questions"
-    }
-   ],
-   "what": "A tool that automatically improves a classification program (e.g. sorting your emails) by having it ask small extra yes/no questions. Drew Breunig uses it for his Gmail sorting, trained on what he reads and replies to.",
-   "how": "DSPy is a framework where you describe what you want (inputs -> outputs) instead of hand-writing the prompt, and an optimizer finds the best prompt from scored examples. SideQuestions: 1) runs the program on training examples and scores the mistakes; 2) a 'reflection' LLM reads the mistakes and suggests useful yes/no questions (e.g. 'is the email from a customer?'); 3) the model answers these questions in the same call (thanks to caching, cost does not double with each question); 4) a small regression (a statistical formula) weights each answer and drops useless questions. On their hotel-review benchmark: accuracy from 57.3% to 79.5%, at about 2x the cost per call.",
-   "who": "Any ops sorting/decision workflow (emails, support tickets, inbound leads). Instead of tinkering with your prompt, you give labeled examples and the machine finds the right criteria.",
-   "try": "pip install dspy-side-questions (Python 3.11+, DSPy 3.5). License not stated in the README. Runs in Colab without an API key according to @mathfax."
-  },
-  {
-   "title": "Amp orbs: connected cloud computers for your coding agents",
+   "title": "LangSmith Engine: LangChain's assistant becomes a persistent agent in Slack",
    "tag": "paid",
-   "tweet_url": "https://x.com/pepicrft/status/2132184025280200938",
+   "tweet_url": "https://x.com/LangChain/status/2132535604470841673",
    "links": [
     {
      "label": "Site",
-     "url": "https://ampcode.com/docs/boxes"
+     "url": "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent"
     }
    ],
-   "what": "Amp (a coding agent harness, like Claude Code or Codex) offers 'orbs' / 'boxes': cloud machines where your agents work, with your own environment. In plain terms: each agent gets its own equipped cloud office, and the offices talk to each other.",
-   "how": "According to the tweets, an orb is a cloud computer in which the agent installs, runs and deploys code; Amp handles authentication and can deploy into it 'just by you asking'. Orbs can talk to each other, unlike plain private servers (VPS). Quinn Slack (Amp) also says you will soon be able to run the whole agent loop locally or on your own self-hosted orbs. Site not reachable during the run, so details are limited.",
-   "who": "'Bring your own environment': running an agent in your environment (your dependencies, your access) rather than in a generic sandbox. @pepicrft's team calls the move 'one of the best of the year'.",
-   "try": "macOS app + web; free tier with limits, paid subscriptions."
+   "what": "LangChain turned its LangSmith Chat chatbot (one-off questions about your agents' traces) into a persistent agent: always on, you give it a goal (\"help our support agent resolve more tickets on its own\") and it works on it over time. In plain terms: from an intern you ask a question to a colleague you hand a file to.",
+   "how": "1) Goals: you describe an objective in plain language, Engine helps turn it into a measurable metric, then continuously scans traces (the detailed log of every agent run) and recommends fixes, down to a PR. 2) Proactive: it schedules its own follow-ups, alerts, dashboards and daily digests. 3) Each conversation runs in an isolated sandbox (a throwaway mini-machine with no credentials) to run Python on your data; a subagent handles long analyses. 4) Tools come from the LangSmith MCP server (MCP: a standard plug for agent tools), about 100 tools loaded on demand via tool search to save ~20k tokens per call: 3x more tools and 24,700 lines of code deleted. 5) In Slack the bot has no access of its own: every turn runs with the permissions of the person who wrote the message (OAuth). 6) Evals: 61 tasks from real usage, replayed in a frozen environment, graded by an LLM-as-judge on both outcome and path; this let them rewrite the whole agent from TypeScript to Python in under a month.",
+   "who": "A concrete playbook for a serious business agent: measurable goals, per-user permissions, sandbox, evals. Directly transferable to an ops agent in Slack.",
+   "try": "Included in LangSmith (paid), available today; in Slack via @LangSmith Engine."
   },
   {
-   "title": "'Evals for AI Engineers': Hamel Husain and Shreya Shankar's evals book",
+   "title": "Robin at LangChain: a model router that cuts cost 42%",
    "tag": "paid",
-   "tweet_url": "https://x.com/HamelHusain/status/2132146544363126856",
+   "tweet_url": "https://x.com/sydneyrunkle/status/2132506058715484266",
    "links": [
     {
      "label": "Site",
-     "url": "https://ai-evals.com"
+     "url": "https://www.langchain.com/blog/second-frontier-of-intelligence"
     }
    ],
-   "what": "A book laying out the fundamentals of evals (tests that measure whether your AI system does its job well, like quality checks on a production line).",
-   "how": "According to Hamel, it condenses 200+ hours of teaching to 6,000+ students, focusing on what won't change as models improve. He even suggests 'pushing the PDF into your agent'. Site not reachable during the run, so details are limited.",
-   "who": "Without evals, you can't tell whether a change (new prompt, cheaper model as in project 1) degrades your agent. It is THE skill that separates a demo from production.",
-   "try": "Paid book (ebook), price not verified."
+   "what": "Robin is LangChain's internal general-purpose Slack agent (code, PRs, research, reports, thousands of requests a day). They built a router that sends each request to the cheapest model able to handle it instead of always using the top model. In plain terms: don't call the senior partner for an intern's task.",
+   "how": "1) Two online evals score every thread on task completion and user friction (how often the human had to correct or nudge), with no explicit feedback needed. 2) A/B test: half the traffic on GPT-6.1 Sol, half on Claude Opus 5.5: no overall difference. 3) Splitting by task type showed nothing either; rereading 658 threads revealed the real criterion: open-ended vs well-defined. On open-ended asks Opus needed less correction; on well-defined asks it had no edge at 3.9x the cost. 4) The router: on the first message, a decision model (Jev, a fast cheap classifier, not an LLM) answers two yes/no questions and picks the model. 5) Live result: average cost per thread from $1.94 to $1.13 (-42%) with no drop in completion, friction or merged PRs.",
+   "who": "Once an agent runs team-wide, the bill explodes because everyone stays on the top model. Key lesson: measuring only completion made the models look identical; friction revealed the difference.",
+   "try": "Reproducible with LangSmith (paid); the idea applies anywhere."
+  },
+  {
+   "title": "Devin Outcomes: measurable goals that Devin bots own autonomously",
+   "tag": "paid",
+   "tweet_url": "https://x.com/cognition/status/2132539722706956389",
+   "links": [],
+   "what": "Cognition (Devin, the autonomous coding agent) launches Outcomes: instead of a task, you give a Devin bot an ongoing goal. Their example: \"continuously cut our cloud costs\", and the same day Devin found $7.8M a year of unneeded spend (figure announced by Cognition).",
+   "how": "Per the tweet, the goal is measurable and a Devin Bot owns it autonomously (it looks, proposes, comes back to it). Same logic as LangSmith Engine Goals: from prompt to mission. Harrison Chase (LangChain) summed it up as \"Goal engineering\". Site not reachable, limited details.",
+   "who": "Recurring optimization work (costs, tech debt, cleanup) that nobody has time to follow.",
+   "try": "Paid Cognition product; pricing and availability not read."
+  },
+  {
+   "title": "OpenAI Skydive: drive your Mac by voice, very fast",
+   "tag": "paid",
+   "tweet_url": "https://x.com/OpenAI/status/2132557293476823050",
+   "links": [],
+   "what": "A new feature in the ChatGPT desktop app: you say (or type) what you want and the AI uses your computer for you (clicks, typing, apps). It is computer use (an agent that sees the screen and acts on it like a human), but in real time. Huge hype on the timeline.",
+   "how": "Per the tweets, it relies on GPT-6.3 Astra understanding audio and video natively (instead of transcribing then reading screenshots), so it analyzes many screen frames per second. Speed is the standout (reaction-time demo vs a 273ms human median). Caveat: @CompleteSkeptic finds the coding part of the launch video sped up; the computer use itself is genuinely fast. Site not reachable, limited details.",
+   "who": "All the click-heavy ops tasks in tools with no API (CRMs, back offices, forms). Telling signal: Amp is already adapting its app to be better used by Skydive (more text labels on buttons, command palette). An accessible app is an agent-friendly app.",
+   "try": "Rolling out today in ChatGPT desktop for macOS, for Pro users outside the EEA/UK/Switzerland and Business Premium users everywhere."
   }
  ]
 }
