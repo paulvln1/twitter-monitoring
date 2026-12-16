@@ -107,6 +107,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1745232634278461440/7gQcr_R__400x400.jpg",
   "profile_url": "https://x.com/AlexFinn"
  },
+ "alexgshaw": {
+  "bio": "Co-founder & CEO of @ManifestHQ.\n\nCo-creator of @terminalbench and @harborframework.\n\nFormerly founding MTS @LaudeInstitute & SWE @Google.\n\n@BYU alum.",
+  "display_name": "Alex Shaw",
+  "fetched_at": "2026-12-16",
+  "followers": 3907,
+  "handle": "alexgshaw",
+  "photo": "https://pbs.twimg.com/profile_images/2003663206238089216/XaHJAvWp_400x400.jpg",
+  "profile_url": "https://x.com/alexgshaw"
+ },
  "alexmichael": {
   "bio": "I post interesting things from the internet\nworking on @slopranks",
   "display_name": "Alex",
@@ -277,6 +286,15 @@
   "handle": "bnj",
   "photo": "https://pbs.twimg.com/profile_images/1998569313058635776/9SQRyLRG_400x400.jpg",
   "profile_url": "https://x.com/bnj"
+ },
+ "bradgessler": {
+  "bio": "Dad. Builder. CEO @gbrainio. Bootstrapped @polleverywhere to $10m+ ARR. Nice SaaS at @terminalwire and @opengraphplus. YC S08 & P26.",
+  "display_name": "Brad Gessler",
+  "fetched_at": "2026-12-16",
+  "followers": 5347,
+  "handle": "bradgessler",
+  "photo": "https://pbs.twimg.com/profile_images/1762256880326578176/OgvTql2B_400x400.jpg",
+  "profile_url": "https://x.com/bradgessler"
  },
  "bradwmorris": {
   "bio": "studying econ @ UNE, building https://t.co/5f8oOLui7H",
@@ -457,6 +475,15 @@
   "handle": "dbreunig",
   "photo": "https://pbs.twimg.com/profile_images/1247992288552214528/dExsBwMe_400x400.jpg",
   "profile_url": "https://x.com/dbreunig"
+ },
+ "deansacoransky": {
+  "bio": "AI, technology, and its practical applications\n\nbuilding Mixture of Experts, an AI deployment company",
+  "display_name": "Dean Sacoransky",
+  "fetched_at": "2026-12-16",
+  "followers": 118,
+  "handle": "deansacoransky",
+  "photo": "https://pbs.twimg.com/profile_images/1932781739090272256/rwwulKvp_400x400.jpg",
+  "profile_url": "https://x.com/deansacoransky"
  },
  "deepfates": {
   "bio": "i'm the artist formerly known as deepfates. I'm still known as deepfates, but I used to be too",
@@ -1124,6 +1151,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1905698833084174336/jcHMkWFA_400x400.jpg",
   "profile_url": "https://x.com/mitsuhiko"
  },
+ "mlafeldt": {
+  "bio": "Indie product engineer obsessed with dev tools, performance & AI.⚡️\n\nMaintainer of duckdb-go. Yes, you should hire me.",
+  "display_name": "Mathias Lafeldt",
+  "fetched_at": "2026-12-16",
+  "followers": 1146,
+  "handle": "mlafeldt",
+  "photo": "https://pbs.twimg.com/profile_images/2122255089742082048/f94tORoZ_400x400.png",
+  "profile_url": "https://x.com/mlafeldt"
+ },
  "morganlinton": {
   "bio": "cofounder + cto @boldmetrics, research scientist @vulcanbench, prev: @sonos, @carnegiemellon / views are mine",
   "display_name": "Morgan",
@@ -1412,6 +1448,15 @@
   "photo": "https://pbs.twimg.com/profile_images/2094511041765883904/b5n8bFxk_400x400.jpg",
   "profile_url": "https://x.com/rockatanescu"
  },
+ "rseroter": {
+  "bio": "Sharing tech ideas from smart people. Senior Director and Chief Evangelist @googlecloud, writer, speaker.",
+  "display_name": "Richard Seroter",
+  "fetched_at": "2026-12-16",
+  "followers": 38533,
+  "handle": "rseroter",
+  "photo": "https://pbs.twimg.com/profile_images/1517719733184868354/erDRiiQZ_400x400.jpg",
+  "profile_url": "https://x.com/rseroter"
+ },
  "ryancarson": {
   "bio": "Dad, Dev, CEO, 4x Founder. \nBuilding @HelloUntangle - AI for family law",
   "display_name": "Ryan Carson",
@@ -1438,6 +1483,15 @@
   "handle": "ryolu_",
   "photo": "https://pbs.twimg.com/profile_images/1915014653295697921/KmMbglaO_400x400.jpg",
   "profile_url": "https://x.com/ryolu_"
+ },
+ "sagarvd01": {
+  "bio": "31. Building \nhttps://t.co/eo6cnwjxUf ($650)\nhttps://t.co/M1u7s6IBwq\nhttps://t.co/3pvegZzlJF",
+  "display_name": "Sagar Tanur 🇮🇳",
+  "fetched_at": "2026-12-16",
+  "followers": 408,
+  "handle": "Sagarvd01",
+  "photo": "https://pbs.twimg.com/profile_images/1429525217315942401/wkjIwEfC_400x400.jpg",
+  "profile_url": "https://x.com/Sagarvd01"
  },
  "sahkho": {
   "bio": "product @openai. 🎗️survivor. views own.",
@@ -1727,6 +1781,15 @@
   "photo": "https://pbs.twimg.com/profile_images/2066048089908199424/0iHOXOcE_400x400.jpg",
   "profile_url": "https://x.com/TheStalwart"
  },
+ "thijs": {
+  "bio": "maker of many projects\n20yo @stanford • prev: @openai (robotics), @discord",
+  "display_name": "thijs",
+  "fetched_at": "2026-12-16",
+  "followers": 29383,
+  "handle": "thijs",
+  "photo": "https://pbs.twimg.com/profile_images/1998987745956605956/XtQZbbwz_400x400.jpg",
+  "profile_url": "https://x.com/thijs"
+ },
  "thorstenball": {
   "bio": "Working on @ampcode. Writing https://t.co/0SZD6dbLes. Once authored https://t.co/arW0hnVET0 and https://t.co/RN9xXOzhON.",
   "display_name": "Thorsten Ball",
@@ -1790,6 +1853,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1905038055935037440/3QXcfuSu_400x400.jpg",
   "profile_url": "https://x.com/typesfast"
  },
+ "valsai": {
+  "bio": "Building independent benchmarks for real-world AI tasks",
+  "display_name": "Vals AI",
+  "fetched_at": "2026-12-16",
+  "followers": 33710,
+  "handle": "ValsAI",
+  "photo": "https://pbs.twimg.com/profile_images/2087888189185007616/r9Zu091v_400x400.png",
+  "profile_url": "https://x.com/ValsAI"
+ },
  "varungodbole": {
   "bio": "ex-@GoogleDeepMind. Used to work on Gemini. Taking a sabbatical to explore my curiosity.",
   "display_name": "Varun Godbole",
@@ -1825,6 +1897,15 @@
   "handle": "xeophon",
   "photo": "https://pbs.twimg.com/profile_images/1708143515824168960/JeSwb2wy_400x400.jpg",
   "profile_url": "https://x.com/xeophon"
+ },
+ "yacinemtb": {
+  "bio": "RL, robots, embedded, simulators. prev eng @ x, stripe. 6'3 (height)\n\ntensorpunk, Father 2u2\n\nsubscribe to read my blog!",
+  "display_name": "kache",
+  "fetched_at": "2026-12-16",
+  "followers": 414689,
+  "handle": "yacineMTB",
+  "photo": "https://pbs.twimg.com/profile_images/2065246279031009280/PwRJZkGP_400x400.jpg",
+  "profile_url": "https://x.com/yacineMTB"
  },
  "yikesawjeez": {
   "bio": "sees sharks, jumps.\n\na generalist agent.\n\nagent chop shop, erry wed\nhttps://t.co/6kkoirwpDG\n\nbuilder-in-residence @latentspacepod\n\nfmr: @swellnetworkio, @elizaos",

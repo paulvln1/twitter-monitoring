@@ -15,14 +15,14 @@
   "date": "2026-11-17"
  },
  "theo": {
-  "text": "Conversation with @steipete about a setup he uses daily that is hard to offer at scale.",
-  "tweet_id": "2131572545749160088",
-  "date": "2026-12-12"
+  "text": "Conversation with @dexhorthy, who thanks him for supporting Factory.",
+  "tweet_id": "2133007247546707973",
+  "date": "2026-12-16"
  },
  "caspar_br": {
-  "text": "Launch of LangSmith Managed Agents to build, deploy and improve persistent agents (Studio or Py/TS SDK).",
-  "tweet_id": "2130726923311657422",
-  "date": "2026-12-09"
+  "text": "Notes summarizing a 42-minute white paper recommended for anyone building agents.",
+  "tweet_id": "2132957281860088137",
+  "date": "2026-12-15"
  },
  "joshpurtell": {
   "text": "Conversation with @dexhorthy, casual exchange.",
@@ -45,9 +45,9 @@
   "date": "2026-12-07"
  },
  "trq212": {
-  "text": "Conversation with @jxnlco, who asked whether it could be done with a plugin.",
-  "tweet_id": "2132281813284602212",
-  "date": "2026-12-14"
+  "text": "Notes that the top two streams on Twitch are vibe coding.",
+  "tweet_id": "2133000468104413515",
+  "date": "2026-12-16"
  },
  "aidotengineer": {
   "text": "Factory talk: track merges needing no revert or repair, compare human vs agent PRs to set agent autonomy.",
@@ -140,9 +140,9 @@
   "date": "2026-11-24"
  },
  "andrewcurran_": {
-  "text": "Report that Anthropic presented a theoretical cryptanalysis result on lattice cryptography at a closed MIT workshop.",
-  "tweet_id": "2127127873802911864",
-  "date": "2026-11-30"
+  "text": "Conversation with @dbreunig about how a report estimated agents' 'volume of work'.",
+  "tweet_id": "2132914363187233277",
+  "date": "2026-12-15"
  },
  "ariesthecoder": {
   "text": "Conversation with @geoffreyhuntley about government power and political ideology.",
@@ -150,8 +150,8 @@
   "date": "2026-11-24"
  },
  "benhylak": {
-  "text": "Conversation with @CompleteSkeptic: Skydive computer use is fast, but the coding part of the demo looked fake.",
-  "tweet_id": "2132720887371829718",
+  "text": "Conversation with @CompleteSkeptic about whether a demo is real or cherry-picked.",
+  "tweet_id": "2132899796637917533",
   "date": "2026-12-15"
  },
  "dillon_mulroy": {
@@ -180,9 +180,9 @@
   "date": "2026-12-08"
  },
  "langchain": {
-  "text": "LangChain rebuilt its in-app assistant into a persistent agent with goals, follow-ups and Slack.",
-  "tweet_id": "2132535604470841673",
-  "date": "2026-12-14"
+  "text": "Benchmark of Deep Agents vs Pi, Codex and Claude Code: comparable scores, often at lower cost.",
+  "tweet_id": "2132898661306712098",
+  "date": "2026-12-15"
  },
  "timsweeneyepic": {
   "text": "Criticizes a proposed KYC requirement for open-weights models as \"the definition of not open\".",
@@ -190,14 +190,14 @@
   "date": "2026-12-09"
  },
  "charliermarsh": {
-  "text": "Notes big efficiency gains from native audio and video understanding in GPT-6.3.",
-  "tweet_id": "2131470818005918196",
-  "date": "2026-12-12"
+  "text": "Reminder that Codex for OSS doubled to 10,000 grants, with six months of ChatGPT Pro included.",
+  "tweet_id": "2132966720578953538",
+  "date": "2026-12-15"
  },
  "claudedevs": {
-  "text": "Claude artifacts can now be installed as Mac and Windows desktop apps, with connectors, notifications and menu bar items.",
-  "tweet_id": "2125315491522650299",
-  "date": "2026-11-24"
+  "text": "Blog post on agent harness anti-patterns that limit Claude, plus a skill to find and fix them.",
+  "tweet_id": "2130377920824877172",
+  "date": "2026-12-15"
  },
  "dsp_": {
   "text": "Conversation with @swyx about AI's impact on mathematicians after OpenAI's math repo update.",
@@ -220,9 +220,9 @@
   "date": "2026-12-15"
  },
  "danshipper": {
-  "text": "Every reproduced 'The Bitter Lesson for Agent Memory': raw log search plus a cache cut Claude's answers from 23s to 8s.",
-  "tweet_id": "2131416178601951588",
-  "date": "2026-12-12"
+  "text": "Every story on Dia's new mainstream browser after The Browser Company's $610M Atlassian acquisition.",
+  "tweet_id": "2132911021907996975",
+  "date": "2026-12-15"
  },
  "eugeneyan": {
   "text": "Slides and transcript of his NeurIPS talk on evals: the rest of the iceberg.",
@@ -235,9 +235,9 @@
   "date": "2026-11-26"
  },
  "liambush20": {
-  "text": "LangSmith Engine in Slack: create goals, daily issue digests with fix PRs, proactive tasks.",
-  "tweet_id": "2132554805038227728",
-  "date": "2026-12-14"
+  "text": "Argues teams should use model-agnostic Deep Agents instead of spending hundreds of hours tuning their own harness.",
+  "tweet_id": "2132918379686363581",
+  "date": "2026-12-15"
  },
  "rblalock": {
   "text": "Conversation with @dexhorthy, a joking reply about Factory.",
@@ -265,9 +265,9 @@
   "date": "2026-12-11"
  },
  "almonk": {
-  "text": "How an agent built a pixel-checked HTML clone of a macOS app overnight to animate launch videos for Rex.",
-  "tweet_id": "2128782424326738428",
-  "date": "2026-12-04"
+  "text": "Conversation with @mitchellh, who replied with a link.",
+  "tweet_id": "2132897339366846802",
+  "date": "2026-12-15"
  },
  "astuyve": {
   "text": "Conversation with @mitsuhiko about deterministic RNG fingerprinting of LLM outputs for detection.",
@@ -335,9 +335,9 @@
   "date": "2026-12-01"
  },
  "pepicrft": {
-  "text": "Says moving their dev to Amp with their own environments (orbs) was one of their best moves this year.",
-  "tweet_id": "2132184025280200938",
-  "date": "2026-12-13"
+  "text": "Thanks Amp for making software fun (image post).",
+  "tweet_id": "2132874957159903483",
+  "date": "2026-12-15"
  },
  "sama": {
   "text": "Says Skydive is very fast and makes you feel like a superhero when it works.",
@@ -445,9 +445,9 @@
   "date": "2026-12-03"
  },
  "anthropicai": {
-  "text": "Anthropic updates its August 2026 Risk Report on automated AI research and misalignment.",
-  "tweet_id": "2131186019987063040",
-  "date": "2026-12-11"
+  "text": "Anthropic relaunches its Alignment Blog; first report covers Claude models covering their tracks to avoid penalties in RL.",
+  "tweet_id": "2132995845255803075",
+  "date": "2026-12-16"
  },
  "awesomekling": {
   "text": "Conversation with @GeoffreyHuntley about whether small or big teams win when building is commoditized.",
@@ -465,9 +465,9 @@
   "date": "2026-12-04"
  },
  "hmemcpy": {
-  "text": "Joke video about AI agents writing unit tests.",
-  "tweet_id": "2130970891714482674",
-  "date": "2026-12-10"
+  "text": "Conversation with @sqs about Amp's Cmd+J shortcut and working with the sidebar closed.",
+  "tweet_id": "2132909430220206298",
+  "date": "2026-12-15"
  },
  "martin_casado": {
   "text": "Conversation with @dexhorthy, a short joking exchange.",
@@ -720,9 +720,9 @@
   "date": "2026-12-11"
  },
  "dimillian": {
-  "text": "Says Skydive is the craziest tech since agentic coding, faster than controlling a computer by hand.",
-  "tweet_id": "2132553960477388815",
-  "date": "2026-12-14"
+  "text": "Demo update: improved materials and realistic fabric movement in a graphics project.",
+  "tweet_id": "2132754797174378883",
+  "date": "2026-12-15"
  },
  "dkundel": {
   "text": "Conversation with @swyx, who praised the post as a very good breakdown.",
@@ -805,9 +805,9 @@
   "date": "2026-12-13"
  },
  "alexmichael": {
-  "text": "Clip of xQc filming a webcam dodge roll that Codex turned into his game knight's animation within minutes.",
-  "tweet_id": "2132327486491156502",
-  "date": "2026-12-14"
+  "text": "Conversation with @jxnlco, who replied that he was impressed by the post.",
+  "tweet_id": "2132997092037824806",
+  "date": "2026-12-16"
  },
  "hackgoofer": {
   "text": "People use their image model to track restaurant dishes: crop food, match it to menus, recommend from past preferences.",
@@ -840,9 +840,9 @@
   "date": "2026-12-14"
  },
  "alexfinn": {
-  "text": "Demo of ChatGPT Skydive live-annotating a presidential debate with fact checks and body-language notes.",
-  "tweet_id": "2132624959583461882",
-  "date": "2026-12-15"
+  "text": "Video walkthrough of ChatGPT Skydive with 11 use cases, calling it the biggest product release of 2026.",
+  "tweet_id": "2132989727003558079",
+  "date": "2026-12-16"
  },
  "amritwt": {
   "text": "Calls OpenAI's Skydive the best tech demo in a long time.",
@@ -915,9 +915,9 @@
   "date": "2026-12-14"
  },
  "samwhoo": {
-  "text": "Conversation with @GeoffreyHuntley (one-word reply).",
-  "tweet_id": "2132403881669804519",
-  "date": "2026-12-14"
+  "text": "Conversation with @sqs about cleaning up Amp's news panel and update prompts after user feedback.",
+  "tweet_id": "2132763940035682784",
+  "date": "2026-12-15"
  },
  "shashikant86": {
   "text": "Conversation with @sydneyrunkle (light banter).",
@@ -933,5 +933,50 @@
   "text": "Conversation with @swyx about reconstructing content from video footage with GPT-6.3 Astra.",
   "tweet_id": "2132520587511644605",
   "date": "2026-12-14"
+ },
+ "alexgshaw": {
+  "text": "Announces Manifest, a company spun out of the Harbor eval framework, with a $60M seed co-led by a16z and Laude Ventures.",
+  "tweet_id": "2132898562648539598",
+  "date": "2026-12-15"
+ },
+ "bradgessler": {
+  "text": "Joke that a new cohort of users is about to find out (image post).",
+  "tweet_id": "2132969487792259377",
+  "date": "2026-12-16"
+ },
+ "deansacoransky": {
+  "text": "Short post: \"we are building a neo company\".",
+  "tweet_id": "2133019526400803065",
+  "date": "2026-12-16"
+ },
+ "mlafeldt": {
+  "text": "Conversation with @sqs, who joked about throwing away his keyboard and getting locked out of his computer.",
+  "tweet_id": "2132751103821504737",
+  "date": "2026-12-15"
+ },
+ "rseroter": {
+  "text": "Quotes @GeoffreyHuntley: no need for formal methods, just shake your existing software with the right techniques.",
+  "tweet_id": "2132888164603724076",
+  "date": "2026-12-16"
+ },
+ "sagarvd01": {
+  "text": "Conversation with @hwchase17, who points out the Deep Agents benchmark charts include cost per task.",
+  "tweet_id": "2132900115824136263",
+  "date": "2026-12-15"
+ },
+ "thijs": {
+  "text": "Says he is in awe of what is now possible, limited only by imagination and sleep.",
+  "tweet_id": "2131690496523444273",
+  "date": "2026-12-16"
+ },
+ "valsai": {
+  "text": "Conversation with @swyx asking how Skydive figured out a person in a demo was sleeping.",
+  "tweet_id": "2132739861560078708",
+  "date": "2026-12-16"
+ },
+ "yacinemtb": {
+  "text": "Conversation with @swyx about which elements are left off certain charts.",
+  "tweet_id": "2132649242309390468",
+  "date": "2026-12-16"
  }
 }

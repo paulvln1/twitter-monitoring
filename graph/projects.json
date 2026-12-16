@@ -1,55 +1,70 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "projects": [
   {
-   "title": "LangSmith Engine: LangChain's assistant becomes a persistent agent in Slack",
+   "title": "Factory Workstreams: team cloud agents working for weeks toward a goal",
    "tag": "paid",
-   "tweet_url": "https://x.com/LangChain/status/2132535604470841673",
+   "tweet_url": "https://x.com/dexhorthy/status/2132901437520924925",
+   "links": [],
+   "what": "Multiplayer cloud agents (the whole team can see and talk to them) that run continuously for days, weeks or even months toward an outcome. Put simply: instead of launching an agent for one task, you hand it a whole workstream (a migration, burning down the backlog, maintaining a repo).",
+   "how": "You open a session and describe the work. An orchestrator agent (a 'site manager' agent that splits up the work) assembles platform building blocks: code review triggers, issue ingest (tickets come in automatically), scheduled wakes (the agent restarts itself on a schedule). It then hands work to other agents, each in its own VM (an isolated virtual computer), to parallelize. Dex Horthy says he has one that has been running for 6 weeks removing useless tests, one small PR at a time (limit raised from 200 to 500 lines per PR as his confidence grew).",
+   "who": "Companies where every senior engineer builds their own 'software factory' (a chain of agents that produces code). The idea: give building blocks so every team can build its own, organized by outcome rather than by human-style roles ('PM agent', 'dev agent'...). At Factory it has replaced part of Slack.",
+   "try": "Commercial Factory product, price not given in the tweets. Site not reachable (factory.ai), limited details."
+  },
+  {
+   "title": "Anthropic Institute: how agent teams changed work at Anthropic",
+   "tag": "research",
+   "tweet_url": "https://x.com/RLanceMartin/status/2132918539640258691",
    "links": [
     {
      "label": "Site",
-     "url": "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent"
+     "url": "https://www.anthropic.com/institute/scaling-agents"
     }
    ],
-   "what": "LangChain turned its LangSmith Chat chatbot (one-off questions about your agents' traces) into a persistent agent: always on, you give it a goal (\"help our support agent resolve more tickets on its own\") and it works on it over time. In plain terms: from an intern you ask a question to a colleague you hand a file to.",
-   "how": "1) Goals: you describe an objective in plain language, Engine helps turn it into a measurable metric, then continuously scans traces (the detailed log of every agent run) and recommends fixes, down to a PR. 2) Proactive: it schedules its own follow-ups, alerts, dashboards and daily digests. 3) Each conversation runs in an isolated sandbox (a throwaway mini-machine with no credentials) to run Python on your data; a subagent handles long analyses. 4) Tools come from the LangSmith MCP server (MCP: a standard plug for agent tools), about 100 tools loaded on demand via tool search to save ~20k tokens per call: 3x more tools and 24,700 lines of code deleted. 5) In Slack the bot has no access of its own: every turn runs with the permissions of the person who wrote the message (OAuth). 6) Evals: 61 tasks from real usage, replayed in a frozen environment, graded by an LLM-as-judge on both outcome and path; this let them rewrite the whole agent from TypeScript to Python in under a month.",
-   "who": "A concrete playbook for a serious business agent: measurable goals, per-user permissions, sandbox, evals. Directly transferable to an ops agent in Slack.",
-   "try": "Included in LangSmith (paid), available today; in Slack via @LangSmith Engine."
+   "what": "A data-backed report on real agent usage at a company of about 5,300 people. Put simply: the best public case study of what a company looks like when agents do most of the work.",
+   "how": "About 43,000 agents run at once on the internal platform. 72% of agents work in teams of 10+ (1% in March). A person talks to one coordinating agent, which relays instructions, has agents debate and assigns tasks. Agents talk in their own channels so they don't drown out humans (99% of public internal messages now involve an agent). Concrete example: an 'air traffic controller' agent manages a central database; other teams warn it before big pulls, it spaces out requests and only escalates the largest to a human. Numbers: agent hours up 500x in a year, median researcher at about 10 agents at once (top 10%: 50+), a coding agent merges its first change in about 3 days vs about 16 days for a new hire in 2025.",
+   "who": "Exactly the question of how to organize agents for real work. The key pattern: one human, one lead agent, a team of agents, with a separate channel and a human only for risky decisions.",
+   "try": "Free article, worth reading in full."
   },
   {
-   "title": "Robin at LangChain: a model router that cuts cost 42%",
+   "title": "Salesforce in Claude: generally available, with Marketing and Revenue skills",
    "tag": "paid",
-   "tweet_url": "https://x.com/sydneyrunkle/status/2132506058715484266",
+   "tweet_url": "https://x.com/claudeai/status/2132962348159676551",
    "links": [
     {
      "label": "Site",
-     "url": "https://www.langchain.com/blog/second-frontier-of-intelligence"
+     "url": "https://claude.ai/plugins/id/a8c81f06-e5b9-4327-a57a-11c5fdf89b47%40anthropic-plugin-directory?via=directory"
     }
    ],
-   "what": "Robin is LangChain's internal general-purpose Slack agent (code, PRs, research, reports, thousands of requests a day). They built a router that sends each request to the cheapest model able to handle it instead of always using the top model. In plain terms: don't call the senior partner for an intern's task.",
-   "how": "1) Two online evals score every thread on task completion and user friction (how often the human had to correct or nudge), with no explicit feedback needed. 2) A/B test: half the traffic on GPT-6.1 Sol, half on Claude Opus 5.5: no overall difference. 3) Splitting by task type showed nothing either; rereading 658 threads revealed the real criterion: open-ended vs well-defined. On open-ended asks Opus needed less correction; on well-defined asks it had no edge at 3.9x the cost. 4) The router: on the first message, a decision model (Jev, a fast cheap classifier, not an LLM) answers two yes/no questions and picks the model. 5) Live result: average cost per thread from $1.94 to $1.13 (-42%) with no drop in completion, friction or merged PRs.",
-   "who": "Once an agent runs team-wide, the bill explodes because everyone stays on the top model. Key lesson: measuring only completion made the models look identical; friction revealed the difference.",
-   "try": "Reproducible with LangSmith (paid); the idea applies anywhere."
+   "what": "The plugin that connects your Salesforce CRM to Claude leaves beta. Put simply: you ask Claude to prep a call or build your forecast, and it reads your accounts, opportunities and pipeline directly.",
+   "how": "A plugin is a connector (access to Salesforce data) plus skills (procedure sheets Claude loads when the task fits, e.g. 'how to review a deal'). The beta had 37 sales skills; GA adds Marketing, Revenue Cloud and B2B Commerce.",
+   "who": "Sales and ops teams. For a VC, the model to watch: a business tool plus packaged procedures equals a ready-made business agent.",
+   "try": "Team and Enterprise plans. Site not reachable (claude.ai), limited details."
   },
   {
-   "title": "Devin Outcomes: measurable goals that Devin bots own autonomously",
-   "tag": "paid",
-   "tweet_url": "https://x.com/cognition/status/2132539722706956389",
-   "links": [],
-   "what": "Cognition (Devin, the autonomous coding agent) launches Outcomes: instead of a task, you give a Devin bot an ongoing goal. Their example: \"continuously cut our cloud costs\", and the same day Devin found $7.8M a year of unneeded spend (figure announced by Cognition).",
-   "how": "Per the tweet, the goal is measurable and a Devin Bot owns it autonomously (it looks, proposes, comes back to it). Same logic as LangSmith Engine Goals: from prompt to mission. Harrison Chase (LangChain) summed it up as \"Goal engineering\". Site not reachable, limited details.",
-   "who": "Recurring optimization work (costs, tech debt, cleanup) that nobody has time to follow.",
-   "try": "Paid Cognition product; pricing and availability not read."
+   "title": "Compound Engineering /afg: an autonomous mode that runs your repo",
+   "tag": "open source",
+   "tweet_url": "https://x.com/kieranklaassen/status/2132856604118700250",
+   "links": [
+    {
+     "label": "Repo",
+     "url": "https://github.com/EveryInc/compound-engineering-plugin"
+    }
+   ],
+   "what": "A plugin of 39 skills for coding agents (Claude Code, Cursor, Codex...) that adds /afg ('always f___ going'). Put simply: where /lfg does the task you name, /afg decides what to work on next.",
+   "how": "The agent fixes a broken main, works through bugs and pending PRs, and bumps dependencies. It tests and reviews the exact commit, then the change either lands or is parked with a note. Key point: the agent does not decide what merges. A deterministic script (plain code, same result every time, no AI) reads your settings and the GitHub state and allows or denies the landing. Permissions, secrets, billing, migrations and releases always wait for a human. Each run ends with a short digest. Also in 3.41: ce-retro audits your CLAUDE.md / AGENTS.md for useless rules.",
+   "who": "Vibe-coded projects that pile up PRs and stale dependencies.",
+   "try": "MIT license, free. /plugin marketplace add EveryInc/compound-engineering-plugin then /plugin install compound-engineering."
   },
   {
-   "title": "OpenAI Skydive: drive your Mac by voice, very fast",
-   "tag": "paid",
-   "tweet_url": "https://x.com/OpenAI/status/2132557293476823050",
+   "title": "Deep Agents vs Claude Code, Codex and Pi: LangChain's benchmark",
+   "tag": "open source",
+   "tweet_url": "https://x.com/hwchase17/status/2132899733375160542",
    "links": [],
-   "what": "A new feature in the ChatGPT desktop app: you say (or type) what you want and the AI uses your computer for you (clicks, typing, apps). It is computer use (an agent that sees the screen and acts on it like a human), but in real time. Huge hype on the timeline.",
-   "how": "Per the tweets, it relies on GPT-6.3 Astra understanding audio and video natively (instead of transcribing then reading screenshots), so it analyzes many screen frames per second. Speed is the standout (reaction-time demo vs a 273ms human median). Caveat: @CompleteSkeptic finds the coding part of the launch video sped up; the computer use itself is genuinely fast. Site not reachable, limited details.",
-   "who": "All the click-heavy ops tasks in tools with no API (CRMs, back offices, forms). Telling signal: Amp is already adapting its app to be better used by Skydive (more text labels on buttons, command palette). An accessible app is an agent-friendly app.",
-   "try": "Rolling out today in ChatGPT desktop for macOS, for Pro users outside the EEA/UK/Switzerland and Business Premium users everywhere."
+   "what": "LangChain compares its open source harness Deep Agents (harness = everything around the model: prompts, tools, context management) to the labs' own harnesses. Put simply: same engine, different bodywork, and it changes the bill.",
+   "how": "4 test sets (Terminal Bench, Terminal Bench Science, Legal AI Benchmark, APEX Agents). Claimed result: comparable score, often at lower cost, with cost per task on the charts. A useful nuance from a reader: the real metric is total spend divided by tasks passed, because failed runs are billed too.",
+   "who": "Switching models when prices change without being locked into one provider. Read with caution: the vendor is benchmarking itself.",
+   "try": "Deep Agents is open source (LangChain). Detailed numbers are in the thread, which could not be opened."
   }
  ]
 }
