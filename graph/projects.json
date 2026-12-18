@@ -1,79 +1,80 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "projects": [
   {
-   "title": "Claude for Outlook (+ Word, PowerPoint): Claude inside Microsoft 365",
-   "tag": "paid",
-   "tweet_url": "https://x.com/claudeai/status/2133249367868092649",
-   "links": [
-    {
-     "label": "Site",
-     "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise"
-    }
-   ],
-   "what": "Claude for Outlook is now generally available, joining Excel, PowerPoint and Word. Put simply, an assistant built into the tools where you spend your ops day, with no copy-pasting into a chat.",
-   "how": "These are add-ins (extensions installed in Office by the admin). In Outlook, Claude summarizes unread emails and drafts replies; you can tell it \"too formal\" or \"too long\" and it keeps that feedback for future drafts (a small memory of your style). In Word, edits are tracked changes grouped in one place so you can accept or reject them one by one, handy for contracts. In PowerPoint, it follows company templates better, picks charts suited to the data, and builds several slides in parallel using the first one as a style guide.",
-   "who": "Directly useful for ops: inbox triage, replies to LPs and founders in your own tone, term sheet review in track-changes mode, decks in the company template. Security side: logs available through the Compliance API, encryption with your own keys, and Microsoft Purview sensitivity labels respected.",
-   "try": "Available on all paid plans; the admin installs the add-ins from the Microsoft 365 admin center. Bain and PwC are cited as users."
-  },
-  {
-   "title": "raven-1 (LangChain): a specialized model to grade every agent run",
-   "tag": "paid",
-   "tweet_url": "https://x.com/LangChain/status/2133256911893983259",
-   "links": [
-    {
-     "label": "Site",
-     "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories"
-    },
-    {
-     "label": "Technical details",
-     "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories"
-    }
-   ],
-   "what": "LangChain's first in-house model, a \"Trajectory Model\" that reads an agent's full history (its trajectory: messages, tool calls, results) and answers questions like \"was the user frustrated?\" or \"did the agent loop?\". Put simply, a cheap automatic quality checker that reviews 100% of the cases instead of a sample.",
-   "how": "Two steps. 1) A projection model scans the whole trajectory (up to 5 million tokens, thousands of pages) and keeps only the parts relevant to the questions. 2) A decision model reasons over that summary and answers all questions at once (up to 10 questions, 16 options each), citing the exact messages that justify its answer (evidence spans). It was trained by distillation (a big \"teacher\" model teaches a smaller one) into a mixture-of-experts architecture (only part of the model activates per question), and runs on a single GPU, hence the price.",
-   "who": "When an agent runs thousands of times a day in production, nobody reads the logs and errors go unnoticed. According to LangChain: about 90% of Opus 5.5's accuracy at about 450x lower cost.",
-   "try": "$0.00075 per request + $0.0025 per million input tokens; free at launch in LangSmith (Online Evaluators) and on OpenRouter until Dec 31. Harrison Chase notes zero data retention is not in place yet."
-  },
-  {
-   "title": "Skydive (OpenAI) as a coordinator agent: show the bug, it drives Codex",
-   "tag": "paid",
-   "tweet_url": "https://x.com/mckaywrigley/status/2133349386956804372",
-   "links": [
-    {
-     "label": "FT article",
-     "url": "https://ft.trib.al/J6eoiza"
-    }
-   ],
-   "what": "Skydive is OpenAI's new agent that uses a computer or phone like a human (computer use: it sees the screen, clicks, types). The buzz: using it as the project lead for your other agents. Put simply, you share your screen with a colleague who then briefs the developer for you.",
-   "how": "According to the tweets, you show Skydive what's wrong in your app; it writes a much better prompt than yours and launches and follows a Codex session (the coding agent) that makes the fix. It is a coordinator agent: an agent that breaks down and delegates work instead of coding itself. It is reputed to be very fast (one video was mistaken for sped-up when it was not).",
-   "who": "For vibe coding, the hardest part is often explaining the problem; here you show it. A developer also released pocketdive (open source) to control their Mac by voice from their phone through Skydive.",
-   "try": "OpenAI product, available; pricing not read. Site not accessible (ft.trib.al), details limited to the tweets."
-  },
-  {
-   "title": "Workstreams (Factory): team agents pursuing a goal for weeks",
-   "tag": "paid",
-   "tweet_url": "https://x.com/factory/status/2132899014794490058",
-   "links": [],
-   "what": "Multiplayer cloud agents shared by a whole team, working continuously toward an outcome for days, weeks or months. Put simply, a permanent AI colleague rather than an assistant you restart for each task.",
-   "how": "Concrete example relayed by @dexhorthy: a team uses a workstream as an agentic PM: it classifies every incoming ticket, remembers who is working on what, and reassigns to the right developer or team. Result: no more backlog triage meetings, the team focuses on product direction.",
-   "who": "A typical ops use case (request triage, routing). The same logic applies to deal flow or internal requests at a VC firm.",
-   "try": "Factory product, pricing not read. Site not accessible (factory.ai), details limited."
-  },
-  {
-   "title": "Open Factory Spec (Warp): describe your agent factory in files",
+   "title": "Open Factory Spec: your agent team defined as files, like a factory",
    "tag": "open source",
-   "tweet_url": "https://x.com/warpdotdev/status/2133242735301624113",
+   "tweet_url": "https://x.com/BHolmesDev/status/2133711672233877708",
    "links": [
     {
      "label": "Repo",
      "url": "https://github.com/warpdotdev/open-factory-spec"
     }
    ],
-   "what": "An open format to define a software factory (a system of several agents that produces code) as Markdown and YAML files versioned in Git. Put simply, the equivalent of infrastructure as code for a team of agents.",
-   "how": "A factory.yaml describes the repos, the rules and the blueprint (the path a task takes between agents and humans). A foreman receives tasks (Slack, tickets, cron, webhook) and delegates to specialized workers (triage, spec, implementation, review), each in a runner (an isolated machine, a sandbox). Scorers (LLM-as-a-judge: a model that grades the work) and benchmarks (replaying past tasks) measure whether a model or prompt change improves or degrades quality. New today: components to inherit shared configurations across teams.",
-   "who": "When several agents chain together, logic scattered across prompts becomes unmanageable. Mostly for tech teams; for others, a good mental model of a multi-agent system's architecture.",
-   "try": "MIT license, usable with Warp Factories or your own implementation. Site not accessible (warp.dev), read only through the README."
+   "what": "An open format to describe a 'software factory': all of a team's agents, their roles, triggers and evaluations, in versioned Markdown/YAML files. Put simply, instead of everyone tweaking their own Claude Code on their laptop, the team has ONE shared config, like an org chart of agents.",
+   "how": "A folder holds factory.yaml (shared rules), a foreman (the orchestrator agent that receives tasks and hands them out), specialized workers (triage, spec, implementation, review), runners (isolated cloud sandboxes where agents work safely), automations (triggers: an event, a webhook, or a schedule), scorers (an LLM grading the work, 'LLM-as-a-judge') and benchmarks that replay past tasks to compare two configs. A Blueprint splits work into stages, with natural-language transition rules and gates where a human must approve before continuing.",
+   "who": "Concrete case at Warp: 80%+ of work moved from local agents to two shared factories. Engineering (from research to security check and code review, plus a scheduled QA workflow where an agent navigates the app to find bugs and file tickets) and Growth (copywriting, marketing site, even running standups in Notion). The growth team inherits the engineering team's stable config. A clear model of 'teams of agents inside a company'.",
+   "try": "Open source spec on GitHub, with an examples repo (warp-factory-examples). Built to run on Warp's infrastructure, but the spec is infrastructure-independent."
+  },
+  {
+   "title": "Raven-1: a model that reads your agents' traces to find what broke",
+   "tag": "paid",
+   "tweet_url": "https://x.com/hwchase17/status/2133613793179734497",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://events.langchain.com/webinar/evaluating-agent-trajectories-with-raven-1/"
+    }
+   ],
+   "what": "A 'trajectory model': a small model specialized in analyzing agent logs (every message, tool call and result). Put simply, an auditor that rereads your agent's 6 hours of work and tells you where it went wrong, for almost nothing.",
+   "how": "Two stages (per tweets relayed by Harrison Chase). 1) A 70M-parameter mini-model cuts the trace into 128-token chunks and keeps only those relevant to your question (e.g. a 23,300-token trace reduced to 1,400: it keeps messages, tool calls and test results and drops file contents). 2) A bigger mixture-of-experts model (based on Qwen; only part of the model activates per token, so it is cheaper) reads that summary and answers, citing the exact passages. Handles traces up to 5 million tokens.",
+   "who": "Judging every run with a frontier model is too expensive, so teams only check a sample. LangChain's numbers: a score of 77.3 for $1.14 per 1,000 traces, versus 85.3 for $497 with Opus 5.5. Practical use: point Raven-1 at your Claude Code/Codex sessions (already saved locally) and ask 'which preferences do I keep repeating? where did a skill fail?', then turn the answers into shared rules. One user says it beats their previous LLM-as-a-judge 5x.",
+   "try": "In LangSmith or on OpenRouter, free until January 1, 2027; no self-hosting yet. Webinar December 22 at 10 AM PT. Site not reachable from the run, details limited to tweets."
+  },
+  {
+   "title": "Compound Engineering /afg: an autonomous mode that runs a repo",
+   "tag": "open source",
+   "tweet_url": "https://x.com/trevin/status/2132854582141145277",
+   "links": [
+    {
+     "label": "Repo",
+     "url": "https://github.com/EveryInc/compound-engineering-plugin"
+    }
+   ],
+   "what": "A plugin of 39 skills for coding agents (Claude Code, Cursor, Codex and 14 hosts in total) that organizes work as a loop: brainstorm, plan, build, review, then write down what was learned so the next task benefits. Version 3.41 adds /afg: the agent chooses what to work on next.",
+   "how": "/lfg does the one task you name; /afg fixes a broken main, works through bugs and the PR backlog, bumps dependencies, and tests and reviews the exact commit. Key point: the agent does not decide what merges. A deterministic script (a regular program, no AI) reads your settings plus the GitHub state and allows or denies it. Anything touching permissions, secrets, billing, migrations and releases waits for a human. Each run ends with a short digest. Bonus: ce-retro audits your CLAUDE.md for useless or stale rules.",
+   "who": "Letting an agent run unattended without handing it the keys to the house. The 'AI proposes, a script decides' pattern is worth copying in ops automations.",
+   "try": "MIT license; /plugin install compound-engineering in Claude Code."
+  },
+  {
+   "title": "Amp: patching a security hole with a routine of agents",
+   "tag": "paid",
+   "tweet_url": "https://x.com/_KevinSmith/status/2133639616531927543",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://ampcode.com"
+    }
+   ],
+   "what": "An Amp user (Sourcegraph's coding agent) asked their agent, the night before a vulnerability was announced: schedule a routine that checks the hole as soon as it is out, sees if we are vulnerable, patches our systems, and spins up Opus 5.5 subthreads to check and patch other projects.",
+   "how": "A scheduled task (routine) that wakes up at the right time, plus a main agent that delegates to sub-agents (subthreads), one per project. Result according to them: 'never had such a smooth security remediation'. Context: a Node vulnerability rated 9.8/10 (RCE: someone can run code on your server).",
+   "who": "A concrete ops case: monitoring plus action plus parallel work, with no human coordinating. The same can be done with Claude Code scheduled tasks.",
+   "try": "Amp is paid; this is not a dedicated feature, just a way of using it."
+  },
+  {
+   "title": "Bombadil: a bot that tries to break your web app",
+   "tag": "open source",
+   "tweet_url": "https://x.com/AntithesisHQ/status/2133598916834635831",
+   "links": [
+    {
+     "label": "Repo",
+     "url": "https://github.com/antithesishq/bombadil"
+    }
+   ],
+   "what": "A property-based testing tool for web and terminal UIs: it explores your app on its own and checks rules you defined. Version 0.9 adds experimental support for the Ladybird browser.",
+   "how": "Instead of testing specific examples, you write properties (rules that must always hold, e.g. 'no page shows a 500 error'), and the bot generates thousands of random paths (clicks, inputs), checking the rule at each step.",
+   "who": "Useful to test a vibe-coded app without writing 200 tests by hand. Mostly for developers, worth keeping in mind.",
+   "try": "Free, runs locally, in CI or inside Antithesis; docs in the Bombadil manual."
   }
  ]
 }

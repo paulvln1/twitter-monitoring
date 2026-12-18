@@ -188,6 +188,15 @@
   "photo": "https://pbs.twimg.com/profile_images/2087246736800825344/WrdJnvyF_400x400.jpg",
   "profile_url": "https://x.com/amritwt"
  },
+ "andonlabs": {
+  "bio": "Safe Autonomous Organizations without humans in the loop",
+  "display_name": "Andon Labs",
+  "fetched_at": "2026-12-18",
+  "followers": 26950,
+  "handle": "andonlabs",
+  "photo": "https://pbs.twimg.com/profile_images/1864729396801945600/Hfze5w-k_400x400.jpg",
+  "profile_url": "https://x.com/andonlabs"
+ },
  "andrewcurran_": {
   "bio": "🏰 - I write about AI, mostly. Expect some strange sights.",
   "display_name": "Andrew Curran",
@@ -404,6 +413,15 @@
   "photo": "https://pbs.twimg.com/profile_images/2081980424666935296/qU5G7mQg_400x400.jpg",
   "profile_url": "https://x.com/ChatGPT"
  },
+ "chrisalbon": {
+  "bio": "Writing Machines of Power: The Grand Strategy of Artificial Intelligence",
+  "display_name": "Chris Albon",
+  "fetched_at": "2026-12-18",
+  "followers": 94546,
+  "handle": "chrisalbon",
+  "photo": "https://pbs.twimg.com/profile_images/736992518110224384/fmqQxFEr_400x400.jpg",
+  "profile_url": "https://x.com/chrisalbon"
+ },
  "claudeai": {
   "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.",
   "display_name": "Claude",
@@ -430,6 +448,15 @@
   "handle": "ClaytonFarr",
   "photo": "https://pbs.twimg.com/profile_images/2061180070069411840/qmg4x-8J_400x400.jpg",
   "profile_url": "https://x.com/ClaytonFarr"
+ },
+ "clcombe": {
+  "bio": "Going gray, survived close 20 years in fin srevices, now running product and building with agents at TeamForm, formerly UBS. (comments are my own)",
+  "display_name": "El Combo",
+  "fetched_at": "2026-12-18",
+  "followers": 35,
+  "handle": "clcombe",
+  "photo": "https://pbs.twimg.com/profile_images/2033840651440427011/_ydP_h_2_400x400.jpg",
+  "profile_url": "https://x.com/clcombe"
  },
  "cognition": {
   "bio": "Makers of Devin, the first AI software engineer. We are an applied AI lab building end-to-end software agents. Join us: https://t.co/4Ss9hvpjRG",
@@ -592,6 +619,15 @@
   "handle": "dotpem",
   "photo": "https://pbs.twimg.com/profile_images/1701358272207544320/Ji0Wdp5g_400x400.jpg",
   "profile_url": "https://x.com/dotpem"
+ },
+ "dshaw": {
+  "bio": "CEO, Wind Stream 🌱 @windstreamai",
+  "display_name": "Dan Shaw",
+  "fetched_at": "2026-12-18",
+  "followers": 18212,
+  "handle": "dshaw",
+  "photo": "https://pbs.twimg.com/profile_images/485564678039302144/Fjxv6IbQ_400x400.png",
+  "profile_url": "https://x.com/dshaw"
  },
  "dsp_": {
   "bio": "Member of Technical Staff @AnthropicAI. Co-Creator of https://t.co/cn31cNYQD3. Ex-Meta. Playing with computers and tech",
@@ -1051,6 +1087,15 @@
   "handle": "LangChain",
   "photo": "https://pbs.twimg.com/profile_images/2028336270431453184/jRRpLAdG_400x400.jpg",
   "profile_url": "https://x.com/LangChain"
+ },
+ "latentspacepod": {
+  "bio": "AI Engineering podcast, newsletter & community. Technical news today you’ll use at work tomorrow. Business: business@latent.space · Tips: tips@latent.space",
+  "display_name": "Latent.Space",
+  "fetched_at": "2026-12-18",
+  "followers": 36444,
+  "handle": "latentspacepod",
+  "photo": "https://pbs.twimg.com/profile_images/1888346877428641792/rMxtG84Z_400x400.jpg",
+  "profile_url": "https://x.com/latentspacepod"
  },
  "lennysan": {
   "bio": "Deeply researched product, growth, and career advice",
