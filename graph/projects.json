@@ -1,80 +1,60 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "projects": [
   {
-   "title": "Open Factory Spec: your agent team defined as files, like a factory",
-   "tag": "open source",
-   "tweet_url": "https://x.com/BHolmesDev/status/2133711672233877708",
-   "links": [
-    {
-     "label": "Repo",
-     "url": "https://github.com/warpdotdev/open-factory-spec"
-    }
-   ],
-   "what": "An open format to describe a 'software factory': all of a team's agents, their roles, triggers and evaluations, in versioned Markdown/YAML files. Put simply, instead of everyone tweaking their own Claude Code on their laptop, the team has ONE shared config, like an org chart of agents.",
-   "how": "A folder holds factory.yaml (shared rules), a foreman (the orchestrator agent that receives tasks and hands them out), specialized workers (triage, spec, implementation, review), runners (isolated cloud sandboxes where agents work safely), automations (triggers: an event, a webhook, or a schedule), scorers (an LLM grading the work, 'LLM-as-a-judge') and benchmarks that replay past tasks to compare two configs. A Blueprint splits work into stages, with natural-language transition rules and gates where a human must approve before continuing.",
-   "who": "Concrete case at Warp: 80%+ of work moved from local agents to two shared factories. Engineering (from research to security check and code review, plus a scheduled QA workflow where an agent navigates the app to find bugs and file tickets) and Growth (copywriting, marketing site, even running standups in Notion). The growth team inherits the engineering team's stable config. A clear model of 'teams of agents inside a company'.",
-   "try": "Open source spec on GitHub, with an examples repo (warp-factory-examples). Built to run on Warp's infrastructure, but the spec is infrastructure-independent."
+   "title": "raven-1 (LangChain): a model whose only job is grading your agents",
+   "tag": "paid",
+   "tweet_url": "https://x.com/LangChain/status/2133999294793306589",
+   "links": [],
+   "what": "LangChain's first in-house model, specialized in evaluating agent trajectories. In plain terms, an automatic grader that rereads everything an agent did and says whether it was done well.",
+   "how": "A trajectory (or trace) is the full log of an agent run: every message, tool call and result. raven-1 reads up to 5M tokens at once, so the whole trace without truncating or summarizing it, then scores it. It is called in one line through the Vercel AI Gateway (a single access point to many models).",
+   "who": "Today, having a large model grade a trace is so expensive that teams only check a sample. According to @KrishBakshi_, raven-1 reaches about 90% of Opus 5.5's accuracy at 450x lower cost ($1.14 vs $497 per 1,000 traces), so you can check everything. Useful as soon as you run agents in production (support, ops) and want to catch bad runs.",
+   "try": "Available on Vercel AI Gateway, free through December 31; LangChain webinar on how they built raven next week. License and price after Dec 31 not stated. Site not accessible, limited details."
   },
   {
-   "title": "Raven-1: a model that reads your agents' traces to find what broke",
-   "tag": "paid",
-   "tweet_url": "https://x.com/hwchase17/status/2133613793179734497",
+   "title": "Tool search (LangChain): let the agent search for its tools",
+   "tag": "open source",
+   "tweet_url": "https://x.com/sydneyrunkle/status/2133988556414861794",
    "links": [
     {
      "label": "Site",
-     "url": "https://events.langchain.com/webinar/evaluating-agent-trajectories-with-raven-1/"
+     "url": "https://docs.langchain.com/oss/python/langchain/middleware/built-in#tool-search"
     }
    ],
-   "what": "A 'trajectory model': a small model specialized in analyzing agent logs (every message, tool call and result). Put simply, an auditor that rereads your agent's 6 hours of work and tells you where it went wrong, for almost nothing.",
-   "how": "Two stages (per tweets relayed by Harrison Chase). 1) A 70M-parameter mini-model cuts the trace into 128-token chunks and keeps only those relevant to your question (e.g. a 23,300-token trace reduced to 1,400: it keeps messages, tool calls and test results and drops file contents). 2) A bigger mixture-of-experts model (based on Qwen; only part of the model activates per token, so it is cheaper) reads that summary and answers, citing the exact passages. Handles traces up to 5 million tokens.",
-   "who": "Judging every run with a frontier model is too expensive, so teams only check a sample. LangChain's numbers: a score of 77.3 for $1.14 per 1,000 traces, versus 85.3 for $497 with Opus 5.5. Practical use: point Raven-1 at your Claude Code/Codex sessions (already saved locally) and ask 'which preferences do I keep repeating? where did a skill fail?', then turn the answers into shared rules. One user says it beats their previous LLM-as-a-judge 5x.",
-   "try": "In LangSmith or on OpenRouter, free until January 1, 2027; no self-hosting yet. Webinar December 22 at 10 AM PT. Site not reachable from the run, details limited to tweets."
+   "what": "A middleware (a module plugged between your agent and the model to change what passes through) that lets the agent discover its tools on demand. In plain terms, instead of handing the agent the whole tool catalog, you give it a search engine for tools.",
+   "how": "1) You mark some tools as deferred (defer_loading). 2) The model initially only sees a tool_search tool. 3) When it needs something, it searches (BM25 keywords by default, or by meaning with embeddings, numeric representations of a text's meaning) and gets up to 5 tools. 4) Those tools are added for the next calls. A dispatch mode keeps the tool list unchanged to preserve prompt caching (cheap reuse of an already-seen prompt prefix), and a native mode uses Anthropic's or OpenAI's server-side search.",
+   "who": "Every tool definition takes room in the context window (the model's working memory). With 100 tools the agent is drowned before it starts. @hwchase17 adds that persistent, long-running agents have even more tools, so this is key for them.",
+   "try": "Open source, langchain>=1.6.0, in beta, works with any model."
   },
   {
-   "title": "Compound Engineering /afg: an autonomous mode that runs a repo",
-   "tag": "open source",
-   "tweet_url": "https://x.com/trevin/status/2132854582141145277",
-   "links": [
-    {
-     "label": "Repo",
-     "url": "https://github.com/EveryInc/compound-engineering-plugin"
-    }
-   ],
-   "what": "A plugin of 39 skills for coding agents (Claude Code, Cursor, Codex and 14 hosts in total) that organizes work as a loop: brainstorm, plan, build, review, then write down what was learned so the next task benefits. Version 3.41 adds /afg: the agent chooses what to work on next.",
-   "how": "/lfg does the one task you name; /afg fixes a broken main, works through bugs and the PR backlog, bumps dependencies, and tests and reviews the exact commit. Key point: the agent does not decide what merges. A deterministic script (a regular program, no AI) reads your settings plus the GitHub state and allows or denies it. Anything touching permissions, secrets, billing, migrations and releases waits for a human. Each run ends with a short digest. Bonus: ce-retro audits your CLAUDE.md for useless or stale rules.",
-   "who": "Letting an agent run unattended without handing it the keys to the house. The 'AI proposes, a script decides' pattern is worth copying in ops automations.",
-   "try": "MIT license; /plugin install compound-engineering in Claude Code."
-  },
-  {
-   "title": "Amp: patching a security hole with a routine of agents",
+   "title": "CVE Remediation Workstream (Factory): agents that fix security flaws",
    "tag": "paid",
-   "tweet_url": "https://x.com/_KevinSmith/status/2133639616531927543",
-   "links": [
-    {
-     "label": "Site",
-     "url": "https://ampcode.com"
-    }
-   ],
-   "what": "An Amp user (Sourcegraph's coding agent) asked their agent, the night before a vulnerability was announced: schedule a routine that checks the hole as soon as it is out, sees if we are vulnerable, patches our systems, and spins up Opus 5.5 subthreads to check and patch other projects.",
-   "how": "A scheduled task (routine) that wakes up at the right time, plus a main agent that delegates to sub-agents (subthreads), one per project. Result according to them: 'never had such a smooth security remediation'. Context: a Node vulnerability rated 9.8/10 (RCE: someone can run code on your server).",
-   "who": "A concrete ops case: monitoring plus action plus parallel work, with no human coordinating. The same can be done with Claude Code scheduled tasks.",
-   "try": "Amp is paid; this is not a dedicated feature, just a way of using it."
+   "tweet_url": "https://x.com/factory/status/2133969948087300419",
+   "links": [],
+   "what": "A shared space where engineers and Factory's agents (the Droids) handle the vulnerability lifecycle together. A CVE is a public security flaw with an official number.",
+   "how": "According to @dexhorthy, the idea is to take EVERY CVE and have it analyzed, reproduced (POC, proof the flaw is exploitable), fixed, then submitted as a PR (a proposed code change) with no human. That needs isolated environments at scale (one sandbox per task), persistent orchestration (a conductor tracking tasks over time), event-driven sessions (a new CVE wakes an agent) and the ability to swap models across providers. Factory packages all this: you spend 5 minutes saying which sources to monitor.",
+   "who": "AI finds flaws faster, so fixing must keep pace. A good example of agents working as a team on a real company process. Same idea at Amp: @twilling__ read about a CVE on his phone, ran a prompt in the Amp app, and within minutes had the affected surface, PRs and a Slack post.",
+   "try": "Factory product, price not stated. Site not accessible, limited details."
   },
   {
-   "title": "Bombadil: a bot that tries to break your web app",
+   "title": "Unity Ontology (Databricks): a shared company data map for agents",
    "tag": "open source",
-   "tweet_url": "https://x.com/AntithesisHQ/status/2133598916834635831",
-   "links": [
-    {
-     "label": "Repo",
-     "url": "https://github.com/antithesishq/bombadil"
-    }
-   ],
-   "what": "A property-based testing tool for web and terminal UIs: it explores your app on its own and checks rules you defined. Version 0.9 adds experimental support for the Ladybird browser.",
-   "how": "Instead of testing specific examples, you write properties (rules that must always hold, e.g. 'no page shows a 500 error'), and the bot generates thousands of random paths (clicks, inputs), checking the rule at each step.",
-   "who": "Useful to test a vibe-coded app without writing 200 tests by hand. Mostly for developers, worth keeping in mind.",
-   "try": "Free, runs locally, in CI or inside Antithesis; docs in the Bombadil manual."
+   "tweet_url": "https://x.com/latentspacepod/status/2133987586263924748",
+   "links": [],
+   "what": "Databricks open-sourced an ontology, a structured dictionary of company concepts (customer, order, contract) and how they relate. In plain terms, a subway map of your data that all your agents share.",
+   "how": "The ontology acts as a context layer: instead of each agent guessing what a column like cust_id_v2 means, it reads the shared definition. It feeds Genie, Databricks' assistant that answers questions about your data in natural language. CTO Matei Zaharia says these context layers are increasingly the bottleneck for enterprise AI.",
+   "who": "Agents are often blocked not by intelligence but because they do not understand internal data. Relevant for any company wanting to plug agents into its CRM, finance and so on. The Latent Space episode also compares Snowflake, Palantir, Microsoft and NVIDIA in this market.",
+   "try": "Open source according to Databricks; license not checked. Site not accessible, limited details."
+  },
+  {
+   "title": "Quail: query your agent traces in SQL, right in your database",
+   "tag": null,
+   "tweet_url": "https://x.com/sh_reya/status/2134056461512651117",
+   "links": [],
+   "what": "Quail can now read your data directly in your database (ClickHouse, Postgres, SQLite) through ADBC or ODBC, two standard connectors for databases.",
+   "how": "Example given: your agent traces are stored in ClickHouse and you want to know which runs got stuck in retry loops, why, and what broke. Quail answers it in a single SQL query (per the tweet's screenshot).",
+   "who": "Analyzing thousands of traces by hand is impossible; this complements raven-1 (grading) with analysis (understanding). Mostly for teams that already store traces in a database.",
+   "try": "Status, license and price not stated in the tweet."
   }
  ]
 }

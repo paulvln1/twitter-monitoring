@@ -62,6 +62,15 @@
   "photo": "https://pbs.twimg.com/profile_images/2122809954092609536/FKrEkgJE_400x400.jpg",
   "profile_url": "https://x.com/abyssroku"
  },
+ "adamholtererer": {
+  "bio": "taking dominion of AI",
+  "display_name": "Adam Holter",
+  "fetched_at": "2026-12-19",
+  "followers": 33579,
+  "handle": "AdamHoltererer",
+  "photo": "https://pbs.twimg.com/profile_images/2093828048684544001/5JR0MimQ_400x400.jpg",
+  "profile_url": "https://x.com/AdamHoltererer"
+ },
  "adamwathan": {
   "bio": "Building at @shopify. Creator of @tailwindcss. Listener of Slayer. Austin 3:16.",
   "display_name": "Adam Wathan",
@@ -376,6 +385,15 @@
   "handle": "build",
   "photo": "https://pbs.twimg.com/profile_images/1970182748146180096/dhZeXi_X_400x400.jpg",
   "profile_url": "https://x.com/build"
+ },
+ "builtbyjustin": {
+  "bio": "founder https://t.co/bvy5mtnCcQ, former co-founder & CTO @StrongDM",
+  "display_name": "Justin McCarthy",
+  "fetched_at": "2026-12-19",
+  "followers": 693,
+  "handle": "BuiltByJustin",
+  "photo": "https://pbs.twimg.com/profile_images/1475577699179528196/r01AF2sV_400x400.jpg",
+  "profile_url": "https://x.com/BuiltByJustin"
  },
  "caspar_br": {
   "bio": "Building Managed Agents at @LangChain 🇦🇺",
@@ -827,6 +845,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1825249048791597056/CLbMX6Jc_400x400.jpg",
   "profile_url": "https://x.com/harryjwang"
  },
+ "heyneighbor": {
+  "bio": "Neighborhood Maxxer, Midwest mom in a California dad bod",
+  "display_name": "McBain",
+  "fetched_at": "2026-12-19",
+  "followers": 5486,
+  "handle": "heyneighbor",
+  "photo": "https://pbs.twimg.com/profile_images/2077449786622652416/dczmEtz7_400x400.jpg",
+  "profile_url": "https://x.com/heyneighbor"
+ },
  "hmemcpy": {
   "bio": "Building in Rust 🦀 (btw)\n\nPersonal shit on Threads (igal.tabachnik, ру/עב)",
   "display_name": "Igal Tabachnik",
@@ -952,6 +979,15 @@
   "handle": "jatingargiitk",
   "photo": "https://pbs.twimg.com/profile_images/1952960189960777728/M7D00sTu_400x400.jpg",
   "profile_url": "https://x.com/jatingargiitk"
+ },
+ "jeffreyhuber": {
+  "bio": "look for surprises",
+  "display_name": "Jeff Huber",
+  "fetched_at": "2026-12-19",
+  "followers": 13252,
+  "handle": "jeffreyhuber",
+  "photo": "https://pbs.twimg.com/profile_images/2115148325691559936/Il8olzz3_400x400.jpg",
+  "profile_url": "https://x.com/jeffreyhuber"
  },
  "joelhooks": {
   "bio": "lvl 16 half-orc nerd 🍄💀🌈 independent AI researcher https://t.co/uwjF87I7m9 🐀",
@@ -1961,6 +1997,15 @@
   "photo": "https://pbs.twimg.com/profile_images/2127118145047404544/GFLcniq0_400x400.jpg",
   "profile_url": "https://x.com/threepointone"
  },
+ "thsottiaux": {
+  "bio": "Codex & ChatGPT @OpenAI",
+  "display_name": "Tibo",
+  "fetched_at": "2026-12-19",
+  "followers": 1187111,
+  "handle": "thsottiaux",
+  "photo": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_400x400.jpg",
+  "profile_url": "https://x.com/thsottiaux"
+ },
  "timsweeneyepic": {
   "bio": "Epic Games founder and CEO.",
   "display_name": "Tim Sweeney",
@@ -2060,6 +2105,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1839478881562320896/9p0yeW8K_400x400.jpg",
   "profile_url": "https://x.com/verrsane"
  },
+ "vtrivedy10": {
+  "bio": "applied research @LangChain Labs, prev @awscloud, phd cv @templeuniv",
+  "display_name": "Viv",
+  "fetched_at": "2026-12-19",
+  "followers": 17576,
+  "handle": "Vtrivedy10",
+  "photo": "https://pbs.twimg.com/profile_images/1805079750873923584/7sTh63Eo_400x400.jpg",
+  "profile_url": "https://x.com/Vtrivedy10"
+ },
  "wesbos": {
   "bio": "Fullstack Dev ❯ @SyntaxFM  Youtuber ❯  AI Enjoyer  ❯  Hardware Tinkerer  ❯  Posts 🔥 Tips",
   "display_name": "Wes Bos",
@@ -2077,6 +2131,15 @@
   "handle": "xeophon",
   "photo": "https://pbs.twimg.com/profile_images/1708143515824168960/JeSwb2wy_400x400.jpg",
   "profile_url": "https://x.com/xeophon"
+ },
+ "xthanpocock": {
+  "bio": "Consulting on tech and AI to drive growth for orgs in Australia, with a focus on security and governance.",
+  "display_name": "ethan pocock",
+  "fetched_at": "2026-12-19",
+  "followers": 75,
+  "handle": "xthanpocock",
+  "photo": "https://pbs.twimg.com/profile_images/2078124839408394240/kAORy-94_400x400.jpg",
+  "profile_url": "https://x.com/xthanpocock"
  },
  "yacinemtb": {
   "bio": "RL, robots, embedded, simulators. prev eng @ x, stripe. 6'3 (height)\n\ntensorpunk, Father 2u2\n\nsubscribe to read my blog!",

@@ -1,13 +1,13 @@
 {
  "badlogicgames": {
-  "text": "Conversation with @GeoffreyHuntley, a short reply (\"we all are\").",
-  "tweet_id": "2133180873147351450",
-  "date": "2026-12-17"
+  "text": "Conversation with @dexhorthy about cursed tech combinations.",
+  "tweet_id": "2134015575953379545",
+  "date": "2026-12-19"
  },
  "hammer_mt": {
-  "text": "Conversation with @HamelHusain about where the fast money in AI is now.",
-  "tweet_id": "2133612743617921448",
-  "date": "2026-12-17"
+  "text": "Conversation with @GeoffreyHuntley about spending tokens wisely instead of at absurd levels.",
+  "tweet_id": "2133702862924333420",
+  "date": "2026-12-18"
  },
  "sydneyrunkle": {
   "text": "Lessons learned building proactive agents that react to live events and schedule their own work; memory and UX are key.",
@@ -15,9 +15,9 @@
   "date": "2026-11-17"
  },
  "theo": {
-  "text": "Conversation with @GeoffreyHuntley, a one-word reply.",
-  "tweet_id": "2133366951640784949",
-  "date": "2026-12-17"
+  "text": "@jxnlco offers him credits to stream vibe coding.",
+  "tweet_id": "2134064687239274855",
+  "date": "2026-12-18"
  },
  "caspar_br": {
   "text": "Notes summarizing a 42-minute white paper recommended for anyone building agents.",
@@ -30,9 +30,9 @@
   "date": "2026-12-06"
  },
  "poteto": {
-  "text": "Conversation with @dexhorthy and @GeoffreyHuntley about build infra and counting PRs as a metric.",
-  "tweet_id": "2133398629218210138",
-  "date": "2026-12-17"
+  "text": "@jxnlco offers him credits to stream vibe coding.",
+  "tweet_id": "2134063598297350455",
+  "date": "2026-12-18"
  },
  "simonw": {
   "text": "Conversation with @kieranklaassen about what a team built in a few weeks.",
@@ -55,14 +55,14 @@
   "date": "2026-12-12"
  },
  "gergelyorosz": {
-  "text": "Speaker lineup for The Pragmatic Summit, 10 Feb in San Francisco, including @HamelHusain.",
-  "tweet_id": "2133240931071467773",
-  "date": "2026-12-17"
+  "text": "Conversation with @mitsuhiko comparing Anthropic's and SpaceX's market caps.",
+  "tweet_id": "2134042302557352029",
+  "date": "2026-12-18"
  },
  "grok": {
-  "text": "Conversation with @dexhorthy about a Grok-generated reply he found poor.",
-  "tweet_id": "2130735164703617246",
-  "date": "2026-12-09"
+  "text": "@GeoffreyHuntley quizzes Grok about Woolworths IT outsourcing and the CEO's bonus.",
+  "tweet_id": "2134056366310408440",
+  "date": "2026-12-19"
  },
  "zeeg": {
   "text": "Conversation with @steipete about a shadow market for some tools.",
@@ -110,9 +110,9 @@
   "date": "2026-12-17"
  },
  "quinnypig": {
-  "text": "Conversation with @GeoffreyHuntley about using Nix as an easier way to manage machine config.",
-  "tweet_id": "2131609558611370424",
-  "date": "2026-12-12"
+  "text": "Short exchange with @GeoffreyHuntley about following his posts.",
+  "tweet_id": "2134090782391112081",
+  "date": "2026-12-19"
  },
  "rasbt": {
   "text": "Conversation with @CompleteSkeptic about whether GPT-4.5 and GPT-5.5 had similar pretraining capabilities.",
@@ -180,9 +180,9 @@
   "date": "2026-12-08"
  },
  "langchain": {
-  "text": "Webinar on Dec 22 about raven-1, a model evaluating long agent trajectories at ~90% of Opus 5.5 accuracy, far cheaper.",
-  "tweet_id": "2133681612789547050",
-  "date": "2026-12-17"
+  "text": "raven-1, LangChain's agent-trajectory grading model, is on Vercel AI Gateway, free through Dec 31.",
+  "tweet_id": "2133999294793306589",
+  "date": "2026-12-18"
  },
  "timsweeneyepic": {
   "text": "Criticizes a proposed KYC requirement for open-weights models as \"the definition of not open\".",
@@ -215,9 +215,9 @@
   "date": "2026-12-04"
  },
  "nateberkopec": {
-  "text": "Conversation with @kieranklaassen, a short reply.",
-  "tweet_id": "2133665490069553463",
-  "date": "2026-12-17"
+  "text": "Conversation with @kieranklaassen about something being very cookie cutter.",
+  "tweet_id": "2133762806533239272",
+  "date": "2026-12-18"
  },
  "danshipper": {
   "text": "Conversation with @CompleteSkeptic, a short joking reply.",
@@ -375,9 +375,9 @@
   "date": "2026-12-03"
  },
  "lennysan": {
-  "text": "Joke: looking at someone's vibe-coded app is like looking at photos of their kids.",
-  "tweet_id": "2132592082573521062",
-  "date": "2026-12-14"
+  "text": "Conversation with @swyx about job titles for AI builders (\"AI engineer erasure\").",
+  "tweet_id": "2120334478044520683",
+  "date": "2026-12-18"
  },
  "lulumeservey": {
   "text": "Conversation with @dbreunig about attempts that fall apart when several examples are compared side by side.",
@@ -385,9 +385,9 @@
   "date": "2026-12-02"
  },
  "morganlinton": {
-  "text": "Conversation with @swyx about Latent Space covering a story live as it develops.",
-  "tweet_id": "2133234098848342025",
-  "date": "2026-12-16"
+  "text": "Short exchange with @HamelHusain.",
+  "tweet_id": "2133964402940674481",
+  "date": "2026-12-18"
  },
  "mvanhorn": {
   "text": "Conversation with @kieranklaassen, joking that some people praising a model probably work at OpenAI.",
@@ -465,9 +465,9 @@
   "date": "2026-12-04"
  },
  "hmemcpy": {
-  "text": "Conversation with @sqs about Amp's Cmd+J shortcut and working with the sidebar closed.",
-  "tweet_id": "2132909430220206298",
-  "date": "2026-12-15"
+  "text": "Conversation with @sqs: the $100 Amp plan he asked for is now live.",
+  "tweet_id": "2078231123658781112",
+  "date": "2026-12-19"
  },
  "martin_casado": {
   "text": "Conversation with @dexhorthy, a short joking exchange.",
@@ -530,9 +530,9 @@
   "date": "2026-12-15"
  },
  "xeophon": {
-  "text": "Joke that evals research means digging into Linux kernel differences; prefers partial over strict scoring.",
-  "tweet_id": "2133362151553372201",
-  "date": "2026-12-17"
+  "text": "Conversation with @HamelHusain about benchmark makers asking for quality checks.",
+  "tweet_id": "2133954244021809587",
+  "date": "2026-12-18"
  },
  "dboskovic": {
   "text": "Conversation with @dexhorthy, who asks what gave something away.",
@@ -540,9 +540,9 @@
   "date": "2026-12-07"
  },
  "matsonj": {
-  "text": "Conversation with @HamelHusain about issues he finds typical across AI benchmarks.",
-  "tweet_id": "2129785914406969359",
-  "date": "2026-12-07"
+  "text": "Discloses that MotherDuck sponsors hotdogbench, in a thread on benchmark funding.",
+  "tweet_id": "2133961205111026174",
+  "date": "2026-12-18"
  },
  "mattbergland": {
   "text": "Casual conversation with @GeoffreyHuntley about sports culture in Australia.",
@@ -570,8 +570,8 @@
   "date": "2026-12-06"
  },
  "thdxr": {
-  "text": "Conversation with @dexhorthy, a reply with a link.",
-  "tweet_id": "2133749882422997384",
+  "text": "Conversation with @mitchellh: building should take closer to a week than a year, but speed alone gives bad software.",
+  "tweet_id": "2133963814433386666",
   "date": "2026-12-18"
  },
  "stefania_druga": {
@@ -600,9 +600,9 @@
   "date": "2026-12-08"
  },
  "robinebers": {
-  "text": "Conversation with @sqs asking whether Devin supports bring-your-own-key inference.",
-  "tweet_id": "2131587350732161213",
-  "date": "2026-12-12"
+  "text": "Praises the care Amp puts into small product details.",
+  "tweet_id": "2133864513342476748",
+  "date": "2026-12-18"
  },
  "shrekoverflow": {
   "text": "Conversation with @dexhorthy; a supportive personal reply.",
@@ -665,9 +665,9 @@
   "date": "2026-12-09"
  },
  "__alpoge__": {
-  "text": "Links to Anthropic's updated risk reports on alignment and automated AI R&D.",
-  "tweet_id": "2131186909070385614",
-  "date": "2026-12-11"
+  "text": "Explains why Claude has had safeguards on cryptography and related math for several weeks.",
+  "tweet_id": "2134034224642773475",
+  "date": "2026-12-18"
  },
  "baconbrix": {
   "text": "Snippet enabling Liquid Glass widget backgrounds via a private Apple WidgetKit class.",
@@ -720,8 +720,8 @@
   "date": "2026-12-11"
  },
  "dimillian": {
-  "text": "Shows a near-photorealistic game scene built with GPT-6.3 Astra in his project Afterlight.",
-  "tweet_id": "2133803767246275050",
+  "text": "New version of his ChatGPT-hosted site is live, with new visuals and better performance.",
+  "tweet_id": "2133934859907223618",
   "date": "2026-12-18"
  },
  "dkundel": {
@@ -745,9 +745,9 @@
   "date": "2026-12-11"
  },
  "openai": {
-  "text": "OpenAI Enterprise Signals report: frontier firms 7x more likely to use agents for browser or computer use.",
-  "tweet_id": "2132901997800239446",
-  "date": "2026-12-16"
+  "text": "Launches GPT-Live-1.2: voice model with live video, screen sharing, better reasoning and 15 new voices.",
+  "tweet_id": "2133960979360985268",
+  "date": "2026-12-18"
  },
  "rayfernando1337": {
   "text": "Conversation with @dexhorthy, a short reply.",
@@ -775,9 +775,9 @@
   "date": "2026-12-12"
  },
  "deepfates": {
-  "text": "Conversation with @swyx about live chat being for entertainment and validation rather than insight.",
-  "tweet_id": "2133457773149233297",
-  "date": "2026-12-17"
+  "text": "Conversation with @swyx comparing an event to his AI Engineer World's Fair.",
+  "tweet_id": "2133678522564768093",
+  "date": "2026-12-18"
  },
  "harishbalasubr": {
   "text": "Conversation with @hwchase17 and @sydneyrunkle about model routing (frontier main agent, cheaper subagents) and taste.",
@@ -915,9 +915,9 @@
   "date": "2026-12-14"
  },
  "samwhoo": {
-  "text": "Conversation with @mitsuhiko joking about paying for AI tokens from retirement money.",
-  "tweet_id": "2133203116908589511",
-  "date": "2026-12-16"
+  "text": "Conversation with @sqs about whispering vs speaking for voice input to Amp.",
+  "tweet_id": "2133845352646389818",
+  "date": "2026-12-18"
  },
  "shashikant86": {
   "text": "Conversation with @sydneyrunkle (light banter).",
@@ -980,9 +980,9 @@
   "date": "2026-12-16"
  },
  "0interestrates": {
-  "text": "Conversation with @swyx about a take he calls good locally but bad globally (intentionality is dying).",
-  "tweet_id": "2133278773533700578",
-  "date": "2026-12-17"
+  "text": "Shares Christmas presents for his niece and nephew, a nod to @HamelHusain.",
+  "tweet_id": "2134049603683324054",
+  "date": "2026-12-18"
  },
  "adamwathan": {
   "text": "Conversation with @sqs about Amp workspaces and a Slack Connect-like way to share projects across teams.",
@@ -1020,9 +1020,9 @@
   "date": "2026-12-17"
  },
  "julia_rosenberg": {
-  "text": "Show Me Your Stack episode: 5 ways @jxnlco works with agents (voice journals, agent-written Slacks).",
-  "tweet_id": "2133293050889912585",
-  "date": "2026-12-16"
+  "text": "Video of @jxnlco walking through his multiplayer agent setup inside his team's daily processes.",
+  "tweet_id": "2133995713549803929",
+  "date": "2026-12-18"
  },
  "lundukejournal": {
   "text": "The GIMP project bans all AI-generated contributions (code, text, images).",
@@ -1075,8 +1075,43 @@
   "date": "2026-12-18"
  },
  "latentspacepod": {
-  "text": "Breakdown of Claude Conjectures: 2.3M leads cut to 270, and the grant terms ($120K cash + $100K credits).",
-  "tweet_id": "2133770029657440516",
+  "text": "AINews: three labs ship real-time voice models in three days (Gemini Live Duplex, Inkling, GPT-Live-1.2).",
+  "tweet_id": "2134173114930184389",
+  "date": "2026-12-19"
+ },
+ "adamholtererer": {
+  "text": "Says his ChatGPT usage limit was not cut in half, despite reports.",
+  "tweet_id": "2134045938683707632",
+  "date": "2026-12-18"
+ },
+ "builtbyjustin": {
+  "text": "Conversation with @dexhorthy about meeting up and a recommendation.",
+  "tweet_id": "2134130798056046598",
+  "date": "2026-12-19"
+ },
+ "heyneighbor": {
+  "text": "Conversation with @steipete about resumes being standard for designers at big companies.",
+  "tweet_id": "2134059001185010080",
+  "date": "2026-12-19"
+ },
+ "jeffreyhuber": {
+  "text": "Quips \"one must imagine Sisyphus happy\"; @dexhorthy swaps in Astra.",
+  "tweet_id": "2134088846992404516",
+  "date": "2026-12-19"
+ },
+ "thsottiaux": {
+  "text": "Asks what would make teams instantly switch to GPT-6.3 Astra.",
+  "tweet_id": "2134008577266188647",
+  "date": "2026-12-18"
+ },
+ "vtrivedy10": {
+  "text": "Conversation with @dexhorthy about model routing for CVE remediation agents.",
+  "tweet_id": "2134047708386148535",
+  "date": "2026-12-18"
+ },
+ "xthanpocock": {
+  "text": "Conversation with @sqs about a similar implementation idea.",
+  "tweet_id": "2133857912292577782",
   "date": "2026-12-18"
  }
 }
