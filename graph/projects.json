@@ -1,60 +1,55 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "projects": [
   {
-   "title": "raven-1 (LangChain): a model whose only job is grading your agents",
-   "tag": "paid",
-   "tweet_url": "https://x.com/LangChain/status/2133999294793306589",
-   "links": [],
-   "what": "LangChain's first in-house model, specialized in evaluating agent trajectories. In plain terms, an automatic grader that rereads everything an agent did and says whether it was done well.",
-   "how": "A trajectory (or trace) is the full log of an agent run: every message, tool call and result. raven-1 reads up to 5M tokens at once, so the whole trace without truncating or summarizing it, then scores it. It is called in one line through the Vercel AI Gateway (a single access point to many models).",
-   "who": "Today, having a large model grade a trace is so expensive that teams only check a sample. According to @KrishBakshi_, raven-1 reaches about 90% of Opus 5.5's accuracy at 450x lower cost ($1.14 vs $497 per 1,000 traces), so you can check everything. Useful as soon as you run agents in production (support, ops) and want to catch bad runs.",
-   "try": "Available on Vercel AI Gateway, free through December 31; LangChain webinar on how they built raven next week. License and price after Dec 31 not stated. Site not accessible, limited details."
-  },
-  {
-   "title": "Tool search (LangChain): let the agent search for its tools",
+   "title": "Persistent agent patterns: the recipe for an agent living in Slack",
    "tag": "open source",
-   "tweet_url": "https://x.com/sydneyrunkle/status/2133988556414861794",
+   "tweet_url": "https://x.com/LangChain/status/2134340459669397504",
    "links": [
     {
      "label": "Site",
-     "url": "https://docs.langchain.com/oss/python/langchain/middleware/built-in#tool-search"
+     "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents"
     }
    ],
-   "what": "A middleware (a module plugged between your agent and the model to change what passes through) that lets the agent discover its tools on demand. In plain terms, instead of handing the agent the whole tool catalog, you give it a search engine for tools.",
-   "how": "1) You mark some tools as deferred (defer_loading). 2) The model initially only sees a tool_search tool. 3) When it needs something, it searches (BM25 keywords by default, or by meaning with embeddings, numeric representations of a text's meaning) and gets up to 5 tools. 4) Those tools are added for the next calls. A dispatch mode keeps the tool list unchanged to preserve prompt caching (cheap reuse of an already-seen prompt prefix), and a native mode uses Anthropic's or OpenAI's server-side search.",
-   "who": "Every tool definition takes room in the context window (the model's working memory). With 100 tools the agent is drowned before it starts. @hwchase17 adds that persistent, long-running agents have even more tools, so this is key for them.",
-   "try": "Open source, langchain>=1.6.0, in beta, works with any model."
+   "what": "A guide (with copyable code) to building an agent that runs continuously in Slack instead of waiting to be asked. In short, the difference between an intern you must brief for every task and an assistant who follows your files on their own.",
+   "how": "Six composable building blocks on LangSmith Managed Agents: 1) Watch mode: the agent reads every message in a channel and decides by itself whether it has something useful to say, otherwise it replies [quiet]. 2) Goals: a long task (e.g. scheduling a meeting with Alice and Bob) is stored as a memory file with status, current state, next step and completion condition. 3) Skills: recurring routines (e.g. a 7:30 weekday morning brief) are shared recipe cards for the whole team, so one improvement benefits everyone. 4) Heartbeat: an hourly automatic wake-up that moves goals forward, with a guardrail of at most one unsolicited offer per 24 hours and 7 days of silence if it goes unanswered. 5) Dreaming: during the day the agent jots notes into a buffer; at night a job sorts, deduplicates and files them into long-term memory. 6) Agent swarm: the main agent delegates to async subagents (a researcher that cites sources, a fresh-eyes reviewer, a clone that picks up the conversation) while it keeps answering you.",
+   "who": "This is exactly the architecture of an ops agent inside a company. Even without LangSmith, the rules (attention budget, file-based memory, goal status) can be reused in any agent you vibe code.",
+   "try": "LangSmith Managed Agents is free for new users until 12/31; the article's code can be copied. Relayed by @hwchase17 and @sydneyrunkle."
   },
   {
-   "title": "CVE Remediation Workstream (Factory): agents that fix security flaws",
+   "title": "raven-1: a model that grades your agents' work",
    "tag": "paid",
-   "tweet_url": "https://x.com/factory/status/2133969948087300419",
-   "links": [],
-   "what": "A shared space where engineers and Factory's agents (the Droids) handle the vulnerability lifecycle together. A CVE is a public security flaw with an official number.",
-   "how": "According to @dexhorthy, the idea is to take EVERY CVE and have it analyzed, reproduced (POC, proof the flaw is exploitable), fixed, then submitted as a PR (a proposed code change) with no human. That needs isolated environments at scale (one sandbox per task), persistent orchestration (a conductor tracking tasks over time), event-driven sessions (a new CVE wakes an agent) and the ability to swap models across providers. Factory packages all this: you spend 5 minutes saying which sources to monitor.",
-   "who": "AI finds flaws faster, so fixing must keep pace. A good example of agents working as a team on a real company process. Same idea at Amp: @twilling__ read about a CVE on his phone, ran a prompt in the Amp app, and within minutes had the affected surface, PRs and a Slack post.",
-   "try": "Factory product, price not stated. Site not accessible, limited details."
+   "tweet_url": "https://x.com/waxcredit/status/2134155329500070255",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories"
+    }
+   ],
+   "what": "A specialized model that rereads the full history of an agent session (the trajectory) and answers questions like \"was the user frustrated?\" or \"did the agent loop?\". In short, a cheap automatic quality inspector for 100% of runs.",
+   "how": "A trajectory is the chronological list of all human, AI and tool messages, subagents included. These histories often exceed hundreds of thousands of tokens (up to 6.6M at LangChain). A large general model is too expensive to reread them all, so teams only check a sample. raven-1 reads trajectories of millions of tokens, answers several questions in one pass, and returns evidence spans: the exact passages that justify its answer, so you can click straight to the right message.",
+   "who": "Anyone running agents in production who wants to know what they actually do. Announced figures (internal benchmark): about 90% of Opus 5.5's accuracy at roughly 450x lower cost ($1.14 per 1,000 trajectories).",
+   "try": "Free until 12/31/2026 in LangSmith Online Evaluators and on OpenRouter; then $0.00075 per request + $0.0025 per million input tokens."
   },
   {
-   "title": "Unity Ontology (Databricks): a shared company data map for agents",
+   "title": "Skydive (OpenAI): the AI that takes control of your PC",
+   "tag": "paid",
+   "tweet_url": "https://x.com/drahirt/status/2134428171705709049",
+   "links": [],
+   "what": "A computer use agent from OpenAI (it sees the screen and drives the mouse and keyboard). Streamer xQc let it drive FL Studio to make a beat, give him singing lessons and play his game.",
+   "how": "The agent looks at the screen (and listens to voice), decides the next action, clicks or types, looks at the result, and repeats. A \"streamer mode\" was just added to hide sensitive information on screen.",
+   "who": "Automating software that has no API. But the demo also shows the risk: a viewer paid a $5 donation read aloud by TTS to order Skydive to restart the PC, which is live prompt injection. @SullyOmarr: the first real wow moment in a long time, but still buggy and very token-hungry.",
+   "try": "Gradual access. According to an OpenAI employee, no video or audio is retained or used for training. No official page read, details limited to tweets."
+  },
+  {
+   "title": "An email sorter trained on your own Gmail behavior (DSPy)",
    "tag": "open source",
-   "tweet_url": "https://x.com/latentspacepod/status/2133987586263924748",
+   "tweet_url": "https://x.com/dbreunig/status/2132241893618798627",
    "links": [],
-   "what": "Databricks open-sourced an ontology, a structured dictionary of company concepts (customer, order, contract) and how they relate. In plain terms, a subway map of your data that all your agents share.",
-   "how": "The ontology acts as a context layer: instead of each agent guessing what a column like cust_id_v2 means, it reads the shared definition. It feeds Genie, Databricks' assistant that answers questions about your data in natural language. CTO Matei Zaharia says these context layers are increasingly the bottleneck for enterprise AI.",
-   "who": "Agents are often blocked not by intelligence but because they do not understand internal data. Relevant for any company wanting to plug agents into its CRM, finance and so on. The Latent Space episode also compares Snowflake, Palantir, Microsoft and NVIDIA in this market.",
-   "try": "Open source according to Databricks; license not checked. Site not accessible, limited details."
-  },
-  {
-   "title": "Quail: query your agent traces in SQL, right in your database",
-   "tag": null,
-   "tweet_url": "https://x.com/sh_reya/status/2134056461512651117",
-   "links": [],
-   "what": "Quail can now read your data directly in your database (ClickHouse, Postgres, SQLite) through ADBC or ODBC, two standard connectors for databases.",
-   "how": "Example given: your agent traces are stored in ClickHouse and you want to know which runs got stuck in retry loops, why, and what broke. Quail answers it in a single SQL query (per the tweet's screenshot).",
-   "who": "Analyzing thousands of traces by hand is impossible; this complements raven-1 (grading) with analysis (understanding). Mostly for teams that already store traces in a database.",
-   "try": "Status, license and price not stated in the tweet."
+   "what": "Experience report from Drew Breunig: a program that sorts his emails, trained on what he actually reads and replies to in Gmail.",
+   "how": "With DSPy (an open source library), you don't write the prompt yourself: you describe the task plus examples, and an optimizer automatically searches for the best prompt. His point: you can plug a new optimizer into an old program and re-evaluate it easily, on a holdout (emails set aside that the model never saw, for an honest score).",
+   "who": "A very concrete ops case (inbox or support ticket triage). Takeaway: your history of actions is a free training dataset.",
+   "try": "DSPy is open source and free; no project repo shared in the tweet."
   }
  ]
 }

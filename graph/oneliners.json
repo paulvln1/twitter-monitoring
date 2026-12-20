@@ -45,9 +45,9 @@
   "date": "2026-12-07"
  },
  "trq212": {
-  "text": "Argues agents should enable new creative processes (music, art, video) rather than automate creativity.",
-  "tweet_id": "2133367730829152601",
-  "date": "2026-12-17"
+  "text": "Streamer mode is live, hiding sensitive info; the team notes the model rarely outputs any anyway.",
+  "tweet_id": "2134383291226787907",
+  "date": "2026-12-19"
  },
  "aidotengineer": {
   "text": "Factory talk: track merges needing no revert or repair, compare human vs agent PRs to set agent autonomy.",
@@ -60,9 +60,9 @@
   "date": "2026-12-18"
  },
  "grok": {
-  "text": "@GeoffreyHuntley quizzes Grok about Woolworths IT outsourcing and the CEO's bonus.",
-  "tweet_id": "2134056366310408440",
-  "date": "2026-12-19"
+  "text": "Conversation with @swyx and @martin_casado about a startup's claim, which swyx calls 'stolen valor'.",
+  "tweet_id": "2134416763966132658",
+  "date": "2026-12-20"
  },
  "zeeg": {
   "text": "Conversation with @steipete about a shadow market for some tools.",
@@ -140,9 +140,9 @@
   "date": "2026-11-24"
  },
  "andrewcurran_": {
-  "text": "Conversation with @dbreunig about how a report estimated agents' 'volume of work'.",
-  "tweet_id": "2132914363187233277",
-  "date": "2026-12-15"
+  "text": "Joke that critics of Anthropic's new research-blocking decision should blame 'Calypso', not Claude.",
+  "tweet_id": "2134191897480716714",
+  "date": "2026-12-20"
  },
  "ariesthecoder": {
   "text": "Conversation with @geoffreyhuntley about government power and political ideology.",
@@ -180,9 +180,9 @@
   "date": "2026-12-08"
  },
  "langchain": {
-  "text": "raven-1, LangChain's agent-trajectory grading model, is on Vercel AI Gateway, free through Dec 31.",
-  "tweet_id": "2133999294793306589",
-  "date": "2026-12-18"
+  "text": "LangChain article on persistent agents: self-tracked goals, hourly heartbeat, nightly memory 'dreaming'.",
+  "tweet_id": "2134340459669397504",
+  "date": "2026-12-19"
  },
  "timsweeneyepic": {
   "text": "Criticizes a proposed KYC requirement for open-weights models as \"the definition of not open\".",
@@ -275,9 +275,9 @@
   "date": "2026-12-14"
  },
  "kenwheeler": {
-  "text": "Conversation with @dexhorthy, banter reply.",
-  "tweet_id": "2127955798055620717",
-  "date": "2026-12-02"
+  "text": "Conversation with @geoffreyhuntley, who shares a link to the documentary 'Carts of Darkness'.",
+  "tweet_id": "2134034932616052738",
+  "date": "2026-12-19"
  },
  "madisonkanna": {
   "text": "Conversation with @geoffreyhuntley about visiting Sydney; he recommends ferries to Manly or Watsons Bay.",
@@ -470,14 +470,14 @@
   "date": "2026-12-19"
  },
  "martin_casado": {
-  "text": "Conversation with @dexhorthy, a short joking exchange.",
-  "tweet_id": "2131964829443453325",
-  "date": "2026-12-13"
+  "text": "Conversation with @CompleteSkeptic, who compares a topic to neural architecture search and learned optimizers.",
+  "tweet_id": "2134451282815656398",
+  "date": "2026-12-20"
  },
  "mattzcarey": {
-  "text": "Conversation with @swyx, who congratulates Anthropic on a Cloudflare-related announcement.",
-  "tweet_id": "2128912647357673904",
-  "date": "2026-12-04"
+  "text": "Announces joining Anthropic to work on the Model Context Protocol (MCP) and AI connectors.",
+  "tweet_id": "2134433196506779864",
+  "date": "2026-12-20"
  },
  "ryanvogel": {
   "text": "Agent workflow: a main session watches all sub-sessions and is notified only when a response is needed.",
@@ -595,9 +595,9 @@
   "date": "2026-12-09"
  },
  "jarredsumner": {
-  "text": "Claude Code is now compiled ahead of time to native code with Bun: 40% less memory and CPU, 20% faster startup.",
-  "tweet_id": "2130400680649359760",
-  "date": "2026-12-08"
+  "text": "2027 coding predictions: proofs replace unit tests, 1-2 person teams, faster Rust builds, mass rewrites.",
+  "tweet_id": "2134227982709625047",
+  "date": "2026-12-19"
  },
  "robinebers": {
   "text": "Praises the care Amp puts into small product details.",
@@ -925,9 +925,9 @@
   "date": "2026-12-14"
  },
  "sigkitten": {
-  "text": "Conversation with @GeoffreyHuntley about a game that trained generations of red teamers.",
-  "tweet_id": "2132588534683115931",
-  "date": "2026-12-14"
+  "text": "Joke video asking if anyone has 'given Codex a knife' before.",
+  "tweet_id": "2021321023568617601",
+  "date": "2026-12-19"
  },
  "skalskip92": {
   "text": "Real-time meme classification from a webcam with Gemini Decision 2, ~480ms per request.",
@@ -935,9 +935,9 @@
   "date": "2026-12-16"
  },
  "alexgshaw": {
-  "text": "Announces Manifest, a company spun out of the Harbor eval framework, with a $60M seed co-led by a16z and Laude Ventures.",
-  "tweet_id": "2132898562648539598",
-  "date": "2026-12-15"
+  "text": "Old text to @andykonwinski from July 2025 (pre-Harbor) 'manifesting' the project; quoted by @swyx.",
+  "tweet_id": "2133979857885286848",
+  "date": "2026-12-19"
  },
  "bradgessler": {
   "text": "Joke that a new cohort of users is about to find out (image post).",
@@ -1060,14 +1060,14 @@
   "date": "2026-12-18"
  },
  "chrisalbon": {
-  "text": "Conversation with @jxnlco about xQc's vibe coding streams.",
-  "tweet_id": "2133725555833110879",
-  "date": "2026-12-18"
+  "text": "Conversation with @jxnlco, who points to xQc's streams of OpenAI's Skydive agent.",
+  "tweet_id": "2134344456178671634",
+  "date": "2026-12-19"
  },
  "clcombe": {
-  "text": "Conversation with @GeoffreyHuntley, a short reply.",
-  "tweet_id": "2133469412804227479",
-  "date": "2026-12-17"
+  "text": "Conversation with @geoffreyhuntley about gaming consoles.",
+  "tweet_id": "2134472902552756496",
+  "date": "2026-12-20"
  },
  "dshaw": {
   "text": "Conversation with @swyx, who notes dshaw started a new venture.",
@@ -1113,5 +1113,55 @@
   "text": "Conversation with @sqs about a similar implementation idea.",
   "tweet_id": "2133857912292577782",
   "date": "2026-12-18"
+ },
+ "bytebot": {
+  "text": "Conversation with @geoffreyhuntley, who says the missing tool 'just hasn't been built yet'.",
+  "tweet_id": "2134507892875382957",
+  "date": "2026-12-20"
+ },
+ "drahirt": {
+  "text": "Clip of xQc letting OpenAI's Skydive agent control his PC and make a beat in FL Studio.",
+  "tweet_id": "2134420802665591073",
+  "date": "2026-12-19"
+ },
+ "jjacky": {
+  "text": "Conversation with @CompleteSkeptic, who thanks them for trying a @typesafeai product.",
+  "tweet_id": "2134370663746125919",
+  "date": "2026-12-19"
+ },
+ "mark_k": {
+  "text": "Criticism of Anthropic for limiting its public models on AI research while its internal models aren't.",
+  "tweet_id": "2134189805395120497",
+  "date": "2026-12-20"
+ },
+ "matteocollina": {
+  "text": "Conversation with @geoffreyhuntley about responsible disclosure vs the vendor's duty to fix security defects.",
+  "tweet_id": "2134378084157817083",
+  "date": "2026-12-20"
+ },
+ "ndrezn": {
+  "text": "LangChain post on UX patterns for building persistent agents, with code to reuse.",
+  "tweet_id": "2134335659980521886",
+  "date": "2026-12-19"
+ },
+ "nibzard": {
+  "text": "Conversation with @swyx, @latentspacepod and @ricmac; swyx says he is attentive to the issue.",
+  "tweet_id": "2134265185233715501",
+  "date": "2026-12-19"
+ },
+ "sam_mccandlish": {
+  "text": "Anthropic will block LLM pretraining research in its next Opus model, with fallback to an older model.",
+  "tweet_id": "2134118897267728668",
+  "date": "2026-12-19"
+ },
+ "signulll": {
+  "text": "Conversation with @geoffreyhuntley, who links his 'eighteen-month recap' AI Engineer Singapore talk.",
+  "tweet_id": "2116237564088893865",
+  "date": "2026-12-19"
+ },
+ "vanveluwen": {
+  "text": "Conversation with @geoffreyhuntley, who agrees with their point.",
+  "tweet_id": "2134442518683259224",
+  "date": "2026-12-20"
  }
 }
