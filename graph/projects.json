@@ -1,55 +1,70 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "projects": [
   {
-   "title": "Persistent agent patterns: the recipe for an agent living in Slack",
-   "tag": "open source",
-   "tweet_url": "https://x.com/LangChain/status/2134340459669397504",
+   "title": "Raven-1 (LangChain): a model built to grade your agents' work",
+   "tag": "paid",
+   "tweet_url": "https://x.com/hwchase17/status/2134759201042002108",
    "links": [
     {
      "label": "Site",
-     "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents"
+     "url": "https://openrouter.ai/provider/langchain"
     }
    ],
-   "what": "A guide (with copyable code) to building an agent that runs continuously in Slack instead of waiting to be asked. In short, the difference between an intern you must brief for every task and an assistant who follows your files on their own.",
-   "how": "Six composable building blocks on LangSmith Managed Agents: 1) Watch mode: the agent reads every message in a channel and decides by itself whether it has something useful to say, otherwise it replies [quiet]. 2) Goals: a long task (e.g. scheduling a meeting with Alice and Bob) is stored as a memory file with status, current state, next step and completion condition. 3) Skills: recurring routines (e.g. a 7:30 weekday morning brief) are shared recipe cards for the whole team, so one improvement benefits everyone. 4) Heartbeat: an hourly automatic wake-up that moves goals forward, with a guardrail of at most one unsolicited offer per 24 hours and 7 days of silence if it goes unanswered. 5) Dreaming: during the day the agent jots notes into a buffer; at night a job sorts, deduplicates and files them into long-term memory. 6) Agent swarm: the main agent delegates to async subagents (a researcher that cites sources, a fresh-eyes reviewer, a clone that picks up the conversation) while it keeps answering you.",
-   "who": "This is exactly the architecture of an ops agent inside a company. Even without LangSmith, the rules (attention budget, file-based memory, goal status) can be reused in any agent you vibe code.",
-   "try": "LangSmith Managed Agents is free for new users until 12/31; the article's code can be copied. Relayed by @hwchase17 and @sydneyrunkle."
+   "what": "LangChain's first in-house model, trained for one job: reading an agent's full trace (everything it did) and saying what worked or failed. In short, an automatic grader for agent runs, much cheaper than a big general-purpose model.",
+   "how": "A long-running agent produces a trace (or trajectory): the log of every step, every tool call (calling a tool, e.g. 'search the CRM', 'run a test') and every answer. Raven-1 is a model finetuned (an existing model retrained on a specific kind of data) on these traces. It can read traces of several million tokens (up to ~5M according to @CobusGreylingZA) and returns evidence spans: it points to the exact step behind its verdict. LangChain claims 90% of Opus 5.5's accuracy at 450x lower cost (vendor numbers, relayed by @devtoolboxnews). It fits their 'agent lake' idea: a store of agent traces plus compute to query and learn from them.",
+   "who": "When agents work alone for hours (support, ops, code), nobody reads the logs. A cheap judge lets you score 100% of runs instead of reviewing 3 by hand, spot where things break and compare two versions of an agent. It is the quality-control brick of AI in companies.",
+   "try": "Available on OpenRouter, Vercel AI Gateway and LangSmith; free on OpenRouter until December 31. License and post-launch pricing not stated. Site not reachable from the run, details limited."
   },
   {
-   "title": "raven-1: a model that grades your agents' work",
+   "title": "Warp's software factory: online evals that caught a bad model",
    "tag": "paid",
-   "tweet_url": "https://x.com/waxcredit/status/2134155329500070255",
+   "tweet_url": "https://x.com/zachlloydtweets/status/2134697968104001777",
+   "links": [],
+   "what": "An experience report from Zach Lloyd (Warp CEO). Their internal 'factory' (the platform where all their coding agents run) switched its orchestration model for 2 days (Neon to GPT 6.2 sol): measured user sentiment dropped, then recovered as soon as they switched back to Neon.",
+   "how": "The orchestrator is the 'project manager' agent that splits a task and hands it to other agents. Warp has built-in online evals: instead of testing the model on a fixed exam before shipping (offline eval), they continuously measure the quality of real sessions (here, user sentiment). So a model change shows up in the numbers within hours, not through a few anecdotal complaints. Complaints were about sol's 'gobbledygook' output. Zach argues every company will have a shared multi-agent scaffold in the cloud; @BHolmesDev sums it up as moving everyone's agent setups into one shared config to define, eval and improve agents together, like CI/CD or Terraform for agents.",
+   "who": "The 'measure rather than believe' lesson applies to any agent deployment: without a continuous metric, you change models blindly.",
+   "try": "Warp is a commercial product; the linked X article could not be read, so no further details."
+  },
+  {
+   "title": "agent-strace: a flight recorder for coding agent sessions",
+   "tag": "open source",
+   "tweet_url": "https://x.com/CobusGreylingZA/status/2134672058298630520",
+   "links": [
+    {
+     "label": "Repo",
+     "url": "https://github.com/Siddhant-K-code/agent-trace"
+    }
+   ],
+   "what": "A command-line tool that records everything your coding agent does (Claude Code, Codex, Copilot, Cursor, Gemini CLI, OpenCode) and uses it to check its pull request. In short, an airplane black box for your vibe coding sessions.",
+   "how": "1) It installs hooks (small scripts the agent triggers automatically on each action). 2) Each session is saved as local files in .agent-traces/, with secrets (API keys...) redacted. 3) Commands read that recording with no LLM: replay replays the session, review posts on the PR what the session did or did not prove (e.g. 'tests were never run'), share creates an HTML file for the reviewer, cognitive-debt measures how much agent-written code was merged without human review.",
+   "who": "When you merge AI-written code, you do not know whether it really tested or just claimed 'it works'. Here you get the evidence.",
+   "try": "MIT license, 'uv tool install agent-strace' then 'agent-strace setup --cli claude'. Marked experimental by the author. GitHub star count could not be checked from the run."
+  },
+  {
+   "title": "Dex Horthy's Factory hack: an agent that sets up the agent platform for you",
+   "tag": "paid",
+   "tweet_url": "https://x.com/dexhorthy/status/2134762939395789013",
    "links": [
     {
      "label": "Site",
-     "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories"
+     "url": "https://factory.ai"
     }
    ],
-   "what": "A specialized model that rereads the full history of an agent session (the trajectory) and answers questions like \"was the user frustrated?\" or \"did the agent loop?\". In short, a cheap automatic quality inspector for 100% of runs.",
-   "how": "A trajectory is the chronological list of all human, AI and tool messages, subagents included. These histories often exceed hundreds of thousands of tokens (up to 6.6M at LangChain). A large general model is too expensive to reread them all, so teams only check a sample. raven-1 reads trajectories of millions of tokens, answers several questions in one pass, and returns evidence spans: the exact passages that justify its answer, so you can click straight to the right message.",
-   "who": "Anyone running agents in production who wants to know what they actually do. Announced figures (internal benchmark): about 90% of Opus 5.5's accuracy at roughly 450x lower cost ($1.14 per 1,000 trajectories).",
-   "try": "Free until 12/31/2026 in LangSmith Online Evaluators and on OpenRouter; then $0.00075 per request + $0.0025 per million input tokens."
+   "what": "An onboarding tip for Factory (the 'Droid' coding agent platform): open a session and give it its own API key so it configures the platform for you.",
+   "how": "Starting prompt: 'use your FACTORY_API_KEY to help me configure the platform (environments, connectors, service accounts...), using the docs and the OpenAPI spec' (the machine-readable manual of the API). The agent runs in a cloud sandbox (an isolated, disposable machine, called an 'environment' at Factory) that gets the key automatically. Then you ask it how to configure an org-wide plugin or to prepare a machine with given setup steps. Bonus: have it create a weekly automation that reviews your usage and bottlenecks and suggests improvements.",
+   "who": "Enterprise agent platforms are intimidating (permissions, environments...). The pattern works anywhere: give the agent the API and docs of the tool you want to master, and let it be your setup partner.",
+   "try": "Factory is paid. Docs site not reachable from the run, details limited to the tweet."
   },
   {
-   "title": "Skydive (OpenAI): the AI that takes control of your PC",
+   "title": "Evals for AI Engineers: Hamel Husain's book on evals",
    "tag": "paid",
-   "tweet_url": "https://x.com/drahirt/status/2134428171705709049",
+   "tweet_url": "https://x.com/HamelHusain/status/2132146544363126856",
    "links": [],
-   "what": "A computer use agent from OpenAI (it sees the screen and drives the mouse and keyboard). Streamer xQc let it drive FL Studio to make a beat, give him singing lessons and play his game.",
-   "how": "The agent looks at the screen (and listens to voice), decides the next action, clicks or types, looks at the result, and repeats. A \"streamer mode\" was just added to hide sensitive information on screen.",
-   "who": "Automating software that has no API. But the demo also shows the risk: a viewer paid a $5 donation read aloud by TTS to order Skydive to restart the PC, which is live prompt injection. @SullyOmarr: the first real wow moment in a long time, but still buggy and very token-hungry.",
-   "try": "Gradual access. According to an OpenAI employee, no video or audio is retained or used for training. No official page read, details limited to tweets."
-  },
-  {
-   "title": "An email sorter trained on your own Gmail behavior (DSPy)",
-   "tag": "open source",
-   "tweet_url": "https://x.com/dbreunig/status/2132241893618798627",
-   "links": [],
-   "what": "Experience report from Drew Breunig: a program that sorts his emails, trained on what he actually reads and replies to in Gmail.",
-   "how": "With DSPy (an open source library), you don't write the prompt yourself: you describe the task plus examples, and an optimizer automatically searches for the best prompt. His point: you can plug a new optimizer into an old program and re-evaluate it easily, on a holdout (emails set aside that the model never saw, for an honest score).",
-   "who": "A very concrete ops case (inbox or support ticket triage). Takeaway: your history of actions is a free training dataset.",
-   "try": "DSPy is open source and free; no project repo shared in the tweet."
+   "what": "A book that condenses Hamel Husain's evals course (200+ hours of teaching, 6,000+ students).",
+   "how": "It covers the fundamentals of evals that should not change as models improve; the table of contents is attached to the tweet.",
+   "who": "The theoretical foundation for knowing what to measure in an agent, if the previous projects spoke to you.",
+   "try": "Price and publisher not stated in the tweet; not needed if you took the course."
   }
  ]
 }

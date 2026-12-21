@@ -30,9 +30,9 @@
   "date": "2026-12-06"
  },
  "poteto": {
-  "text": "@jxnlco offers him credits to stream vibe coding.",
-  "tweet_id": "2134063598297350455",
-  "date": "2026-12-18"
+  "text": "Tip: when you keep correcting your agent, tell it to 'shift left' and catch issues earlier.",
+  "tweet_id": "2134680206749352047",
+  "date": "2026-12-20"
  },
  "simonw": {
   "text": "Conversation with @kieranklaassen about what a team built in a few weeks.",
@@ -125,9 +125,9 @@
   "date": "2026-12-02"
  },
  "thorstenball": {
-  "text": "Asks what would happen if you were not allowed to review the code your agent writes.",
-  "tweet_id": "2133573441840144479",
-  "date": "2026-12-17"
+  "text": "Conversation with @sqs, short banter.",
+  "tweet_id": "2134696498700939435",
+  "date": "2026-12-20"
  },
  "agrimsingh": {
   "text": "Conversation with @jxnlco, who asked for a link to a shared resource.",
@@ -235,9 +235,9 @@
   "date": "2026-11-26"
  },
  "liambush20": {
-  "text": "Explains raven-1 as a Trajectory Model: reads whole traces, extracts key parts, then decides; 450x cheaper than Opus 5.5.",
-  "tweet_id": "2133281714688713185",
-  "date": "2026-12-16"
+  "text": "LangChain's Raven-1 trace-evaluation model is free on OpenRouter until December 31.",
+  "tweet_id": "2134768415252381788",
+  "date": "2026-12-20"
  },
  "rblalock": {
   "text": "Conversation with @dexhorthy, a joking reply about Factory.",
@@ -275,9 +275,9 @@
   "date": "2026-12-14"
  },
  "kenwheeler": {
-  "text": "Conversation with @geoffreyhuntley, who shares a link to the documentary 'Carts of Darkness'.",
-  "tweet_id": "2134034932616052738",
-  "date": "2026-12-19"
+  "text": "Conversation with @GeoffreyHuntley, banter about a Tony Hawk-style shopping trolley game.",
+  "tweet_id": "2134656889849786375",
+  "date": "2026-12-20"
  },
  "madisonkanna": {
   "text": "Conversation with @geoffreyhuntley about visiting Sydney; he recommends ferries to Manly or Watsons Bay.",
@@ -335,9 +335,9 @@
   "date": "2026-12-17"
  },
  "pepicrft": {
-  "text": "Thanks Amp for making software fun (image post).",
-  "tweet_id": "2132874957159903483",
-  "date": "2026-12-15"
+  "text": "Says personal agent fatigue is real but not for coding agents; sticks with Amp.",
+  "tweet_id": "2134904051481342182",
+  "date": "2026-12-21"
  },
  "sama": {
   "text": "Says Skydive is very fast and makes you feel like a superhero when it works.",
@@ -375,9 +375,9 @@
   "date": "2026-12-03"
  },
  "lennysan": {
-  "text": "Conversation with @swyx about job titles for AI builders (\"AI engineer erasure\").",
-  "tweet_id": "2120334478044520683",
-  "date": "2026-12-18"
+  "text": "Joke: looking at someone's vibe-coded app is like looking at photos of other people's kids.",
+  "tweet_id": "2132592082573521062",
+  "date": "2026-12-21"
  },
  "lulumeservey": {
   "text": "Conversation with @dbreunig about attempts that fall apart when several examples are compared side by side.",
@@ -530,9 +530,9 @@
   "date": "2026-12-15"
  },
  "xeophon": {
-  "text": "Conversation with @HamelHusain about benchmark makers asking for quality checks.",
-  "tweet_id": "2133954244021809587",
-  "date": "2026-12-18"
+  "text": "Conversation with @sqs riffing on the IBM Bob coding tool meme.",
+  "tweet_id": "2134650952389156884",
+  "date": "2026-12-20"
  },
  "dboskovic": {
   "text": "Conversation with @dexhorthy, who asks what gave something away.",
@@ -755,9 +755,9 @@
   "date": "2026-12-17"
  },
  "rockatanescu": {
-  "text": "Conversation with @HamelHusain about evals resources; Hamel shared a link.",
-  "tweet_id": "2132153908822938106",
-  "date": "2026-12-13"
+  "text": "Conversation with @GeoffreyHuntley about AI procurement and secret scanning (trufflehog, server-side hooks).",
+  "tweet_id": "2134756036405772381",
+  "date": "2026-12-20"
  },
  "typesfast": {
   "text": "Joke about needing a horse for decision making, riffing on a viral Anthropic parody account.",
@@ -775,9 +775,9 @@
   "date": "2026-12-12"
  },
  "deepfates": {
-  "text": "Conversation with @swyx comparing an event to his AI Engineer World's Fair.",
-  "tweet_id": "2133678522564768093",
-  "date": "2026-12-18"
+  "text": "Argues the AI wedding/poetry agent incident likely involved heavy human steering; asks for the transcript.",
+  "tweet_id": "2134870068257542487",
+  "date": "2026-12-21"
  },
  "harishbalasubr": {
   "text": "Conversation with @hwchase17 and @sydneyrunkle about model routing (frontier main agent, cheaper subagents) and taste.",
@@ -985,9 +985,9 @@
   "date": "2026-12-18"
  },
  "adamwathan": {
-  "text": "Conversation with @sqs about Amp workspaces and a Slack Connect-like way to share projects across teams.",
-  "tweet_id": "2133703607824384048",
-  "date": "2026-12-17"
+  "text": "Conversation with @sqs about an Amp feature request.",
+  "tweet_id": "2134687631179170177",
+  "date": "2026-12-20"
  },
  "amorriscode": {
   "text": "Conversation with @kieranklaassen, a short congratulatory reply.",
@@ -1075,9 +1075,9 @@
   "date": "2026-12-18"
  },
  "latentspacepod": {
-  "text": "AINews: three labs ship real-time voice models in three days (Gemini Live Duplex, Inkling, GPT-Live-1.2).",
-  "tweet_id": "2134173114930184389",
-  "date": "2026-12-19"
+  "text": "Latent Space episode on how Harbor became the standard for agent evals; Terminal-Bench team launches Manifest ($60M seed).",
+  "tweet_id": "2132961948774056170",
+  "date": "2026-12-20"
  },
  "adamholtererer": {
   "text": "Says his ChatGPT usage limit was not cut in half, despite reports.",
@@ -1145,9 +1145,9 @@
   "date": "2026-12-19"
  },
  "nibzard": {
-  "text": "Conversation with @swyx, @latentspacepod and @ricmac; swyx says he is attentive to the issue.",
-  "tweet_id": "2134265185233715501",
-  "date": "2026-12-19"
+  "text": "Conversation with @GeoffreyHuntley about using patch files.",
+  "tweet_id": "2134553545068450002",
+  "date": "2026-12-20"
  },
  "sam_mccandlish": {
   "text": "Anthropic will block LLM pretraining research in its next Opus model, with fallback to an older model.",
@@ -1162,6 +1162,26 @@
  "vanveluwen": {
   "text": "Conversation with @geoffreyhuntley, who agrees with their point.",
   "tweet_id": "2134442518683259224",
+  "date": "2026-12-20"
+ },
+ "davis7": {
+  "text": "Complains about a stuck macOS menu bar warning that his computer-control setup can control his computer.",
+  "tweet_id": "2134853457265967476",
+  "date": "2026-12-21"
+ },
+ "fuzz_loop": {
+  "text": "Conversation with @zachlloydtweets about users disliking GPT 6.2 sol's output vs Neon in Warp's factory.",
+  "tweet_id": "2134699521351319858",
+  "date": "2026-12-20"
+ },
+ "hankyeomans": {
+  "text": "Conversation with @dexhorthy about a podcast episode on property-based testing.",
+  "tweet_id": "2134734408921780595",
+  "date": "2026-12-20"
+ },
+ "kitlangton": {
+  "text": "Conversation with @GeoffreyHuntley about the IBM Bob coding tool jokes.",
+  "tweet_id": "2134183321265676300",
   "date": "2026-12-20"
  }
 }
