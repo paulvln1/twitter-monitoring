@@ -1,70 +1,63 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "projects": [
   {
-   "title": "Raven-1 (LangChain): a model built to grade your agents' work",
+   "title": "Shopify Shell: an agentic harness that builds your business software",
    "tag": "paid",
-   "tweet_url": "https://x.com/hwchase17/status/2134759201042002108",
+   "tweet_url": "https://x.com/tobi/status/2135028385739080110",
+   "links": [],
+   "what": "A new Shopify space where you describe what your store needs and an agent builds the custom tool in front of you. Think of it as a Lovable plugged straight into your Shopify store's data and infrastructure.",
+   "how": "According to Tobi Lütke (Shopify CEO), Shell is built on Sidekick (Shopify's AI assistant) and uses the same commerce infrastructure as the Shopify admin. An agentic harness is the wrapper around the model (tools, data access, rules) that lets it actually act. The agent starts from solid primitives (products, orders, customers) and assembles custom screens and workflows on top. It is 'a different view into the same data', usable alongside the classic admin. You say 'X is missing' and it builds it.",
+   "who": "Small businesses juggling ten poorly connected SaaS tools. Relayed example: @jmwind built a table and host stand app for his restaurant in one afternoon. It is the 'malleable software' trend for ops: no developer needed for internal tools.",
+   "try": "Preview, 'still very early' according to Tobi, for new or existing stores. Price not stated. Site not accessible, limited details."
+  },
+  {
+   "title": "Raven-1 (LangChain): a small model that audits 100% of your agent runs",
+   "tag": "paid",
+   "tweet_url": "https://x.com/hwchase17/status/2135122394889208138",
    "links": [
     {
      "label": "Site",
-     "url": "https://openrouter.ai/provider/langchain"
+     "url": "https://docs.langchain.com/langsmith/online-evaluations-trajectory-model"
+    },
+    {
+     "label": "Site",
+     "url": "https://openrouter.ai/compare/langchain/raven-1:free/openai/gpt-6-luna-decisions"
     }
    ],
-   "what": "LangChain's first in-house model, trained for one job: reading an agent's full trace (everything it did) and saying what worked or failed. In short, an automatic grader for agent runs, much cheaper than a big general-purpose model.",
-   "how": "A long-running agent produces a trace (or trajectory): the log of every step, every tool call (calling a tool, e.g. 'search the CRM', 'run a test') and every answer. Raven-1 is a model finetuned (an existing model retrained on a specific kind of data) on these traces. It can read traces of several million tokens (up to ~5M according to @CobusGreylingZA) and returns evidence spans: it points to the exact step behind its verdict. LangChain claims 90% of Opus 5.5's accuracy at 450x lower cost (vendor numbers, relayed by @devtoolboxnews). It fits their 'agent lake' idea: a store of agent traces plus compute to query and learn from them.",
-   "who": "When agents work alone for hours (support, ops, code), nobody reads the logs. A cheap judge lets you score 100% of runs instead of reviewing 3 by hand, spot where things break and compare two versions of an agent. It is the quality-control brick of AI in companies.",
-   "try": "Available on OpenRouter, Vercel AI Gateway and LangSmith; free on OpenRouter until December 31. License and post-launch pricing not stated. Site not reachable from the run, details limited."
+   "what": "A model specialized in reading an agent's full history and answering your questions about it, with evidence. Think of an automatic quality inspector that rereads every case your agent handled, instead of checking 1 in 100 by hand.",
+   "how": "A trajectory is the ordered list of everything that happened in an agent conversation (messages, responses, tool calls, results). You define typed questions ('did the agent refund without checking?' yes/no). Raven-1 reads the whole trajectory (up to 5 million tokens), keeps the relevant passages and answers each question quoting the exact excerpt. Answers become feedback in LangSmith, LangChain's observability tool. Much cheaper than an LLM-as-judge (a big model grading), and unlike small decision models it handles long runs and gives evidence. Built only on open-weights models.",
+   "who": "Any team running agents in production (support, ops). According to @simon_budziak, about 90% of Opus 5.5's accuracy at roughly 450x lower cost (LangChain's benchmark). @favurdev cut its system prompts by 10% by spotting waste with Raven; @lakshyaag ran it over 481 sessions of his own coding agents.",
+   "try": "Beta in LangSmith (an admin turns it on in Settings > AI Features), also on OpenRouter and Vercel AI Gateway without a LangSmith account. Free until January 1, 2027, hosted in the US, zero data retention. LangChain webinar on Dec 22 at 10am PST."
   },
   {
-   "title": "Warp's software factory: online evals that caught a bad model",
+   "title": "Amp: from support ticket to App Store release, with no human",
    "tag": "paid",
-   "tweet_url": "https://x.com/zachlloydtweets/status/2134697968104001777",
+   "tweet_url": "https://x.com/iannuttall/status/2135125198642790457",
    "links": [],
-   "what": "An experience report from Zach Lloyd (Warp CEO). Their internal 'factory' (the platform where all their coding agents run) switched its orchestration model for 2 days (Neon to GPT 6.2 sol): measured user sentiment dropped, then recovered as soon as they switched back to Neon.",
-   "how": "The orchestrator is the 'project manager' agent that splits a task and hands it to other agents. Warp has built-in online evals: instead of testing the model on a fixed exam before shipping (offline eval), they continuously measure the quality of real sessions (here, user sentiment). So a model change shows up in the numbers within hours, not through a few anecdotal complaints. Complaints were about sol's 'gobbledygook' output. Zach argues every company will have a shared multi-agent scaffold in the cloud; @BHolmesDev sums it up as moving everyone's agent setups into one shared config to define, eval and improve agents together, like CI/CD or Terraform for agents.",
-   "who": "The 'measure rather than believe' lesson applies to any agent deployment: without a continuous metric, you change models blindly.",
-   "try": "Warp is a commercial product; the linked X article could not be read, so no further details."
+   "what": "A developer describes a fully automated chain: an iOS user asks support for a feature, and a coding agent (Amp) builds it, submits it and replies to the customer.",
+   "how": "1) The request lands in his support tool (PostShiba). 2) It forwards it to an Amp webhook (a URL that triggers an action when it receives a message). 3) Amp opens a thread (an agent session) to investigate. 4) The thread spins up a Mac orb (a remote Mac, needed to build an iOS app). 5) It codes the feature and submits it for App Store review. 6) It replies to the user.",
+   "who": "It is the 'agent triggered by a business event' pattern you can reuse in ops: a form, an email or a ticket that triggers an agent instead of landing in a queue. Another example relayed by sqs: Quince, a tool that uses Amp to review PRs.",
+   "try": "Amp is a commercial coding agent (ampcode.com); orbs can also be self-hosted according to sqs."
   },
   {
-   "title": "agent-strace: a flight recorder for coding agent sessions",
+   "title": "Pi Roam (Earendil): an open source agentic operating system",
    "tag": "open source",
-   "tweet_url": "https://x.com/CobusGreylingZA/status/2134672058298630520",
-   "links": [
-    {
-     "label": "Repo",
-     "url": "https://github.com/Siddhant-K-code/agent-trace"
-    }
-   ],
-   "what": "A command-line tool that records everything your coding agent does (Claude Code, Codex, Copilot, Cursor, Gemini CLI, OpenCode) and uses it to check its pull request. In short, an airplane black box for your vibe coding sessions.",
-   "how": "1) It installs hooks (small scripts the agent triggers automatically on each action). 2) Each session is saved as local files in .agent-traces/, with secrets (API keys...) redacted. 3) Commands read that recording with no LLM: replay replays the session, review posts on the PR what the session did or did not prove (e.g. 'tests were never run'), share creates an HTML file for the reviewer, cognitive-debt measures how much agent-written code was merged without human review.",
-   "who": "When you merge AI-written code, you do not know whether it really tested or just claimed 'it works'. Here you get the evidence.",
-   "try": "MIT license, 'uv tool install agent-strace' then 'agent-strace setup --cli claude'. Marked experimental by the author. GitHub star count could not be checked from the run."
-  },
-  {
-   "title": "Dex Horthy's Factory hack: an agent that sets up the agent platform for you",
-   "tag": "paid",
-   "tweet_url": "https://x.com/dexhorthy/status/2134762939395789013",
+   "tweet_url": "https://x.com/pidotdev/status/2135058615635677524",
    "links": [
     {
      "label": "Site",
-     "url": "https://factory.ai"
+     "url": "https://earendil.com/posts/announcing-roam-and-seed/"
+    },
+    {
+     "label": "Site",
+     "url": "https://www.youtube.com/watch?v=_4m0BP7sQRQ"
     }
    ],
-   "what": "An onboarding tip for Factory (the 'Droid' coding agent platform): open a session and give it its own API key so it configures the platform for you.",
-   "how": "Starting prompt: 'use your FACTORY_API_KEY to help me configure the platform (environments, connectors, service accounts...), using the docs and the OpenAPI spec' (the machine-readable manual of the API). The agent runs in a cloud sandbox (an isolated, disposable machine, called an 'environment' at Factory) that gets the key automatically. Then you ask it how to configure an org-wide plugin or to prepare a machine with given setup steps. Bonus: have it create a weekly automation that reviews your usage and bottlenecks and suggests improvements.",
-   "who": "Enterprise agent platforms are intimidating (permissions, environments...). The pattern works anywhere: give the agent the API and docs of the tool you want to master, and let it be your setup partner.",
-   "try": "Factory is paid. Docs site not reachable from the run, details limited to the tweet."
-  },
-  {
-   "title": "Evals for AI Engineers: Hamel Husain's book on evals",
-   "tag": "paid",
-   "tweet_url": "https://x.com/HamelHusain/status/2132146544363126856",
-   "links": [],
-   "what": "A book that condenses Hamel Husain's evals course (200+ hours of teaching, 6,000+ students).",
-   "how": "It covers the fundamentals of evals that should not change as models improve; the table of contents is attached to the tweet.",
-   "who": "The theoretical foundation for knowing what to measure in an agent, if the previous projects spoke to you.",
-   "try": "Price and publisher not stated in the tweet; not needed if you took the course."
+   "what": "An app (Mac and web) where you work with an agent in shared spaces, and that you shape with plugins. Think of a mix of Claude Code and Notion that you can reconfigure.",
+   "how": "According to Armin Ronacher (creator of Flask), it is a new interface on top of pi-durable (Pi's durable agent engine, meaning it survives restarts). The agent has one role; humans joining a space have other roles. Demo: a Kanban board where moving a card dispatches an agent. Example from @badlogicgames: his son talks to a 'robot' that can only build small HTML games, while the parent controls everything (instructions, tools, accessible machines).",
+   "who": "Building small agent-driven internal tools, shareable, with fine control over what the agent can do. Limit acknowledged by Armin: no real per-user permissions towards the agent, because of prompt injection risk (malicious text that hijacks the agent). Sandboxes are coming.",
+   "try": "Public alpha, open source (according to TechCrunch), announced with Earendil's seed round. Early bugs reported (Mac app starting empty). Site not accessible, limited details."
   }
  ]
 }

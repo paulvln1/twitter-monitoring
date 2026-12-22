@@ -215,6 +215,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1596945208058744833/_X3LT7fb_400x400.jpg",
   "profile_url": "https://x.com/AndrewCurran_"
  },
+ "andrewginns": {
+  "bio": "Applied AI @OpenAI | Ex-Google",
+  "display_name": "Andrew Ginns",
+  "fetched_at": "2026-12-22",
+  "followers": 4028,
+  "handle": "AndrewGinns",
+  "photo": "https://pbs.twimg.com/profile_images/1940770945167155200/9O7DtFEV_400x400.jpg",
+  "profile_url": "https://x.com/AndrewGinns"
+ },
  "anothercodingx": {
   "bio": "AI & Data @pingidentity",
   "display_name": "Taylor Ortiz",
@@ -305,6 +314,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1553485821767991296/87k3l720_400x400.jpg",
   "profile_url": "https://x.com/badlogicgames"
  },
+ "bcherny": {
+  "bio": "Claude @anthropicai",
+  "display_name": "Boris Cherny",
+  "fetched_at": "2026-12-22",
+  "followers": 667834,
+  "handle": "bcherny",
+  "photo": "https://pbs.twimg.com/profile_images/1902044548936953856/J2jeik0t_400x400.jpg",
+  "profile_url": "https://x.com/bcherny"
+ },
  "bebischof": {
   "bio": "Leading AI @theoryvc; Teach ML @rutgersu. Prev: Led AI @_hex_tech; Led Data @weights_biases, ML @stitchfix, Led Data @bluebottleroast",
   "display_name": "Bryan Bischof fka Dr. Donut",
@@ -313,6 +331,15 @@
   "handle": "BEBischof",
   "photo": "https://pbs.twimg.com/profile_images/1934388359297978368/65JnkRc2_400x400.jpg",
   "profile_url": "https://x.com/BEBischof"
+ },
+ "benedictk__": {
+  "bio": "@OpenAI | ex-@PalantirTech; ex-@AppliedInt | @uniheidelberg | Physicist | I do my own stunts",
+  "display_name": "Benedict Kerres",
+  "fetched_at": "2026-12-22",
+  "followers": 7930,
+  "handle": "benedictk__",
+  "photo": "https://pbs.twimg.com/profile_images/1979187912651509760/rmL0_Uqj_400x400.jpg",
+  "profile_url": "https://x.com/benedictk__"
  },
  "benhylak": {
   "bio": "aspiring optimist. cto @raindrop_ai, prev @apple design, @spacex avionics",
@@ -557,6 +584,15 @@
   "photo": "https://pbs.twimg.com/profile_images/620162501544685568/yc5ug149_400x400.jpg",
   "profile_url": "https://x.com/davidcrawshaw"
  },
+ "davis7": {
+  "bio": "Tech/AI YouTuber & Co-Host of @NerdSnipePod Podcast",
+  "display_name": "Ben Davis",
+  "fetched_at": "2026-12-22",
+  "followers": 31542,
+  "handle": "davis7",
+  "photo": "https://pbs.twimg.com/profile_images/2052289378706423808/g5qAyVi6_400x400.jpg",
+  "profile_url": "https://x.com/davis7"
+ },
  "dboskovic": {
   "bio": "co-founder / ceo @obvious • building the best software factory-factory in the world • e/acc",
   "display_name": "David Boskovic",
@@ -737,6 +773,15 @@
   "photo": "https://pbs.twimg.com/profile_images/931156393108885504/EqEMtLhM_400x400.jpg",
   "profile_url": "https://x.com/FT"
  },
+ "fuzz_loop": {
+  "bio": "Running a coding-agent factory with cloud and local AI, letting swarms build tools, wild apps, and videos. Posting what ships and what breaks.",
+  "display_name": "Fuzz | Omar",
+  "fetched_at": "2026-12-22",
+  "followers": 180,
+  "handle": "fuzz_loop",
+  "photo": "https://pbs.twimg.com/profile_images/2115177662444388352/oGU2i_TO_400x400.jpg",
+  "profile_url": "https://x.com/fuzz_loop"
+ },
  "galelmalah": {
   "bio": "Thinking…",
   "display_name": "Gal Elmalah",
@@ -826,6 +871,15 @@
   "handle": "HanchungLee",
   "photo": "https://pbs.twimg.com/profile_images/1659629006139031553/n0_BdDoi_400x400.jpg",
   "profile_url": "https://x.com/HanchungLee"
+ },
+ "hankyeomans": {
+  "bio": "Building Browser MCP Agent security that secures WebMCP and AI DLP. Founder/MTS @WaveSecurity -- Strong opinions, weakly held.",
+  "display_name": "Hank Yeomans",
+  "fetched_at": "2026-12-22",
+  "followers": 3512,
+  "handle": "HankYeomans",
+  "photo": "https://pbs.twimg.com/profile_images/1267447813534814213/cz4r05Sf_400x400.jpg",
+  "profile_url": "https://x.com/HankYeomans"
  },
  "harishbalasubr": {
   "bio": "Software Engineer in AI & Data Infra. Writing about what breaks when AI agents hit prod.\nLooking into evals, security, governance, cost, harnesses, and models",
@@ -1105,6 +1159,15 @@
   "handle": "kieranklaassen",
   "photo": "https://pbs.twimg.com/profile_images/1826620508789485568/AfWTPhxT_400x400.jpg",
   "profile_url": "https://x.com/kieranklaassen"
+ },
+ "kitlangton": {
+  "bio": "Over 9,000x Developer ⋅ 𝚘𝚙𝚎𝚗𝚌𝚘𝚍𝚎 ⋅ 𝚋𝚕𝚘𝚘𝚍",
+  "display_name": "Kit Langton",
+  "fetched_at": "2026-12-22",
+  "followers": 37341,
+  "handle": "kitlangton",
+  "photo": "https://pbs.twimg.com/profile_images/2132049343385628672/_JpV9mo1_400x400.jpg",
+  "profile_url": "https://x.com/kitlangton"
  },
  "kyliebytes": {
   "bio": "take it easy dude, but take it • writing @corememory • robison (rah-beh-son) not robinson • signal @ kylie.111",
@@ -1421,6 +1484,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1978730614544044033/hgT_g-hh_400x400.jpg",
   "profile_url": "https://x.com/nicolaygerold"
  },
+ "noahziems": {
+  "bio": "Resident // MTS // Ventures @LaudeInstitute prev @MIT_CSAIL under @lateinteraction, PhD @NotreDame TracePress, Pedagogical RL, GEPA, DSPy",
+  "display_name": "Noah Ziems",
+  "fetched_at": "2026-12-22",
+  "followers": 4740,
+  "handle": "NoahZiems",
+  "photo": "https://pbs.twimg.com/profile_images/2072475678076002304/UrLfPOo1_400x400.jpg",
+  "profile_url": "https://x.com/NoahZiems"
+ },
  "notch": {
   "bio": "Currently working on Levers and Chests, a dungeon crawler roguelike roguelite.",
   "display_name": "notch",
@@ -1519,6 +1591,15 @@
   "handle": "petergyang",
   "photo": "https://pbs.twimg.com/profile_images/1454103621516206083/_klMwpkk_400x400.jpg",
   "profile_url": "https://x.com/petergyang"
+ },
+ "pidotdev": {
+  "bio": "There are many agent harnesses, but this one is yours",
+  "display_name": "Pi",
+  "fetched_at": "2026-12-22",
+  "followers": 66766,
+  "handle": "pidotdev",
+  "photo": "https://pbs.twimg.com/profile_images/2102371070552461313/6GR5EZS1_400x400.jpg",
+  "profile_url": "https://x.com/pidotdev"
  },
  "poteto": {
   "bio": "grok @bot at @SpaceXSI. react compiler core team, prev cursor, meta, netflix",
@@ -1906,6 +1987,15 @@
   "handle": "tamurphy",
   "photo": "https://pbs.twimg.com/profile_images/2087961961824718848/vf8cbwQh_400x400.jpg",
   "profile_url": "https://x.com/tamurphy"
+ },
+ "tanishqk": {
+  "bio": "Building open-source tools for working with agents @cashewlabs (YC P25). prev physics @carnegiemellon",
+  "display_name": "Tanishq (tk)",
+  "fetched_at": "2026-12-22",
+  "followers": 2322,
+  "handle": "tanishqk",
+  "photo": "https://pbs.twimg.com/profile_images/1654987841045401602/Fy0fJS-t_400x400.jpg",
+  "profile_url": "https://x.com/tanishqk"
  },
  "taylorotwell": {
   "bio": "@laravel creator • ship or die",
