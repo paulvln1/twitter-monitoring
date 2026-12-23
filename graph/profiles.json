@@ -89,6 +89,15 @@
   "photo": "https://pbs.twimg.com/profile_images/2116185858793779200/QdybhTyT_400x400.jpg",
   "profile_url": "https://x.com/agrimsingh"
  },
+ "ahev": {
+  "bio": "On the write path @hevmind",
+  "display_name": "Adam Hevenor",
+  "fetched_at": "2026-12-23",
+  "followers": 920,
+  "handle": "aHev",
+  "photo": "https://pbs.twimg.com/profile_images/2081358681049116672/X9EjzPAt_400x400.jpg",
+  "profile_url": "https://x.com/aHev"
+ },
  "ahmetb": {
   "bio": "infra @baseten  oss: https://t.co/LbCjmbdcvb did large-scale baremetal compute in past life, learning to do the same for gpus now 🌹",
   "display_name": "ahmet alp balkan",
@@ -358,6 +367,15 @@
   "handle": "bentlegen",
   "photo": "https://pbs.twimg.com/profile_images/1765244446650568704/zgjmJiTX_400x400.jpg",
   "profile_url": "https://x.com/bentlegen"
+ },
+ "bheemreddy181": {
+  "bio": "Quality @samsara                                       Now Building a fun game at https://t.co/uaWCTmqOy6",
+  "display_name": "Bheem",
+  "fetched_at": "2026-12-23",
+  "followers": 789,
+  "handle": "bheemreddy181",
+  "photo": "https://pbs.twimg.com/profile_images/1189543966070464512/l6Twtb5p_400x400.jpg",
+  "profile_url": "https://x.com/bheemreddy181"
  },
  "birk": {
   "bio": "Founder of @polar_sh - building the future of usage-based billing",
@@ -899,6 +917,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1825249048791597056/CLbMX6Jc_400x400.jpg",
   "profile_url": "https://x.com/harryjwang"
  },
+ "heethjain21": {
+  "bio": "Software Engineer (coding since 14 🧑‍💻). I help Seed to Series A sized teams (bootstrapped / funded) ship fast, reliable systems!",
+  "display_name": "Heeth Jain",
+  "fetched_at": "2026-12-23",
+  "followers": 162,
+  "handle": "heethjain21",
+  "photo": "https://pbs.twimg.com/profile_images/1771785720270671872/sOvM-Rw-_400x400.jpg",
+  "profile_url": "https://x.com/heethjain21"
+ },
  "heyneighbor": {
   "bio": "Neighborhood Maxxer, Midwest mom in a California dad bod",
   "display_name": "McBain",
@@ -1160,6 +1187,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1826620508789485568/AfWTPhxT_400x400.jpg",
   "profile_url": "https://x.com/kieranklaassen"
  },
+ "kimmonismus": {
+  "bio": "Tech Analyst & Content Creator. Editor-in-Chief @getsuperintel - Community of 300k+ in total: 🔗 https://t.co/jHMmImmI5I //📧 kim@getsuperintel.com",
+  "display_name": "Chubby♨️",
+  "fetched_at": "2026-12-23",
+  "followers": 171610,
+  "handle": "kimmonismus",
+  "photo": "https://pbs.twimg.com/profile_images/1728327996375719936/RW7VBJfD_400x400.jpg",
+  "profile_url": "https://x.com/kimmonismus"
+ },
  "kitlangton": {
   "bio": "Over 9,000x Developer ⋅ 𝚘𝚙𝚎𝚗𝚌𝚘𝚍𝚎 ⋅ 𝚋𝚕𝚘𝚘𝚍",
   "display_name": "Kit Langton",
@@ -1295,6 +1331,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1556885485888237568/HH1iBQNp_400x400.jpg",
   "profile_url": "https://x.com/martin_casado"
  },
+ "matansf": {
+  "bio": "ceo @factory",
+  "display_name": "Matan Grinberg",
+  "fetched_at": "2026-12-23",
+  "followers": 30972,
+  "handle": "matanSF",
+  "photo": "https://pbs.twimg.com/profile_images/2003718708368179200/Aa9epTxt_400x400.jpg",
+  "profile_url": "https://x.com/matanSF"
+ },
  "matsonj": {
   "bio": "excel user & data enthusiast. living the dream at MotherDuck",
   "display_name": "Jacob Matson",
@@ -1339,6 +1384,15 @@
   "handle": "mckaywrigley",
   "photo": "https://pbs.twimg.com/profile_images/1552979440547704832/WX5crG9I_400x400.jpg",
   "profile_url": "https://x.com/mckaywrigley"
+ },
+ "melkeydev": {
+  "bio": "CLI + Builds @vercel. https://t.co/WGegciszSw . prev @twitch",
+  "display_name": "Melkey",
+  "fetched_at": "2026-12-23",
+  "followers": 31278,
+  "handle": "MelkeyDev",
+  "photo": "https://pbs.twimg.com/profile_images/2031185304284180480/N6zcuHfx_400x400.jpg",
+  "profile_url": "https://x.com/MelkeyDev"
  },
  "michaelthiessen": {
   "bio": "Helping engineering orgs get real results from AI coding agents, not just vibes.\n\nEvals for coding agents, PR review agents, harness tuning.\n\nDMs open.",
@@ -1897,6 +1951,15 @@
   "handle": "sloppenheimer",
   "photo": "https://pbs.twimg.com/profile_images/2108904025638703104/i8nate7y_400x400.jpg",
   "profile_url": "https://x.com/sloppenheimer"
+ },
+ "spacex": {
+  "bio": "SpaceX designs, manufactures and launches the world’s most advanced rockets and spacecraft",
+  "display_name": "SpaceX",
+  "fetched_at": "2026-12-23",
+  "followers": 41898634,
+  "handle": "SpaceX",
+  "photo": "https://pbs.twimg.com/profile_images/1697749409851985920/HbrI04tM_400x400.jpg",
+  "profile_url": "https://x.com/SpaceX"
  },
  "sqs": {
   "bio": "CEO & Member of Technical Staff @ampcode, founded @sourcegraph",

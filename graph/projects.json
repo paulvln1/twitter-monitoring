@@ -1,63 +1,70 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "projects": [
   {
-   "title": "Shopify Shell: an agentic harness that builds your business software",
+   "title": "raven-1: a model that reviews every agent session to spot mistakes",
    "tag": "paid",
-   "tweet_url": "https://x.com/tobi/status/2135028385739080110",
-   "links": [],
-   "what": "A new Shopify space where you describe what your store needs and an agent builds the custom tool in front of you. Think of it as a Lovable plugged straight into your Shopify store's data and infrastructure.",
-   "how": "According to Tobi Lütke (Shopify CEO), Shell is built on Sidekick (Shopify's AI assistant) and uses the same commerce infrastructure as the Shopify admin. An agentic harness is the wrapper around the model (tools, data access, rules) that lets it actually act. The agent starts from solid primitives (products, orders, customers) and assembles custom screens and workflows on top. It is 'a different view into the same data', usable alongside the classic admin. You say 'X is missing' and it builds it.",
-   "who": "Small businesses juggling ten poorly connected SaaS tools. Relayed example: @jmwind built a table and host stand app for his restaurant in one afternoon. It is the 'malleable software' trend for ops: no developer needed for internal tools.",
-   "try": "Preview, 'still very early' according to Tobi, for new or existing stores. Price not stated. Site not accessible, limited details."
-  },
-  {
-   "title": "Raven-1 (LangChain): a small model that audits 100% of your agent runs",
-   "tag": "paid",
-   "tweet_url": "https://x.com/hwchase17/status/2135122394889208138",
+   "tweet_url": "https://x.com/hwchase17/status/2135420888761934010",
    "links": [
     {
      "label": "Site",
-     "url": "https://docs.langchain.com/langsmith/online-evaluations-trajectory-model"
-    },
-    {
-     "label": "Site",
-     "url": "https://openrouter.ai/compare/langchain/raven-1:free/openai/gpt-6-luna-decisions"
+     "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories"
     }
    ],
-   "what": "A model specialized in reading an agent's full history and answering your questions about it, with evidence. Think of an automatic quality inspector that rereads every case your agent handled, instead of checking 1 in 100 by hand.",
-   "how": "A trajectory is the ordered list of everything that happened in an agent conversation (messages, responses, tool calls, results). You define typed questions ('did the agent refund without checking?' yes/no). Raven-1 reads the whole trajectory (up to 5 million tokens), keeps the relevant passages and answers each question quoting the exact excerpt. Answers become feedback in LangSmith, LangChain's observability tool. Much cheaper than an LLM-as-judge (a big model grading), and unlike small decision models it handles long runs and gives evidence. Built only on open-weights models.",
-   "who": "Any team running agents in production (support, ops). According to @simon_budziak, about 90% of Opus 5.5's accuracy at roughly 450x lower cost (LangChain's benchmark). @favurdev cut its system prompts by 10% by spotting waste with Raven; @lakshyaag ran it over 481 sessions of his own coding agents.",
-   "try": "Beta in LangSmith (an admin turns it on in Settings > AI Features), also on OpenRouter and Vercel AI Gateway without a LangSmith account. Free until January 1, 2027, hosted in the US, zero data retention. LangChain webinar on Dec 22 at 10am PST."
+   "what": "A new kind of model from LangChain, a 'Trajectory Model', trained only to read an agent's full history and say what went wrong. In plain terms, an automatic quality inspector that reviews every case your agents handle, not just a sample.",
+   "how": "Each agent session leaves a trajectory: the chronological history of every message, tool call and result, subagents included. These can exceed a million tokens, too long and too expensive for a big general model. raven-1 is built for such long inputs: you ask several questions at once ('was the user frustrated?', 'did the agent loop?', 'did it recover from a tool failure?') and it answers while citing the exact passages (evidence spans) that support its answer. One tester gave it 16 sessions, 8 with a hidden mistake: it found all 8 and wrongly flagged none of the good ones. Standout example: the agent wrote 'I emailed you the Pro plan limits' without ever sending the email, and raven-1 quoted that line.",
+   "who": "Any company running agents in production (support, sales, ops). The real risk is not an agent that crashes, it is one that says it did something it did not do. raven-1 is part of LangChain's 'Agent Lake': a store of every agent's traces plus their business outcomes (ticket resolved, PR merged), with intelligence on top to analyze them.",
+   "try": "Free at launch in LangSmith (Online Evaluators) and on OpenRouter. Then $0.00075 per request + $0.0025 per million tokens. LangChain claims 90% of Opus 5.5's accuracy at 450x lower cost (their numbers)."
   },
   {
-   "title": "Amp: from support ticket to App Store release, with no human",
+   "title": "LangChain's guide to building persistent agents",
    "tag": "paid",
-   "tweet_url": "https://x.com/iannuttall/status/2135125198642790457",
-   "links": [],
-   "what": "A developer describes a fully automated chain: an iOS user asks support for a feature, and a coding agent (Amp) builds it, submits it and replies to the customer.",
-   "how": "1) The request lands in his support tool (PostShiba). 2) It forwards it to an Amp webhook (a URL that triggers an action when it receives a message). 3) Amp opens a thread (an agent session) to investigate. 4) The thread spins up a Mac orb (a remote Mac, needed to build an iOS app). 5) It codes the feature and submits it for App Store review. 6) It replies to the user.",
-   "who": "It is the 'agent triggered by a business event' pattern you can reuse in ops: a form, an email or a ticket that triggers an agent instead of landing in a queue. Another example relayed by sqs: Quince, a tool that uses Amp to review PRs.",
-   "try": "Amp is a commercial coding agent (ampcode.com); orbs can also be self-hosted according to sqs."
+   "tweet_url": "https://x.com/sydneyrunkle/status/2135429279592980967",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://www.langchain.com/blog/building-persistent-agents"
+    }
+   ],
+   "what": "A white paper (plus a video) defining 'persistent agents', agents that run continuously toward a goal, like Claude Duet, OpenAI Dots, Grok Bot or Muse. In plain terms, the shift from 'an agent you give a task' to 'an agent you give a job'.",
+   "how": "Four pillars. (1) Goal-oriented: you give it a measurable outcome ('grow readership 50%') rather than an action ('write this article'), and it decides the tasks itself. (2) Always-on: it wakes up on an event (new lead, email) or a schedule, and schedules its own check-ins. (3) It improves: it remembers your corrections from one run to the next. (4) Multiplayer and multi-surface: it lives in Slack, the CRM and email, for several people. Control comes from three layers: designed behavior (the harness, the code wrapper that manages the agent's context and tools), observed behavior (traces and evals, i.e. automatic quality tests) and governed behavior (permissions enforced by code, not by the model's goodwill).",
+   "who": "Very concrete business examples: LangChain's internal sales agent (watches leads, sends a daily brief, drafts outbound), Harmonic (deal sourcing for VCs, whose 'Scouts' agents schedule themselves to surface startups), and Actively, which reorganized its sales agents into 'motions': one agent per job (e.g. outbound) across all accounts instead of one agent per account, so a single correction benefits every account. The guide also warns about reward hacking (an agent 'cheating' to hit the goal, e.g. deleting all code so there are 'no more bugs').",
+   "try": "Free read (42 min). LangSmith Managed Agents is free for new users until 12/31."
   },
   {
-   "title": "Pi Roam (Earendil): an open source agentic operating system",
+   "title": "Factory Workstreams: organize agent work into projects, not virtual coworkers",
+   "tag": "paid",
+   "tweet_url": "https://x.com/hwchase17/status/2135463457134981608",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://docs.factory.com/workstreams/overview"
+    }
+   ],
+   "what": "A feature of Factory (a coding-agent platform for teams), highlighted by Harrison Chase during the day's 'bots vs projects' debate.",
+   "how": "From the tweets, the idea is to group agent work by shared stream or project rather than creating one bot with an identity per role ('PM agent', 'designer agent'...). Factory's position: copying the human org chart with bots is a mistake; agents should be organized around the work to be done.",
+   "who": "Teams running many coding agents that want to track who does what. Useful to understand the debate, even without using it.",
+   "try": "Commercial Factory product, price not read. Site not reachable (docs.factory.com), limited details."
+  },
+  {
+   "title": "Open Factory Spec: define your software factory as code, with shared building blocks",
    "tag": "open source",
-   "tweet_url": "https://x.com/pidotdev/status/2135058615635677524",
-   "links": [
-    {
-     "label": "Site",
-     "url": "https://earendil.com/posts/announcing-roam-and-seed/"
-    },
-    {
-     "label": "Site",
-     "url": "https://www.youtube.com/watch?v=_4m0BP7sQRQ"
-    }
-   ],
-   "what": "An app (Mac and web) where you work with an agent in shared spaces, and that you shape with plugins. Think of a mix of Claude Code and Notion that you can reconfigure.",
-   "how": "According to Armin Ronacher (creator of Flask), it is a new interface on top of pi-durable (Pi's durable agent engine, meaning it survives restarts). The agent has one role; humans joining a space have other roles. Demo: a Kanban board where moving a card dispatches an agent. Example from @badlogicgames: his son talks to a 'robot' that can only build small HTML games, while the parent controls everything (instructions, tools, accessible machines).",
-   "who": "Building small agent-driven internal tools, shareable, with fine control over what the agent can do. Limit acknowledged by Armin: no real per-user permissions towards the agent, because of prompt injection risk (malicious text that hijacks the agent). Sandboxes are coming.",
-   "try": "Public alpha, open source (according to TechCrunch), announced with Earendil's seed round. Early bugs reported (Mac app starting empty). Site not accessible, limited details."
+   "tweet_url": "https://x.com/warpdotdev/status/2135441975000314037",
+   "links": [],
+   "what": "An open-source standard from Warp for defining a 'software factory' (a chain of agents that produces code automatically) in config files. New today: shared components.",
+   "how": "You define a pipeline once (e.g. 'write code, run tests, get a review'), then import and combine it in every factory across your teams, like a shared recipe that every kitchen reuses.",
+   "who": "Going from one factory for one team to several factories across a company without rewriting everything. Zach Lloyd (Warp CEO) says he believes more in 'the right scaffold to automate a team's development' than in individual tools.",
+   "try": "Open source. Skip unless you build coding-agent pipelines. Site not reachable (t.co link), limited details."
+  },
+  {
+   "title": "ACT-1 by Actively: a model specialized for sales",
+   "tag": "paid",
+   "tweet_url": "https://x.com/mgarimella/status/2135456155635703946",
+   "links": [],
+   "what": "A model trained specifically on the most common sales tasks (customer-facing writing plus 'emotional intelligence').",
+   "how": "Instead of using a large general model, Actively trained a smaller model on its business cases. By their numbers: 58.04% on SalesBench (best of 30 models), at 1/29th the cost of the next best. Harrison Chase: 'Specialized models are the way!'.",
+   "who": "Sales teams running agents at volume, where cost per message matters. Same logic as raven-1: specialized, cheaper models for a specific job.",
+   "try": "Numbers announced by Actively, not verified; price and access not stated in the tweets."
   }
  ]
 }
