@@ -1,70 +1,79 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-25",
  "projects": [
   {
-   "title": "raven-1: a model that reviews every agent session to spot mistakes",
+   "title": "Greptile v6: agents that review code written by other agents",
    "tag": "paid",
-   "tweet_url": "https://x.com/hwchase17/status/2135420888761934010",
+   "tweet_url": "https://x.com/swyx/status/2136238328001482929",
    "links": [
     {
      "label": "Site",
-     "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories"
+     "url": "https://www.greptile.com"
+    },
+    {
+     "label": "Podcast",
+     "url": "https://youtu.be/-qR0XiuQCDo"
     }
    ],
-   "what": "A new kind of model from LangChain, a 'Trajectory Model', trained only to read an agent's full history and say what went wrong. In plain terms, an automatic quality inspector that reviews every case your agents handle, not just a sample.",
-   "how": "Each agent session leaves a trajectory: the chronological history of every message, tool call and result, subagents included. These can exceed a million tokens, too long and too expensive for a big general model. raven-1 is built for such long inputs: you ask several questions at once ('was the user frustrated?', 'did the agent loop?', 'did it recover from a tool failure?') and it answers while citing the exact passages (evidence spans) that support its answer. One tester gave it 16 sessions, 8 with a hidden mistake: it found all 8 and wrongly flagged none of the good ones. Standout example: the agent wrote 'I emailed you the Pro plan limits' without ever sending the email, and raven-1 quoted that line.",
-   "who": "Any company running agents in production (support, sales, ops). The real risk is not an agent that crashes, it is one that says it did something it did not do. raven-1 is part of LangChain's 'Agent Lake': a store of every agent's traces plus their business outcomes (ticket resolved, PR merged), with intelligence on top to analyze them.",
-   "try": "Free at launch in LangSmith (Online Evaluators) and on OpenRouter. Then $0.00075 per request + $0.0025 per million tokens. LangChain claims 90% of Opus 5.5's accuracy at 450x lower cost (their numbers)."
+   "what": "An AI code review bot that comments on and validates pull requests on GitHub. In short, an automatic senior reviewer plugged into your repo.",
+   "how": "Greptile threw away months of work to rebuild itself as an agent: instead of a single read-through, the agent explores the code, relies on a semantic cache of the whole codebase (a memory of what each piece of code does, looked up by meaning rather than keyword) and returns its comments. The podcast describes the 'Grep Loop': one agent codes, another reviews, the first fixes, and it loops until both agree. Key point: false positives cost much more when an agent blindly applies every suggestion.",
+   "who": "When agents write most of the code, the bottleneck shifts from writing to validating. According to swyx, Greptile reviews over 2% of GitHub PRs, about a quarter of customers pay for several review bots, and some customers already let AI merge on its own.",
+   "try": "Paid product; v6 announced at 69.8% of severe/critical bugs caught for about $1 per review on their own Validation Bench (in-house number). Raising a Series B. Site not reachable during the run, limited details."
   },
   {
-   "title": "LangChain's guide to building persistent agents",
+   "title": "The architecture of a persistent agent",
+   "tag": "research",
+   "tweet_url": "https://x.com/hwchase17/status/2136196729888559206",
+   "links": [],
+   "what": "A long article by @LeDonTizi, recommended by Harrison Chase (LangChain CEO), describing how to build an agent that survives between runs.",
+   "how": "The thesis: your agent forgets everything once its loop ends, and a better model won't fix that. Memory, initiative (acting without being asked), authority (what it is allowed to do) and crash recovery are code problems around the model, not prompt problems. In short: the LLM is the brain, but you have to build it a notebook, a calendar and a rulebook.",
+   "who": "It is the missing piece to go from a chatbot to an AI colleague that follows an ops case over several days.",
+   "try": "Free article (external link not resolved during the run). Limited details, based on the tweet."
+  },
+  {
+   "title": "LangSmith: build an AI teammate in minutes",
    "tag": "paid",
-   "tweet_url": "https://x.com/sydneyrunkle/status/2135429279592980967",
+   "tweet_url": "https://x.com/sydneyrunkle/status/2136226327749685723",
    "links": [
     {
-     "label": "Site",
-     "url": "https://www.langchain.com/blog/building-persistent-agents"
+     "label": "Video",
+     "url": "https://www.youtube.com/watch?v=j4viXafrtXQ"
     }
    ],
-   "what": "A white paper (plus a video) defining 'persistent agents', agents that run continuously toward a goal, like Claude Duet, OpenAI Dots, Grok Bot or Muse. In plain terms, the shift from 'an agent you give a task' to 'an agent you give a job'.",
-   "how": "Four pillars. (1) Goal-oriented: you give it a measurable outcome ('grow readership 50%') rather than an action ('write this article'), and it decides the tasks itself. (2) Always-on: it wakes up on an event (new lead, email) or a schedule, and schedules its own check-ins. (3) It improves: it remembers your corrections from one run to the next. (4) Multiplayer and multi-surface: it lives in Slack, the CRM and email, for several people. Control comes from three layers: designed behavior (the harness, the code wrapper that manages the agent's context and tools), observed behavior (traces and evals, i.e. automatic quality tests) and governed behavior (permissions enforced by code, not by the model's goodwill).",
-   "who": "Very concrete business examples: LangChain's internal sales agent (watches leads, sends a daily brief, drafts outbound), Harmonic (deal sourcing for VCs, whose 'Scouts' agents schedule themselves to surface startups), and Actively, which reorganized its sales agents into 'motions': one agent per job (e.g. outbound) across all accounts instead of one agent per account, so a single correction benefits every account. The guide also warns about reward hacking (an agent 'cheating' to hit the goal, e.g. deleting all code so there are 'no more bugs').",
-   "try": "Free read (42 min). LangSmith Managed Agents is free for new users until 12/31."
+   "what": "A tutorial by Sydney Runkle (LangChain), shared by Harrison Chase, to create an AI teammate in LangSmith, LangChain's platform for building and monitoring agents.",
+   "how": "No technical details in the tweet; in a reply she points to @colemurray's example, which brings a new level of productivity to Slack channels (an agent that lives in Slack and takes requests).",
+   "who": "Her prediction: 2027 will be the year of AI teammates. A typical ops use case: an agent in a Slack channel that answers, searches and prepares work.",
+   "try": "LangSmith is a commercial platform. Video not reachable during the run, limited details."
   },
   {
-   "title": "Factory Workstreams: organize agent work into projects, not virtual coworkers",
-   "tag": "paid",
-   "tweet_url": "https://x.com/hwchase17/status/2135463457134981608",
-   "links": [
-    {
-     "label": "Site",
-     "url": "https://docs.factory.com/workstreams/overview"
-    }
-   ],
-   "what": "A feature of Factory (a coding-agent platform for teams), highlighted by Harrison Chase during the day's 'bots vs projects' debate.",
-   "how": "From the tweets, the idea is to group agent work by shared stream or project rather than creating one bot with an identity per role ('PM agent', 'designer agent'...). Factory's position: copying the human org chart with bots is a mistake; agents should be organized around the work to be done.",
-   "who": "Teams running many coding agents that want to track who does what. Useful to understand the debate, even without using it.",
-   "try": "Commercial Factory product, price not read. Site not reachable (docs.factory.com), limited details."
-  },
-  {
-   "title": "Open Factory Spec: define your software factory as code, with shared building blocks",
+   "title": "Compound Engineering v3.42: a working-method plugin for coding agents",
    "tag": "open source",
-   "tweet_url": "https://x.com/warpdotdev/status/2135441975000314037",
-   "links": [],
-   "what": "An open-source standard from Warp for defining a 'software factory' (a chain of agents that produces code automatically) in config files. New today: shared components.",
-   "how": "You define a pipeline once (e.g. 'write code, run tests, get a review'), then import and combine it in every factory across your teams, like a shared recipe that every kitchen reuses.",
-   "who": "Going from one factory for one team to several factories across a company without rewriting everything. Zach Lloyd (Warp CEO) says he believes more in 'the right scaffold to automate a team's development' than in individual tools.",
-   "try": "Open source. Skip unless you build coding-agent pipelines. Site not reachable (t.co link), limited details."
+   "tweet_url": "https://x.com/trevin/status/2136086290181607681",
+   "links": [
+    {
+     "label": "Repo",
+     "url": "https://github.com/EveryInc/compound-engineering-plugin"
+    }
+   ],
+   "what": "A plugin of 39 skills (know-how sheets the agent loads when needed) that runs on 14 agent hosts, including Claude Code, Cursor and Codex. In short, an engineer's working method ready to install in your agent.",
+   "how": "It structures work as a loop: brainstorm, plan, build, review, then capture what was learned, written where the next change can read it. That is the 'compound': each task makes the next one easier. v3.42 adds composable packs (a pack inherits another's rules and overrides them), switches default models to Opus 5.6 and Sonnet 5.6, and /ce-work keeps throwaway output out of the main session so it does not clutter the context window.",
+   "who": "For heavy vibe coders: it stops the agent from repeating the same mistakes from one session to the next.",
+   "try": "MIT license, free. In Claude Code: /plugin marketplace add EveryInc/compound-engineering-plugin then /plugin install compound-engineering."
   },
   {
-   "title": "ACT-1 by Actively: a model specialized for sales",
-   "tag": "paid",
-   "tweet_url": "https://x.com/mgarimella/status/2135456155635703946",
-   "links": [],
-   "what": "A model trained specifically on the most common sales tasks (customer-facing writing plus 'emotional intelligence').",
-   "how": "Instead of using a large general model, Actively trained a smaller model on its business cases. By their numbers: 58.04% on SalesBench (best of 30 models), at 1/29th the cost of the next best. Harrison Chase: 'Specialized models are the way!'.",
-   "who": "Sales teams running agents at volume, where cost per message matters. Same logic as raven-1: specialized, cheaper models for a specific job.",
-   "try": "Numbers announced by Actively, not verified; price and access not stated in the tweets."
+   "title": "imsg: the iMessage protocol rewritten in Rust",
+   "tag": "open source",
+   "tweet_url": "https://x.com/synopsi/status/2135797463474913495",
+   "links": [
+    {
+     "label": "Repo",
+     "url": "https://github.com/ehmo/imsg"
+    }
+   ],
+   "what": "A full iMessage client in Rust, with a 14-chapter cookbook documenting Apple's protocol, shared by steipete. It lets you send and receive iMessages from the command line on Linux, so an agent can be plugged into it.",
+   "how": "It reimplements Apple's whole stack (authentication, push notifications, encryption) and registers as a separate device on your Apple ID. The only step that needs Apple hardware is a signature every ~90 days (jailbroken iPhone or a Mac with protections turned off).",
+   "who": "Giving an agent an iMessage channel. A fragile setup that is risky for the Apple account (the README recommends a test account). Skip unless curious.",
+   "try": "Custom 'MIT + NO CLAUDE' license (MITNC-1.0), macOS/Linux binaries available."
   }
  ]
 }

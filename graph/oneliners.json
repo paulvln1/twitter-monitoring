@@ -30,9 +30,9 @@
   "date": "2026-12-06"
  },
  "poteto": {
-  "text": "Tip: when you keep correcting your agent, tell it to 'shift left' and catch issues earlier.",
-  "tweet_id": "2134680206749352047",
-  "date": "2026-12-20"
+  "text": "Conversation with @geoffreyhuntley about building wild projects to explore model capabilities.",
+  "tweet_id": "2136254383751098786",
+  "date": "2026-12-25"
  },
  "simonw": {
   "text": "Conversation with @kieranklaassen about what a team built in a few weeks.",
@@ -465,9 +465,9 @@
   "date": "2026-12-04"
  },
  "hmemcpy": {
-  "text": "Conversation with @geoffreyhuntley about agent-designed programming languages.",
-  "tweet_id": "2135464380158357661",
-  "date": "2026-12-22"
+  "text": "Conversation with @geoffreyhuntley (salute reply, topic unclear).",
+  "tweet_id": "2136139963657748815",
+  "date": "2026-12-24"
  },
  "martin_casado": {
   "text": "Conversation with @CompleteSkeptic, who compares a topic to neural architecture search and learned optimizers.",
@@ -730,9 +730,9 @@
   "date": "2026-12-13"
  },
  "lucasmeijer": {
-  "text": "Conversation with @mitsuhiko about the Pi Roam launch (\"a lot of words\").",
-  "tweet_id": "2135102614802939990",
-  "date": "2026-12-21"
+  "text": "Conversation with @mitsuhiko about the Blood language: fast compiles, memory safety, no GC, effects in signatures.",
+  "tweet_id": "2136095839227671015",
+  "date": "2026-12-24"
  },
  "maxjendrall": {
   "text": "Conversation with @jxnlco, who answers a question with a short \"no\".",
@@ -1105,14 +1105,14 @@
   "date": "2026-12-22"
  },
  "vtrivedy10": {
-  "text": "Conversation with @dexhorthy about model routing for CVE remediation agents.",
-  "tweet_id": "2134047708386148535",
-  "date": "2026-12-18"
+  "text": "\"The Harness Paradox\": stronger models need more harness design for security, auditability and control.",
+  "tweet_id": "2136258565576733096",
+  "date": "2026-12-25"
  },
  "xthanpocock": {
-  "text": "Conversation with @sqs about Amp's new native desktop app.",
-  "tweet_id": "2135327869048074421",
-  "date": "2026-12-22"
+  "text": "Conversation with @geoffreyhuntley exchanging holiday wishes, mentioning Y Combinator.",
+  "tweet_id": "2136063308075835481",
+  "date": "2026-12-24"
  },
  "bytebot": {
   "text": "Conversation with @geoffreyhuntley, who says the missing tool 'just hasn't been built yet'.",
@@ -1248,5 +1248,20 @@
   "text": "Video of Mechazilla catching Starship.",
   "tweet_id": "2135462114399494413",
   "date": "2026-12-22"
+ },
+ "colemurray": {
+  "text": "Conversation with @sydneyrunkle about an AI agent that boosts productivity in Slack channels.",
+  "tweet_id": "2136164776317448580",
+  "date": "2026-12-24"
+ },
+ "fatih": {
+  "text": "Conversation with @steipete about an article steipete found a fun read.",
+  "tweet_id": "2136004008573854205",
+  "date": "2026-12-25"
+ },
+ "laurencepostrv": {
+  "text": "Conversation with @geoffreyhuntley about relationship modeling (Prolog) for access/grant capabilities.",
+  "tweet_id": "2136259236346917144",
+  "date": "2026-12-25"
  }
 }

@@ -530,6 +530,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1765909640364068865/MvH-m0gd_400x400.jpg",
   "profile_url": "https://x.com/cognition"
  },
+ "colemurray": {
+  "bio": "principal eng @tryramp • building glass • prev: OpenInspect",
+  "display_name": "cole murray",
+  "fetched_at": "2026-12-25",
+  "followers": 7266,
+  "handle": "colemurray",
+  "photo": "https://pbs.twimg.com/profile_images/782419146759737344/3j0i0CWB_400x400.jpg",
+  "profile_url": "https://x.com/colemurray"
+ },
  "completeskeptic": {
   "bio": "Sane + 🌶️ takes in an insane AI world... AI capabilities researcher: co-created RLHF/ChatGPT @ @openai now trying to right the wrong 🤭 (ceo @typesafeai)",
   "display_name": "Diogo Almeida",
@@ -781,6 +790,15 @@
   "handle": "every",
   "photo": "https://pbs.twimg.com/profile_images/2087946611716472832/m2zR-Rci_400x400.jpg",
   "profile_url": "https://x.com/every"
+ },
+ "fatih": {
+  "bio": "Software Engineer at @spacexsi\nCreator of vim-go. Design addict. Photographer.\nPreviously at @planetscale, @github, @digitalocean",
+  "display_name": "Fatih Arslan",
+  "fetched_at": "2026-12-25",
+  "followers": 60127,
+  "handle": "fatih",
+  "photo": "https://pbs.twimg.com/profile_images/1959273223733813248/_yJAiZV9_400x400.jpg",
+  "profile_url": "https://x.com/fatih"
  },
  "ft": {
   "bio": "Big stories and breaking news as they are published on https://t.co/EYmAcRLBHv. Register here to access free articles: https://t.co/NRg2hritkA",
@@ -1231,6 +1249,15 @@
   "handle": "latentspacepod",
   "photo": "https://pbs.twimg.com/profile_images/1888346877428641792/rMxtG84Z_400x400.jpg",
   "profile_url": "https://x.com/latentspacepod"
+ },
+ "laurencepostrv": {
+  "bio": "Fingerblasting the frontier.\nWorking on AI-Driven Offensive Security tooling @arbitersec",
+  "display_name": "Laurence",
+  "fetched_at": "2026-12-25",
+  "followers": 922,
+  "handle": "LaurencePostrv",
+  "photo": "https://pbs.twimg.com/profile_images/1940028645130551297/UorSatIZ_400x400.jpg",
+  "profile_url": "https://x.com/LaurencePostrv"
  },
  "lennysan": {
   "bio": "Deeply researched product, growth, and career advice",
