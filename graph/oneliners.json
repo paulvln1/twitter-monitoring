@@ -1,8 +1,8 @@
 {
  "badlogicgames": {
-  "text": "Pi Roam as a locked-down game-making machine for his son, with the parent controlling the agent's tools and access.",
-  "tweet_id": "2135065132535292303",
-  "date": "2026-12-21"
+  "text": "Recommends the blog post \"End Of An Era\" on highcaffeinecontent.com.",
+  "tweet_id": "2136768415109132544",
+  "date": "2026-12-26"
  },
  "hammer_mt": {
   "text": "Joke that FDE stands for \"Fun Data Entry\".",
@@ -65,9 +65,9 @@
   "date": "2026-12-20"
  },
  "zeeg": {
-  "text": "Conversation with @steipete about a shadow market for some tools.",
-  "tweet_id": "2132657385223471300",
-  "date": "2026-12-15"
+  "text": "Conversation with @GeoffreyHuntley about using Usenet as a primitive for agent loops.",
+  "tweet_id": "2136708166381707553",
+  "date": "2026-12-27"
  },
  "ajambrosino": {
   "text": "Tip: Codex custom instructions can set how threads are named and how often they get renamed.",
@@ -190,9 +190,9 @@
   "date": "2026-12-09"
  },
  "charliermarsh": {
-  "text": "Codex thread start latency cut ~75% (3.34s to 0.87s on macOS) via smarter prewarming.",
-  "tweet_id": "2132941377189110236",
-  "date": "2026-12-16"
+  "text": "Conversation with @mitsuhiko about memory-safety bugs; his agent language had a Lean-verified use-after-free.",
+  "tweet_id": "2136909286580322472",
+  "date": "2026-12-26"
  },
  "claudedevs": {
   "text": "Holiday promo: up to 2x Claude usage on eligible paid plans until Jan 3.",
@@ -235,9 +235,9 @@
   "date": "2026-11-26"
  },
  "liambush20": {
-  "text": "LangSmith startup spotlight: Superchat, AI agents answering customers across WhatsApp, email, SMS and phone.",
-  "tweet_id": "2135483399259218011",
-  "date": "2026-12-22"
+  "text": "Argues 2027 is the year of the single \"Monolith agent\": multi-agent setups are a workaround for weak governance.",
+  "tweet_id": "2136938927718010970",
+  "date": "2026-12-27"
  },
  "rblalock": {
   "text": "Conversation with @dexhorthy, a joking reply about Factory.",
@@ -405,9 +405,9 @@
   "date": "2026-12-11"
  },
  "traskjd": {
-  "text": "Conversation with @GeoffreyHuntley about scheduled Google Takeout backups.",
-  "tweet_id": "2131871893678665754",
-  "date": "2026-12-12"
+  "text": "Conversation with @GeoffreyHuntley about the direction of his current project.",
+  "tweet_id": "2136882287887450362",
+  "date": "2026-12-26"
  },
  "abyssroku": {
   "text": "Conversation with @geoffreyhuntley about food and being a foodie.",
@@ -525,9 +525,9 @@
   "date": "2026-12-12"
  },
  "rhyssullivan": {
-  "text": "Conversation with @jxnlco about model speed settings.",
-  "tweet_id": "2132680536753856548",
-  "date": "2026-12-15"
+  "text": "Conversation with @GeoffreyHuntley about collapsing dev tools into one slow, evolutionary build.",
+  "tweet_id": "2136817215785873818",
+  "date": "2026-12-26"
  },
  "xeophon": {
   "text": "Conversation with @dbreunig on whether Claude 'sabotages' tasks or simply makes mistakes.",
@@ -570,9 +570,9 @@
   "date": "2026-12-06"
  },
  "thdxr": {
-  "text": "Conversation with @mitchellh: building should take closer to a week than a year, but speed alone gives bad software.",
-  "tweet_id": "2133963814433386666",
-  "date": "2026-12-18"
+  "text": "Conversation with @kieranklaassen, who cheers on the team's recent work.",
+  "tweet_id": "2136838792271282384",
+  "date": "2026-12-27"
  },
  "stefania_druga": {
   "text": "Releases AutoSim: generates scientific simulators from data as readable, editable code and equations.",
@@ -655,9 +655,9 @@
   "date": "2026-12-09"
  },
  "trashpandaemoji": {
-  "text": "Conversation with @dexhorthy joking about OpenAI and cease-and-desist letters.",
-  "tweet_id": "2131220650576540010",
-  "date": "2026-12-11"
+  "text": "Conversation with @GeoffreyHuntley, who asks his agent to add the idea to his arch-600 game and deploy it.",
+  "tweet_id": "2136825371425210752",
+  "date": "2026-12-26"
  },
  "verrsane": {
   "text": "Reply to LangChain saying OpenClaw was ahead of its time on persistent agents.",
@@ -995,9 +995,9 @@
   "date": "2026-12-16"
  },
  "antoniosarosi": {
-  "text": "Joke about developers expecting to get rich fixing security issues in vibe-coded AI slop.",
-  "tweet_id": "2133045273504919766",
-  "date": "2026-12-16"
+  "text": "Hot take: object-oriented programming was already \"slop\" before LLMs.",
+  "tweet_id": "2136826301134561621",
+  "date": "2026-12-26"
  },
  "awilkinson": {
   "text": "Calls OpenAI's Skydive launch underhyped, comparing it to the first mouse and GUI at Xerox PARC.",
@@ -1303,5 +1303,35 @@
   "text": "Conversation with @mitsuhiko about Pi Roam, stressing the need to get it right.",
   "tweet_id": "2136452949778014403",
   "date": "2026-12-25"
+ },
+ "andreyrisuka": {
+  "text": "Conversation with @sydneyrunkle about local vs cloud agents (and BYOC hosting).",
+  "tweet_id": "2136942688368984204",
+  "date": "2026-12-27"
+ },
+ "kipperrii": {
+  "text": "Conversation with @jxnlco, banter around @alexandr_wang.",
+  "tweet_id": "2137040464096469081",
+  "date": "2026-12-27"
+ },
+ "mdp_sec": {
+  "text": "Conversation with @sydneyrunkle about agent tool design and client-side tool search.",
+  "tweet_id": "2136949825174483186",
+  "date": "2026-12-27"
+ },
+ "msaraivaf": {
+  "text": "Ports the full Windows 3.1 userland to x86-64, running on the Windows 11 kernel with only ntdll.",
+  "tweet_id": "2136830620659568894",
+  "date": "2026-12-26"
+ },
+ "scottwernerd": {
+  "text": "Conversation with @GeoffreyHuntley about software factories vs compiler topics.",
+  "tweet_id": "2136826607700779072",
+  "date": "2026-12-26"
+ },
+ "stevekrouse": {
+  "text": "Launches Fabric, a minimalist, malleable library/protocol for vibe-coded web apps, open to agent PRs.",
+  "tweet_id": "2136771675320455640",
+  "date": "2026-12-27"
  }
 }

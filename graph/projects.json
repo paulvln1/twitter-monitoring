@@ -1,60 +1,55 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "projects": [
   {
-   "title": "Persistent agents: the playbook for in-house AI teammates",
-   "tag": "research",
-   "tweet_url": "https://x.com/sydneyrunkle/status/2136545993717928097",
-   "links": [
-    {
-     "label": "Site",
-     "url": "https://www.langchain.com/blog/building-persistent-agents"
-    }
-   ],
-   "what": "Sydney Runkle (LangChain) shares five write-ups from companies that built an internal AI teammate agent (Kai at Stripe, Pinecone at Sierra, Glass at Ramp, River at Shopify, Flux at DoorDash), plus LangChain's Building Persistent Agents white paper. In short: the recipe for an AI colleague that lives in Slack and works without being prompted.",
-   "how": "Five shared traits: (1) context: connected to data stores, docs, skills/playbooks and company messages; (2) memory: a lesson learned with one user benefits the whole company; (3) multi-surface access: Slack, GitHub, a custom UI, multiplayer; (4) infra: cloud sandboxes (isolated virtual computers), often behind an MCP gateway that controls which tools the agent can reach; (5) proactivity: it runs on schedules or events, not only when spoken to. The white paper adds goals: instead of a task, the agent gets a measurable outcome and decides the tasks. Example: LangChain's sales agent gets a Salesforce lead, checks for reasons not to reach out, researches it, then sends the rep a draft in Slack to approve.",
-   "who": "Ops teams who want agents doing real company work. VC bonus: the paper cites Harmonic's Scout, which schedules itself (\"every Monday, show me the deals our competitors made\"), and Actively, which organizes sales agents by motion so one correction applies to every account.",
-   "try": "Free read (about 42 min). The Stripe, Sierra and DoorDash sites were not reachable, so details of those five cases come from the tweet only."
-  },
-  {
-   "title": "Kanbanestrator: a Jira where your agents take the tickets",
-   "tag": "open source",
-   "tweet_url": "https://x.com/mitsuhiko/status/2136568061130059792",
-   "links": [
-    {
-     "label": "Repo",
-     "url": "https://github.com/mitsuhiko/pi-kanban-orchestrator"
-    }
-   ],
-   "what": "A plugin for Pi Roam (described by its author as an operating system for agents, natively multiplayer) that turns managing a fleet of agents into a Kanban board. In short: you play PM, the agents are your devs.",
-   "how": "Each started card gets an agent working in its own git worktree (a separate copy of the code so agents do not collide). You tell an orchestrator what you want and it works through the cards; three agents run at once by default, a limit kept by the server. You read changes side by side, comment on lines, and land them from one Inbox. Statuses like blocked or needs you are computed, never typed in, so they stay true.",
-   "who": "Anyone running several agents at once, where the bottleneck is human attention: it answers what needs me now, what is happening in each project, and what did this agent do.",
-   "try": "Open source, version 0.1/0.2 and very early (the author calls it slop); GitHub pull requests are not tested yet. About 400 Roam plugins already exist. pi.dev was not reachable, so Roam details are limited."
-  },
-  {
-   "title": "LangSmith Sandboxes: a disposable, secure computer for agents",
+   "title": "LangSmith Sandboxes: cloud sandboxes where your agents can break things safely",
    "tag": "paid",
-   "tweet_url": "https://x.com/hwchase17/status/2136591155232194955",
+   "tweet_url": "https://x.com/sydneyrunkle/status/2136879525602443737",
    "links": [
     {
      "label": "Site",
-     "url": "https://www.langchain.com/langsmith/sandboxes"
+     "url": "https://docs.langchain.com/langsmith/sandboxes"
     }
    ],
-   "what": "Isolated virtual machines where an agent can run the code it writes without touching your infrastructure. In short: E2B or Modal, LangChain edition.",
-   "how": "Each sandbox is a microVM (a small virtual machine, more sealed than a plain container) where the agent is root and can install anything, even Docker. Starts in under a second, hundreds in parallel. An Auth Proxy injects credentials into outgoing requests so the agent never sees secret keys. You can snapshot a sandbox and fork it to explore several options in parallel. Works without LangChain.",
-   "who": "The infra layer of persistent agents: an agent that runs for months needs a computer that keeps its files. Sydney Runkle says every agent she uses for work runs on one.",
-   "try": "Commercial product, self-hosted / bring-your-own-cloud possible. Price not read."
+   "what": "Isolated environments hosted by LangChain where an agent runs code and edits files without touching your real infrastructure. Put simply: a disposable cloud machine for each agent, a bit like the container a Claude Code web session runs in.",
+   "how": "The agent (a program that chains actions with an LLM) gets a sandbox, an isolated virtual computer. It can run risky code there (install packages, run scripts). Network access is filtered by default (restricted egress): only common package registries, code repositories and model APIs are allowed through an allowlist. Going beyond that list requires a support request. Everything is managed from the Sandboxes tab in LangSmith.",
+   "who": "It is the building block for running agents for real in a company. Sydney Runkle (LangChain) says all their agents run on it, and lists 'all agents on sandboxes' among her 2027 predictions. Business case: a cloud agent can be shared by a team, run asynchronously and be audited, unlike an agent on your laptop. A user relayed by @hwchase17 points out it can be self-hosted, which matters for GDPR.",
+   "try": "Generally available on LangSmith Cloud, BYOC (Bring Your Own Cloud: it runs in your own cloud account) and self-hosted. Price not stated in the docs read."
   },
   {
-   "title": "GBrain: Garry Tan cuts from 165 to 24 agents, ships the same",
-   "tag": "research",
-   "tweet_url": "https://x.com/garrytan/status/2136219911873855935",
+   "title": "Muse Glimmer 1.5: Meta's agent model that runs on one GPU",
+   "tag": "open source",
+   "tweet_url": "https://x.com/simon_budziak/status/2136762779428159815",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+    }
+   ],
+   "what": "A 30-billion-parameter model built for agents and coding that you can run on your own machine. Put simply: a 'mini Claude/GPT for agents' you host yourself, without sending your data to an API.",
+   "how": "It is a dense model (every parameter works on every word) with a perception encoder to understand images and video. It handles a context window (the model's working memory) of over 1M tokens, useful for long agent tasks. To fit on consumer hardware, Meta provides 4-bit quantized versions: each number in the model is stored more coarsely, like compressing a photo to JPEG. According to Meta this costs only 1.3 to 2% accuracy and fits in 24/32 GB of GPU memory. Speculative decoding speeds it up further: a small model guesses the next words and the big one only validates them.",
+   "who": "For a company that cannot send its data to the cloud (legal, health, finance, portfolio data...), a fully local agent becomes realistic. Meta claims 65 on AutomationBench and 74.1 on DeepSWE, ahead of similar-size Qwen models. Careful: these benchmarks are self-reported, so test on your own tasks.",
+   "try": "Apache 2.0 license (free commercial use), weights on Hugging Face. Native support in common tools is not there yet: follow their Getting Started guide."
+  },
+  {
+   "title": "Amp: coding threads your team can pick up and continue",
+   "tag": "paid",
+   "tweet_url": "https://x.com/sqs/status/2136875800427368717",
    "links": [],
-   "what": "The YC CEO explains how he slimmed down his agent software factory, relayed by Dex Horthy.",
-   "how": "87 changes merged with 24 agents versus 86 with 165 over 17 hours, with 69% fewer test runs. Rules: at most 10 active threads; whoever writes a change lands it, no handoffs; if more than 10 finished changes wait, nobody starts a new one; a runaway swarm detector stops agents that burn tokens without landing work; instructions cut from 27KB to 6KB; 3 skills deleted; extra AI review only for actions that cannot be undone; a small model writes fixes and a strong model reads them once.",
-   "who": "Anyone running agents in parallel: more agents is not more output. Cap them, avoid handoffs, keep prompts short.",
-   "try": "Not a product, a method; the swarm detector is coming to his gstack tool."
+   "what": "In the Amp coding agent, you share a conversation (thread) with a colleague, and they can continue the work where you left off. Put simply: a Google Doc, but for a coding agent session.",
+   "how": "The agent session (history, context, files touched) lives on the server, not only on your computer, so someone else can join it and restart the agent. The user relayed by @sqs (Amp's CEO) compares: Claude Code can share a link, but read-only.",
+   "who": "It is the 'multiplayer UX' Sydney Runkle predicts for 2027: handing an agent task to a colleague without re-explaining everything. Useful if several people vibe code internal tools together.",
+   "try": "Amp is paid (Amp credits, or your own OpenAI key/subscription). @sqs is also shipping live fixes this weekend (WAV file support for GPT-6.3 Astra, glob syntax)."
+  },
+  {
+   "title": "Fabric: a minimalist material for building web apps together",
+   "tag": "open source",
+   "tweet_url": "https://x.com/stevekrouse/status/2136771675320455640",
+   "links": [],
+   "what": "A small library/protocol by Steve Krouse (Val Town founder) for 'malleable' web apps that anyone can modify, including through an agent that sends a PR.",
+   "how": "He ported all his apps to it, including the blog post that presents it; you can comment or 'have your agent send him a PR'. @mitsuhiko likes the idea, @GeoffreyHuntley replies 'the product is the factory'. Site not accessible, limited details.",
+   "who": "Skip unless curious until more details are available.",
+   "try": "License to be confirmed; details limited because the site could not be reached."
   }
  ]
 }
