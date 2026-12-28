@@ -1,55 +1,60 @@
 {
- "date": "2026-12-27",
- "projects": [
-  {
-   "title": "LangSmith Sandboxes: cloud sandboxes where your agents can break things safely",
-   "tag": "paid",
-   "tweet_url": "https://x.com/sydneyrunkle/status/2136879525602443737",
-   "links": [
+  "date": "2026-12-28",
+  "projects": [
     {
-     "label": "Site",
-     "url": "https://docs.langchain.com/langsmith/sandboxes"
-    }
-   ],
-   "what": "Isolated environments hosted by LangChain where an agent runs code and edits files without touching your real infrastructure. Put simply: a disposable cloud machine for each agent, a bit like the container a Claude Code web session runs in.",
-   "how": "The agent (a program that chains actions with an LLM) gets a sandbox, an isolated virtual computer. It can run risky code there (install packages, run scripts). Network access is filtered by default (restricted egress): only common package registries, code repositories and model APIs are allowed through an allowlist. Going beyond that list requires a support request. Everything is managed from the Sandboxes tab in LangSmith.",
-   "who": "It is the building block for running agents for real in a company. Sydney Runkle (LangChain) says all their agents run on it, and lists 'all agents on sandboxes' among her 2027 predictions. Business case: a cloud agent can be shared by a team, run asynchronously and be audited, unlike an agent on your laptop. A user relayed by @hwchase17 points out it can be self-hosted, which matters for GDPR.",
-   "try": "Generally available on LangSmith Cloud, BYOC (Bring Your Own Cloud: it runs in your own cloud account) and self-hosted. Price not stated in the docs read."
-  },
-  {
-   "title": "Muse Glimmer 1.5: Meta's agent model that runs on one GPU",
-   "tag": "open source",
-   "tweet_url": "https://x.com/simon_budziak/status/2136762779428159815",
-   "links": [
+      "title": "Persistent agents: LangChain's white paper on \"AI teammates\"",
+      "tag": "paid",
+      "tweet_url": "https://x.com/sydneyrunkle/status/2137264560570560700",
+      "links": [
+        {
+          "label": "Site",
+          "url": "https://www.langchain.com/blog/building-persistent-agents"
+        }
+      ],
+      "what": "A long guide (about 42 min read) on building a \"virtual co-worker\" agent that runs continuously instead of a chatbot you launch by hand. Put simply: the difference between a freelancer you call for one job and an employee with a desk, a memory and goals. It lands as OpenAI's year-end report says most of its employees already use persistent agents.",
+      "how": "Four pillars. (1) Goal-oriented: you give it an outcome (e.g. +50% blog readership in a year) and it tracks progress. (2) Always-on: event-driven (wakes on a Slack message, a webhook, or a schedule) and can schedule its own check-ins. (3) Improves over time: a \"dreaming\" job reviews traces (the detailed log of what the agent did) and updates memory. (4) Multiplayer: many people reach it via Slack, email or web, with permissions following the requester. Under the hood: a harness (context summarization, background sub-agents), a runtime (queues, crash recovery via checkpoints) and a sandbox with an auth proxy so agent-written code never sees raw API keys.",
+      "who": "Directly about AI in business. Concrete case: LangChain's GTM Agent reacts to Salesforce events, drafts outreach for reps to approve, compacts each rep's style notes weekly and runs research sub-agents in parallel. Actively moved from one agent per account to one agent per motion (e.g. outbound) so corrections carry across accounts.",
+      "try": "White paper free to read. The product behind it (LangSmith Managed Agents) is paid. It is LangChain content promoting its own tools, but the architecture applies to any stack."
+    },
     {
-     "label": "Site",
-     "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+      "title": "Token saver: 425 paid Claude Code runs to test a cost-saving claim",
+      "tag": "research",
+      "tweet_url": "https://x.com/simon_budziak/status/2137124412293816399",
+      "links": [],
+      "what": "An independent test of a tool promising to cut a coding agent's bill. The tool reported 49.6% savings, but the actual invoice did not go down.",
+      "how": "Paired test: the same task run with and without the tool, 425 runs total, comparing bills. Result: median cost 7.6% higher at low effort, flat at high effort, same quality. The tool counts bytes of trimmed shell output, not billed tokens (the unit you pay for, about 3/4 of a word). Worse, trimmed output can push the agent to re-read the same file.",
+      "who": "Before buying any tool that promises to halve AI costs, ask whether the number comes from the invoice or from an internal meter.",
+      "try": "Nothing to install: a method to remember."
+    },
+    {
+      "title": "Amp: an agent that spins up a cloud Mac to test your site in Safari",
+      "tag": "paid",
+      "tweet_url": "https://x.com/alexandersix_/status/2137156894837866513",
+      "links": [
+        {
+          "label": "Site",
+          "url": "https://ampcode.com/docs/puck#use-puck-in-other-apps-over-mcp"
+        }
+      ],
+      "what": "An Amp user (the coding agent led by @sqs) mentioned in passing that an interaction needed testing in Safari; when he looked back, the agent had started a remote Mac and was already testing. Like a QA intern who grabs the right device on their own.",
+      "how": "Per @sqs, Puck will become a single global agent, the one place to throw requests at. It is usable from other apps over MCP (the standard protocol to plug external tools or agents into an app, a USB port for AI). Amp also has plugins and lets you plug in your Claude account as a model provider.",
+      "who": "The pattern \"one agent that delegates to cloud machines\" is becoming the norm in vibe coding: you describe, the agent orchestrates.",
+      "try": "Paid product. Site not reachable from the run (ampcode.com), limited details."
+    },
+    {
+      "title": "dspy-dsml-adapter: talking to DeepSeek in its native markup",
+      "tag": "open source",
+      "tweet_url": "https://x.com/dbreunig/status/2137418775905587434",
+      "links": [
+        {
+          "label": "Repo",
+          "url": "https://github.com/cmpnd-ai/dspy-dsml-adapter"
+        }
+      ],
+      "what": "A module for DSPy (a Python library that generates and optimizes prompts for you) that formats exchanges with DeepSeek models in the exact format they were trained on (DSML, an XML-like markup).",
+      "how": "Instead of asking for JSON (which models often break on long outputs), it uses the tags the model knows, then repairs badly closed tags and recovers misplaced answers. Reported results on 228 runs: 100% success and 0 parse failures, vs 82% for the default adapter and 54% for JSON.",
+      "who": "Fairly niche (DSPy + DeepSeek developers). The general lesson: speaking to a model in its training format removes bugs.",
+      "try": "MIT license, pip install dspy-dsml-adapter, Python 3.12+. Skip unless curious."
     }
-   ],
-   "what": "A 30-billion-parameter model built for agents and coding that you can run on your own machine. Put simply: a 'mini Claude/GPT for agents' you host yourself, without sending your data to an API.",
-   "how": "It is a dense model (every parameter works on every word) with a perception encoder to understand images and video. It handles a context window (the model's working memory) of over 1M tokens, useful for long agent tasks. To fit on consumer hardware, Meta provides 4-bit quantized versions: each number in the model is stored more coarsely, like compressing a photo to JPEG. According to Meta this costs only 1.3 to 2% accuracy and fits in 24/32 GB of GPU memory. Speculative decoding speeds it up further: a small model guesses the next words and the big one only validates them.",
-   "who": "For a company that cannot send its data to the cloud (legal, health, finance, portfolio data...), a fully local agent becomes realistic. Meta claims 65 on AutomationBench and 74.1 on DeepSWE, ahead of similar-size Qwen models. Careful: these benchmarks are self-reported, so test on your own tasks.",
-   "try": "Apache 2.0 license (free commercial use), weights on Hugging Face. Native support in common tools is not there yet: follow their Getting Started guide."
-  },
-  {
-   "title": "Amp: coding threads your team can pick up and continue",
-   "tag": "paid",
-   "tweet_url": "https://x.com/sqs/status/2136875800427368717",
-   "links": [],
-   "what": "In the Amp coding agent, you share a conversation (thread) with a colleague, and they can continue the work where you left off. Put simply: a Google Doc, but for a coding agent session.",
-   "how": "The agent session (history, context, files touched) lives on the server, not only on your computer, so someone else can join it and restart the agent. The user relayed by @sqs (Amp's CEO) compares: Claude Code can share a link, but read-only.",
-   "who": "It is the 'multiplayer UX' Sydney Runkle predicts for 2027: handing an agent task to a colleague without re-explaining everything. Useful if several people vibe code internal tools together.",
-   "try": "Amp is paid (Amp credits, or your own OpenAI key/subscription). @sqs is also shipping live fixes this weekend (WAV file support for GPT-6.3 Astra, glob syntax)."
-  },
-  {
-   "title": "Fabric: a minimalist material for building web apps together",
-   "tag": "open source",
-   "tweet_url": "https://x.com/stevekrouse/status/2136771675320455640",
-   "links": [],
-   "what": "A small library/protocol by Steve Krouse (Val Town founder) for 'malleable' web apps that anyone can modify, including through an agent that sends a PR.",
-   "how": "He ported all his apps to it, including the blog post that presents it; you can comment or 'have your agent send him a PR'. @mitsuhiko likes the idea, @GeoffreyHuntley replies 'the product is the factory'. Site not accessible, limited details.",
-   "who": "Skip unless curious until more details are available.",
-   "try": "License to be confirmed; details limited because the site could not be reached."
-  }
- ]
+  ]
 }
