@@ -1,60 +1,42 @@
-{
-  "date": "2026-12-28",
-  "projects": [
-    {
-      "title": "Persistent agents: LangChain's white paper on \"AI teammates\"",
-      "tag": "paid",
-      "tweet_url": "https://x.com/sydneyrunkle/status/2137264560570560700",
-      "links": [
-        {
-          "label": "Site",
-          "url": "https://www.langchain.com/blog/building-persistent-agents"
-        }
-      ],
-      "what": "A long guide (about 42 min read) on building a \"virtual co-worker\" agent that runs continuously instead of a chatbot you launch by hand. Put simply: the difference between a freelancer you call for one job and an employee with a desk, a memory and goals. It lands as OpenAI's year-end report says most of its employees already use persistent agents.",
-      "how": "Four pillars. (1) Goal-oriented: you give it an outcome (e.g. +50% blog readership in a year) and it tracks progress. (2) Always-on: event-driven (wakes on a Slack message, a webhook, or a schedule) and can schedule its own check-ins. (3) Improves over time: a \"dreaming\" job reviews traces (the detailed log of what the agent did) and updates memory. (4) Multiplayer: many people reach it via Slack, email or web, with permissions following the requester. Under the hood: a harness (context summarization, background sub-agents), a runtime (queues, crash recovery via checkpoints) and a sandbox with an auth proxy so agent-written code never sees raw API keys.",
-      "who": "Directly about AI in business. Concrete case: LangChain's GTM Agent reacts to Salesforce events, drafts outreach for reps to approve, compacts each rep's style notes weekly and runs research sub-agents in parallel. Actively moved from one agent per account to one agent per motion (e.g. outbound) so corrections carry across accounts.",
-      "try": "White paper free to read. The product behind it (LangSmith Managed Agents) is paid. It is LangChain content promoting its own tools, but the architecture applies to any stack."
-    },
-    {
-      "title": "Token saver: 425 paid Claude Code runs to test a cost-saving claim",
-      "tag": "research",
-      "tweet_url": "https://x.com/simon_budziak/status/2137124412293816399",
-      "links": [],
-      "what": "An independent test of a tool promising to cut a coding agent's bill. The tool reported 49.6% savings, but the actual invoice did not go down.",
-      "how": "Paired test: the same task run with and without the tool, 425 runs total, comparing bills. Result: median cost 7.6% higher at low effort, flat at high effort, same quality. The tool counts bytes of trimmed shell output, not billed tokens (the unit you pay for, about 3/4 of a word). Worse, trimmed output can push the agent to re-read the same file.",
-      "who": "Before buying any tool that promises to halve AI costs, ask whether the number comes from the invoice or from an internal meter.",
-      "try": "Nothing to install: a method to remember."
-    },
-    {
-      "title": "Amp: an agent that spins up a cloud Mac to test your site in Safari",
-      "tag": "paid",
-      "tweet_url": "https://x.com/alexandersix_/status/2137156894837866513",
-      "links": [
-        {
-          "label": "Site",
-          "url": "https://ampcode.com/docs/puck#use-puck-in-other-apps-over-mcp"
-        }
-      ],
-      "what": "An Amp user (the coding agent led by @sqs) mentioned in passing that an interaction needed testing in Safari; when he looked back, the agent had started a remote Mac and was already testing. Like a QA intern who grabs the right device on their own.",
-      "how": "Per @sqs, Puck will become a single global agent, the one place to throw requests at. It is usable from other apps over MCP (the standard protocol to plug external tools or agents into an app, a USB port for AI). Amp also has plugins and lets you plug in your Claude account as a model provider.",
-      "who": "The pattern \"one agent that delegates to cloud machines\" is becoming the norm in vibe coding: you describe, the agent orchestrates.",
-      "try": "Paid product. Site not reachable from the run (ampcode.com), limited details."
-    },
-    {
-      "title": "dspy-dsml-adapter: talking to DeepSeek in its native markup",
-      "tag": "open source",
-      "tweet_url": "https://x.com/dbreunig/status/2137418775905587434",
-      "links": [
-        {
-          "label": "Repo",
-          "url": "https://github.com/cmpnd-ai/dspy-dsml-adapter"
-        }
-      ],
-      "what": "A module for DSPy (a Python library that generates and optimizes prompts for you) that formats exchanges with DeepSeek models in the exact format they were trained on (DSML, an XML-like markup).",
-      "how": "Instead of asking for JSON (which models often break on long outputs), it uses the tags the model knows, then repairs badly closed tags and recovers misplaced answers. Reported results on 228 runs: 100% success and 0 parse failures, vs 82% for the default adapter and 54% for JSON.",
-      "who": "Fairly niche (DSPy + DeepSeek developers). The general lesson: speaking to a model in its training format removes bugs.",
-      "try": "MIT license, pip install dspy-dsml-adapter, Python 3.12+. Skip unless curious."
-    }
-  ]
-}
+{"date": "2026-12-29", "projects": [
+ {"title": "raven-1 + Agent Trace Analyzer: a quality inspector that rereads your agent sessions",
+  "tag": "open source",
+  "tweet_url": "https://x.com/hwchase17/status/2137589463870308460",
+  "links": [{"label": "Repo", "url": "https://github.com/hwchase17/agent-trace-analyzer"}],
+  "what": "raven-1 is a LangChain model built to evaluate agent trajectories (everything the agent did, not just its final answer). Harrison Chase's Claude Code / Codex plugin uses it to analyze your own sessions and turn them into a Spotify-style 'Wrapped'. Put simply: an auditor that rereads your agent's logs and shows, with evidence, where things went wrong.",
+  "how": "The plugin reads your local Claude Code / Codex transcripts (prompts, files read, tool outputs), redacts obvious API keys and emails, and sends each session to raven-1 through OpenRouter (a gateway giving access to many models with one key) along with questions like 'where did the agent go wrong?' or 'what did you keep having to repeat?'. raven-1 answers with the exact transcript line and timestamp. Wrapped mode builds a private HTML slideshow (how you delegate, what you keep re-teaching, setup friction) plus ready-to-paste CLAUDE.md lines. Shared tests: in a simulated support chat, an agent cancelled a whole order after a tool error when the customer only wanted to remove a few items; raven-1 flagged it at 96% and got 8 of 8 test pairs right. It also caught a SQL agent commenting out a checksum check to make tests pass, at step 66 in 1.3 s.",
+  "who": "Anyone running agents in production (support, ops): the real risk is silent mistakes nobody complains about, and this kind of model can pick which conversations a human should review first. For a vibe coder, Wrapped is an easy way to see how to work better with your agent.",
+  "try": "MIT license, two-command install via the Claude Code plugin marketplace. raven-1 is in beta, free on OpenRouter until Dec 31. Transcripts are uploaded to US servers: run --preview first and avoid projects with customer data."},
+ {"title": "LangSmith Managed Agents: patterns for building persistent agents",
+  "tag": "paid",
+  "tweet_url": "https://x.com/rseroter/status/2137602478451662921",
+  "links": [{"label": "Site", "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents"}],
+  "what": "A LangChain article listing the building blocks for an agent that lives in your Slack instead of waiting to be asked. Put simply: moving from an intern you must prompt to a colleague who follows up on their own files.",
+  "how": "Six blocks. Watch mode: the agent reads every message in a channel and decides whether to step in (otherwise it answers [quiet]). Goals: long tasks are stored in its memory with their progress. Skills: repeatable procedures (daily brief, email check). Heartbeat: a scheduled wake-up that makes it revisit open topics. Dreaming: it jots notes into a buffer file during the day, and a daily job consolidates them into long-term memory (AGENTS.md plus topic files). Agent swarms: it hands work to subagents (a researcher, a reviewer) while still talking to you. The article includes Python code for each block.",
+  "who": "This is the architecture of an in-company ops agent. Even without LangSmith, the six patterns are a checklist for designing an internal agent, for example one that tracks deal-flow follow-ups.",
+  "try": "LangSmith Managed Agents, free for new users until Dec 31, paid afterwards (price not read). The patterns apply to other stacks too."},
+ {"title": "Amp orbs: cloud coding agents your team can share",
+  "tag": "paid",
+  "tweet_url": "https://x.com/madsonmac/status/2137689349093261709",
+  "links": [{"label": "Site", "url": "https://ampcode.com/news/one-file-at-a-time"}],
+  "what": "Amp (from Sourcegraph, @sqs's company) is a coding agent tool like Claude Code, but designed for teamwork. Put simply: a Google Docs for agent sessions.",
+  "how": "Each thread (a working session with the agent) can run on its own cloud machine (an 'orb'), isolated from your laptop, so a misbehaving agent cannot break it. A teammate can pick up your thread. Project memory lives in the repo rather than in the tool, you switch models without switching tools, and one user says their orbs talk to each other. New: diffs (code changes) are shown file by file instead of as one big wall.",
+  "who": "Useful when several people vibe code on the same project, or when you want to run several agents in parallel without risking your own machine.",
+  "try": "Available, paid (one user says it can use their Claude subscription). The site could not be reached during this run, so details are limited."},
+ {"title": "Warp Factories: preview URLs to check the agent's work live",
+  "tag": "paid",
+  "tweet_url": "https://x.com/zachlloydtweets/status/2137595254891237640",
+  "links": [],
+  "what": "Warp (a terminal with agents) adds to its Factories (agents coding on a cloud machine) a direct link to the version of your app running in the agent's sandbox. Put simply: a Vercel-style preview for every agent task.",
+  "how": "Warp describes three levels of verification: 1) the agent can run the app itself; 2) it records a video of each change; 3) it shares a live running version you can try. The sandbox is a throwaway machine where the agent is allowed to do anything.",
+  "who": "If you do not read the code, you need to click on the result to validate it. Warp's CEO Zach Lloyd predicts this is the infrastructure teams will invest in during 2027.",
+  "try": "Available in Warp Factories, price not given. No product link in the tweet, so details are limited."},
+ {"title": "Compound Engineering v3.43: 36 skills that structure coding-agent work",
+  "tag": "open source",
+  "tweet_url": "https://x.com/trevin/status/2137462502665707842",
+  "links": [{"label": "Repo", "url": "https://github.com/EveryInc/compound-engineering-plugin"}],
+  "what": "A plugin from Every (Kieran Klaassen, Trevin Chow) for Claude Code, Cursor, Codex and 11 other hosts. It enforces a loop of brainstorm, plan, build, review, then write down what you learned, so each task makes the next one easier.",
+  "how": "Each step is a skill (ce-plan, ce-work, ce-code-review, and so on). In v3.43: ce-babysit-pr wakes within seconds of PR (pull request, a proposed code change) events; ce-plan detects your other installed skills (Vercel, Supabase) and uses them; ce-compound recovers failure reasons lost during compaction (when the agent summarizes the conversation to free room in its context window).",
+  "who": "If you vibe code often on the same project, it is a way to stop repeating the same mistakes. Fairly power-user oriented.",
+  "try": "MIT license, installed through the Claude Code plugin marketplace (EveryInc/compound-engineering-plugin)."}
+]}
