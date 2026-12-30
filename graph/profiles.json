@@ -458,6 +458,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1687482850105270273/MgjW3ML__400x400.jpg",
   "profile_url": "https://x.com/bradwmorris"
  },
+ "brickywhat": {
+  "bio": "Growing @browserbase 🅱️ Startups. Sobriety. Smarketing. Sass. 🦋 prev @join_arc @paloaltontwks @ucla",
+  "display_name": "Erika⚡️⚡️",
+  "fetched_at": "2026-12-30",
+  "followers": 13479,
+  "handle": "brickywhat",
+  "photo": "https://pbs.twimg.com/profile_images/1888665550123159552/xPyYoC3H_400x400.jpg",
+  "profile_url": "https://x.com/brickywhat"
+ },
  "build": {
   "bio": "Coding agent for building ambitious software",
   "display_name": "Grok Build",
@@ -709,6 +718,15 @@
   "handle": "dexhorthy",
   "photo": "https://pbs.twimg.com/profile_images/1936650128518938624/tCFV_MZO_400x400.jpg",
   "profile_url": "https://x.com/dexhorthy"
+ },
+ "diegopetrucci": {
+  "bio": "tortellini influencer\n\nbuilding @TheLastHarness",
+  "display_name": "Diego",
+  "fetched_at": "2026-12-30",
+  "followers": 1332,
+  "handle": "diegopetrucci",
+  "photo": "https://pbs.twimg.com/profile_images/1620003227671449602/P1j5qUmt_400x400.jpg",
+  "profile_url": "https://x.com/diegopetrucci"
  },
  "dillon_mulroy": {
   "bio": "principal engineer @cloudflare • tweets about functional programming, typescript, neovim, & formula 1 • https://t.co/6Vr6DiQmze • https://t.co/tlUe9v8Ha4",
@@ -1484,6 +1502,15 @@
   "photo": "https://pbs.twimg.com/profile_images/2003718708368179200/Aa9epTxt_400x400.jpg",
   "profile_url": "https://x.com/matanSF"
  },
+ "mathfax": {
+  "bio": "building the future of ai @typesafeai",
+  "display_name": "Eugene Shvarts",
+  "fetched_at": "2026-12-30",
+  "followers": 2091,
+  "handle": "mathfax",
+  "photo": "https://pbs.twimg.com/profile_images/2100659744486936577/VYfTeKoN_400x400.jpg",
+  "profile_url": "https://x.com/mathfax"
+ },
  "matsonj": {
   "bio": "excel user & data enthusiast. living the dream at MotherDuck",
   "display_name": "Jacob Matson",
@@ -2159,6 +2186,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1519180377604034560/NxI03WYE_400x400.jpg",
   "profile_url": "https://x.com/sqs"
  },
+ "sriharshakonda1": {
+  "bio": "Founder, Originlink\nBuilding data pipelines and AI agents, starting with hotels\nBuilding Recall, open-source Mac memory over MCP\nPosting the Process",
+  "display_name": "Harsha Kondapalli",
+  "fetched_at": "2026-12-30",
+  "followers": 17,
+  "handle": "SriharshaKonda1",
+  "photo": "https://pbs.twimg.com/profile_images/2134853156064399360/CPxDiNmO_400x400.jpg",
+  "profile_url": "https://x.com/SriharshaKonda1"
+ },
  "stableshaman": {
   "bio": "everything i say is a gross oversimplification of a complex multifaceted issue",
   "display_name": "shaman",
@@ -2347,6 +2383,15 @@
   "handle": "TheStalwart",
   "photo": "https://pbs.twimg.com/profile_images/2066048089908199424/0iHOXOcE_400x400.jpg",
   "profile_url": "https://x.com/TheStalwart"
+ },
+ "thezachmueller": {
+  "bio": "Head of Dev Rel at neocloud darling @LambdaAPI. Ex-HF. Hardware nerd. Usually yelling at NCCL over things. Posts are my own.",
+  "display_name": "Zach Mueller",
+  "fetched_at": "2026-12-30",
+  "followers": 20371,
+  "handle": "TheZachMueller",
+  "photo": "https://pbs.twimg.com/profile_images/2068693452494131200/HmeoQx4g_400x400.jpg",
+  "profile_url": "https://x.com/TheZachMueller"
  },
  "thijs": {
   "bio": "maker of many projects\n20yo @stanford • prev: @openai (robotics), @discord",

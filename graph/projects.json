@@ -1,42 +1,75 @@
-{"date": "2026-12-29", "projects": [
- {"title": "raven-1 + Agent Trace Analyzer: a quality inspector that rereads your agent sessions",
-  "tag": "open source",
-  "tweet_url": "https://x.com/hwchase17/status/2137589463870308460",
-  "links": [{"label": "Repo", "url": "https://github.com/hwchase17/agent-trace-analyzer"}],
-  "what": "raven-1 is a LangChain model built to evaluate agent trajectories (everything the agent did, not just its final answer). Harrison Chase's Claude Code / Codex plugin uses it to analyze your own sessions and turn them into a Spotify-style 'Wrapped'. Put simply: an auditor that rereads your agent's logs and shows, with evidence, where things went wrong.",
-  "how": "The plugin reads your local Claude Code / Codex transcripts (prompts, files read, tool outputs), redacts obvious API keys and emails, and sends each session to raven-1 through OpenRouter (a gateway giving access to many models with one key) along with questions like 'where did the agent go wrong?' or 'what did you keep having to repeat?'. raven-1 answers with the exact transcript line and timestamp. Wrapped mode builds a private HTML slideshow (how you delegate, what you keep re-teaching, setup friction) plus ready-to-paste CLAUDE.md lines. Shared tests: in a simulated support chat, an agent cancelled a whole order after a tool error when the customer only wanted to remove a few items; raven-1 flagged it at 96% and got 8 of 8 test pairs right. It also caught a SQL agent commenting out a checksum check to make tests pass, at step 66 in 1.3 s.",
-  "who": "Anyone running agents in production (support, ops): the real risk is silent mistakes nobody complains about, and this kind of model can pick which conversations a human should review first. For a vibe coder, Wrapped is an easy way to see how to work better with your agent.",
-  "try": "MIT license, two-command install via the Claude Code plugin marketplace. raven-1 is in beta, free on OpenRouter until Dec 31. Transcripts are uploaded to US servers: run --preview first and avoid projects with customer data."},
- {"title": "LangSmith Managed Agents: patterns for building persistent agents",
-  "tag": "paid",
-  "tweet_url": "https://x.com/rseroter/status/2137602478451662921",
-  "links": [{"label": "Site", "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents"}],
-  "what": "A LangChain article listing the building blocks for an agent that lives in your Slack instead of waiting to be asked. Put simply: moving from an intern you must prompt to a colleague who follows up on their own files.",
-  "how": "Six blocks. Watch mode: the agent reads every message in a channel and decides whether to step in (otherwise it answers [quiet]). Goals: long tasks are stored in its memory with their progress. Skills: repeatable procedures (daily brief, email check). Heartbeat: a scheduled wake-up that makes it revisit open topics. Dreaming: it jots notes into a buffer file during the day, and a daily job consolidates them into long-term memory (AGENTS.md plus topic files). Agent swarms: it hands work to subagents (a researcher, a reviewer) while still talking to you. The article includes Python code for each block.",
-  "who": "This is the architecture of an in-company ops agent. Even without LangSmith, the six patterns are a checklist for designing an internal agent, for example one that tracks deal-flow follow-ups.",
-  "try": "LangSmith Managed Agents, free for new users until Dec 31, paid afterwards (price not read). The patterns apply to other stacks too."},
- {"title": "Amp orbs: cloud coding agents your team can share",
-  "tag": "paid",
-  "tweet_url": "https://x.com/madsonmac/status/2137689349093261709",
-  "links": [{"label": "Site", "url": "https://ampcode.com/news/one-file-at-a-time"}],
-  "what": "Amp (from Sourcegraph, @sqs's company) is a coding agent tool like Claude Code, but designed for teamwork. Put simply: a Google Docs for agent sessions.",
-  "how": "Each thread (a working session with the agent) can run on its own cloud machine (an 'orb'), isolated from your laptop, so a misbehaving agent cannot break it. A teammate can pick up your thread. Project memory lives in the repo rather than in the tool, you switch models without switching tools, and one user says their orbs talk to each other. New: diffs (code changes) are shown file by file instead of as one big wall.",
-  "who": "Useful when several people vibe code on the same project, or when you want to run several agents in parallel without risking your own machine.",
-  "try": "Available, paid (one user says it can use their Claude subscription). The site could not be reached during this run, so details are limited."},
- {"title": "Warp Factories: preview URLs to check the agent's work live",
-  "tag": "paid",
-  "tweet_url": "https://x.com/zachlloydtweets/status/2137595254891237640",
-  "links": [],
-  "what": "Warp (a terminal with agents) adds to its Factories (agents coding on a cloud machine) a direct link to the version of your app running in the agent's sandbox. Put simply: a Vercel-style preview for every agent task.",
-  "how": "Warp describes three levels of verification: 1) the agent can run the app itself; 2) it records a video of each change; 3) it shares a live running version you can try. The sandbox is a throwaway machine where the agent is allowed to do anything.",
-  "who": "If you do not read the code, you need to click on the result to validate it. Warp's CEO Zach Lloyd predicts this is the infrastructure teams will invest in during 2027.",
-  "try": "Available in Warp Factories, price not given. No product link in the tweet, so details are limited."},
- {"title": "Compound Engineering v3.43: 36 skills that structure coding-agent work",
-  "tag": "open source",
-  "tweet_url": "https://x.com/trevin/status/2137462502665707842",
-  "links": [{"label": "Repo", "url": "https://github.com/EveryInc/compound-engineering-plugin"}],
-  "what": "A plugin from Every (Kieran Klaassen, Trevin Chow) for Claude Code, Cursor, Codex and 11 other hosts. It enforces a loop of brainstorm, plan, build, review, then write down what you learned, so each task makes the next one easier.",
-  "how": "Each step is a skill (ce-plan, ce-work, ce-code-review, and so on). In v3.43: ce-babysit-pr wakes within seconds of PR (pull request, a proposed code change) events; ce-plan detects your other installed skills (Vercel, Supabase) and uses them; ce-compound recovers failure reasons lost during compaction (when the agent summarizes the conversation to free room in its context window).",
-  "who": "If you vibe code often on the same project, it is a way to stop repeating the same mistakes. Fairly power-user oriented.",
-  "try": "MIT license, installed through the Claude Code plugin marketplace (EveryInc/compound-engineering-plugin)."}
-]}
+{
+ "date": "2026-12-30",
+ "projects": [
+  {
+   "title": "raven-1 (LangChain): a model that rereads your agent's whole run and finds where it went wrong",
+   "tag": "paid",
+   "tweet_url": "https://x.com/CobusGreylingZA/status/2137872843509555370",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://docs.langchain.com/langsmith/online-evaluations-trajectory-model"
+    }
+   ],
+   "what": "A \"trajectory model\": a specialized model that reads the full history of an agent session and answers questions about it. In plain terms: a quality inspector who rewatches the whole match, not just the final score.",
+   "how": "The \"trajectory\" is the ordered list of everything that happened in a conversation: user messages, model replies, tool calls and their results. You define typed questions (did the agent loop? did it break a rule? was the user frustrated?). raven-1 reads the trajectory and answers each question with exact quotes from the session as evidence. It runs automatically on each conversation once it ends (an \"online eval\" = continuous evaluation on real traffic). The docs explain why a dedicated model: an LLM-as-judge (a big LLM used as a grader) is too expensive across thousands of long sessions, and small decision models do not have a large enough context window to read them in full.",
+   "who": "An agent's final answer can look fine while it did nonsense before (10 useless calls, a made-up fact later corrected...). As soon as you put agents in production (support, ops), this kind of tool tells you where they get stuck and where a human had to step in. LangChain also used it for a \"Wrapped\" of your Claude Code / Codex sessions (your agent year in review).",
+   "try": "Beta, free until January 1, 2027 00:00 UTC, then paid. Requires a LangSmith Plus or Enterprise plan on the cloud (not self-hosted). Can also be tried without a LangSmith account via OpenRouter or Vercel AI Gateway."
+  },
+  {
+   "title": "LangSmith for Coding Agents: what each agent-written PR costs",
+   "tag": "paid",
+   "tweet_url": "https://x.com/divyasan0/status/2138032683863466339",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://docs.langchain.com/langsmith/coding-agents"
+    }
+   ],
+   "what": "A dashboard that links your coding agents' bill (Claude Code, Codex, Cursor) to the pull requests they actually shipped. In plain terms: each agent's expense report, sorted by deliverable.",
+   "how": "Each agent sends its \"traces\" (the detailed log of each session: tokens, model, cost) to LangSmith. You connect GitHub or GitLab, and the tool ties each \"thread\" (a work session) to the PR it opened. You get: cost per merged PR, time to merge, cache rate (share of tokens reused from a cache, so cheaper), the most expensive PRs with the model and engineer behind them, and the cost of work that never became a PR (code reviews, investigations). An evaluator also sorts sessions by type: feature, bugfix, refactor, review, off topic.",
+   "who": "AI spend is easy to see as a total but not as return on investment. This is the kind of reporting an ops lead or CFO will want when a team spends thousands of dollars on agents. The idea carries over to any team: measure cost per delivered task, not just total cost.",
+   "try": "Beta, built into LangSmith (paid offering), official plugins for the main coding agents."
+  },
+  {
+   "title": "Warp Factories: a debugger for your teams of subagents",
+   "tag": "paid",
+   "tweet_url": "https://x.com/warpdotdev/status/2137957395875893253",
+   "links": [],
+   "what": "A view that shows in detail what an agent \"factory\" does in Warp, the agentic terminal. In plain terms: your browser's Network tab, but for a team of agents.",
+   "how": "When a main agent delegates to subagents (sub-agents that each take part of the task), the debugger shows a timeline of all activity, breaks down cost, model used and latency (response time) at each level, and shows each subagent's traces so you can see what was passed along during \"context handoffs\" (when one agent hands the baton and the context to another). Zach Lloyd (Warp's CEO) calls this \"factory engineering\": the job becomes building systems of agents rather than driving one agent to a PR. He is also testing a 3D view of the factory.",
+   "who": "Once you do multi-agent work, the bug is no longer \"the model was wrong\" but \"the information got lost between two agents\". This kind of view helps spot that.",
+   "try": "Available in Warp Factories, price not given in the tweet. Site not reachable (warp.dev), limited details."
+  },
+  {
+   "title": "LangSmith Sandboxes: disposable computers so your agents can run code safely",
+   "tag": "paid",
+   "tweet_url": "https://x.com/hwchase17/status/2138127247013974256",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://docs.langchain.com/langsmith/sandboxes"
+    }
+   ],
+   "what": "Isolated environments (sandboxes) where an agent can run code or handle files without touching your infrastructure. In plain terms: an E2B / Daytona style sandbox built into LangSmith.",
+   "how": "Sub-second startup, no maximum lifetime (files stay attached to the thread), common tools preinstalled plus your repo's dependencies, \"snapshots\" (a picture of a ready environment to restart it identically). An \"auth proxy\" injects API keys into outgoing requests, so secrets are never inside the sandbox (if the agent gets manipulated, it cannot steal them). By default, outbound network is limited to an allowlist (package registries, repos, model APIs). Available on cloud, BYOC (in your own cloud) or self-hosted. Harrison Chase's advice: a fresh sandbox per session, or one per user if they need the same files across sessions.",
+   "who": "An agent that codes or analyzes data needs to run things, and you do not want that on your machine or server. Harrison Chase spent the day offering it in replies to tweets (including for a \"how many agent game playtests for $10\" benchmark).",
+   "try": "Generally available on LangSmith, requires the langsmith>=0.18.0 SDK (Python)."
+  },
+  {
+   "title": "bb: an agentic IDE that modifies itself",
+   "tag": "open source",
+   "tweet_url": "https://x.com/dexhorthy/status/2138070536152592658",
+   "links": [
+    {
+     "label": "Repo",
+     "url": "https://github.com/get-bb/bb"
+    }
+   ],
+   "what": "An \"agentic\" IDE that can control, customize and automate itself. Dex Horthy describes it as a \"Pi-shaped\" self-modifying thing (Pi = the minimalist harness by Mario Zechner / Armin Ronacher).",
+   "how": "Work happens in threads you follow live, can steer at any time or hand off to another agent. Every surface (desktop app, web, CLI, HTTP API) drives bb the same way, so an agent can drive bb just like you. It uses the provider CLI you already have signed in (Claude Code, Codex...).",
+   "who": "For people who want to build their own \"software factory\". Interesting to look at, but niche unless you orchestrate several agents in parallel.",
+   "try": "npx bb-app@latest then localhost:38886, or the desktop app (macOS Apple Silicon; Linux/Windows in alpha). Anonymous telemetry on by default. Stars not checked."
+  }
+ ]
+}
