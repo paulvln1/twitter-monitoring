@@ -98,6 +98,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1677042510839857154/Kq4tpySA_400x400.jpg",
   "profile_url": "https://x.com/adamwathan"
  },
+ "addyosmani": {
+  "bio": "Claude Code @anthropicai",
+  "display_name": "Addy Osmani",
+  "fetched_at": "2026-12-31",
+  "followers": 597003,
+  "handle": "addyosmani",
+  "photo": "https://pbs.twimg.com/profile_images/2090232066021769216/IwGLjoSy_400x400.jpg",
+  "profile_url": "https://x.com/addyosmani"
+ },
  "agrimsingh": {
   "bio": "building @spacexsi @grok @bot // teaching @ https://t.co/tpc1Nwqrix // community https://t.co/2mTTsnMgAY \nwhisky guru & dj",
   "display_name": "agrim singh",
@@ -233,6 +242,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1864729396801945600/Hfze5w-k_400x400.jpg",
   "profile_url": "https://x.com/andonlabs"
  },
+ "andrew_n_carr": {
+  "bio": "co-founder leading science @getcartwheel co-founder advisor @arcade_ai Past: Codex @OpenAI, Brain @GoogleAI, world ranked Tetris player",
+  "display_name": "Andrew Carr 🤸",
+  "fetched_at": "2026-12-31",
+  "followers": 30758,
+  "handle": "andrew_n_carr",
+  "photo": "https://pbs.twimg.com/profile_images/2069224163307659264/ASh-yk_b_400x400.jpg",
+  "profile_url": "https://x.com/andrew_n_carr"
+ },
  "andrewcurran_": {
   "bio": "🏰 - I write about AI, mostly. Expect some strange sights.",
   "display_name": "Andrew Curran",
@@ -304,6 +322,15 @@
   "handle": "AriesTheCoder",
   "photo": "https://pbs.twimg.com/profile_images/2106702198709362688/rFkqItOz_400x400.jpg",
   "profile_url": "https://x.com/AriesTheCoder"
+ },
+ "artificialanlys": {
+  "bio": "Independent analysis of AI",
+  "display_name": "Artificial Analysis",
+  "fetched_at": "2026-12-31",
+  "followers": 206574,
+  "handle": "ArtificialAnlys",
+  "photo": "https://pbs.twimg.com/profile_images/2042402069320290304/A8C1lP07_400x400.jpg",
+  "profile_url": "https://x.com/ArtificialAnlys"
  },
  "astuyve": {
   "bio": "AWS Hero 💫, Staff eng @Datadoghq\n\nAKA Aaron Stuyvenberg\n\nAsk me about your p99 (opinions mine)",
@@ -493,6 +520,15 @@
   "handle": "caspar_br",
   "photo": "https://pbs.twimg.com/profile_images/1982513791498625024/mTCEFECz_400x400.jpg",
   "profile_url": "https://x.com/caspar_br"
+ },
+ "chaliy": {
+  "bio": "Doing things with code; self identified geek; vaccinated; former Snowflake in ЗСУ;  @everrunshq; bashkit; yolop",
+  "display_name": "Mykhailo Chalyi",
+  "fetched_at": "2026-12-31",
+  "followers": 1436,
+  "handle": "chaliy",
+  "photo": "https://pbs.twimg.com/profile_images/2014825160352616448/IXwwk4-A_400x400.jpg",
+  "profile_url": "https://x.com/chaliy"
  },
  "chandancks4u": {
   "bio": "Founder, Zoroval | Evals from your production AI failures | Writing about LLM evals, agent traces and eval gates | Built compressGPT",
@@ -863,6 +899,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1959273223733813248/_yJAiZV9_400x400.jpg",
   "profile_url": "https://x.com/fatih"
  },
+ "floydophone": {
+  "bio": "Dad\nDX @Vercel\nPrev: Dagster, Twitter, Excalidraw, Smyte, Instagram, Facebook, React.js",
+  "display_name": "Pete Hunt 🚁",
+  "fetched_at": "2026-12-31",
+  "followers": 36415,
+  "handle": "floydophone",
+  "photo": "https://pbs.twimg.com/profile_images/1526250708340822018/VG199ELt_400x400.jpg",
+  "profile_url": "https://x.com/floydophone"
+ },
  "ft": {
   "bio": "Big stories and breaking news as they are published on https://t.co/EYmAcRLBHv. Register here to access free articles: https://t.co/NRg2hritkA",
   "display_name": "Financial Times",
@@ -943,6 +988,15 @@
   "handle": "hackgoofer",
   "photo": "https://pbs.twimg.com/profile_images/1815413306267750400/ETZxbmbu_400x400.jpg",
   "profile_url": "https://x.com/hackgoofer"
+ },
+ "hadoukentino": {
+  "bio": "Dev → PM → AI builder. I keep finding new ways to not write the code myself.\n\nLinkedIn: https://t.co/EdmkYUzYmD\nPassion: https://t.co/HyuvrxoJbN",
+  "display_name": "Ken Florentino",
+  "fetched_at": "2026-12-31",
+  "followers": 68,
+  "handle": "hadoukentino",
+  "photo": "https://pbs.twimg.com/profile_images/2104218817819734016/ewDeyHmu_400x400.jpg",
+  "profile_url": "https://x.com/hadoukentino"
  },
  "hamelhusain": {
   "bio": "Evals Evals Evals @OpenAI \n\nAbout Me: https://t.co/P6WyeKk13C",
@@ -1385,6 +1439,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1940028645130551297/UorSatIZ_400x400.jpg",
   "profile_url": "https://x.com/LaurencePostrv"
  },
+ "leerob": {
+  "bio": "Product at SpaceX. Previously Cursor and Vercel/Next.js. Helping build @bot.",
+  "display_name": "Lee Robinson",
+  "fetched_at": "2026-12-31",
+  "followers": 320787,
+  "handle": "leerob",
+  "photo": "https://pbs.twimg.com/profile_images/1862717563311968256/xfgt1L9l_400x400.jpg",
+  "profile_url": "https://x.com/leerob"
+ },
  "lennysan": {
   "bio": "Deeply researched product, growth, and career advice",
   "display_name": "Lenny Rachitsky",
@@ -1520,6 +1583,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1998409400432918528/1VOeyK7V_400x400.jpg",
   "profile_url": "https://x.com/matsonj"
  },
+ "matt_slotnick": {
+  "bio": "flâneur mode",
+  "display_name": "Matt Slotnick",
+  "fetched_at": "2026-12-31",
+  "followers": 16347,
+  "handle": "matt_slotnick",
+  "photo": "https://pbs.twimg.com/profile_images/2137992889296965632/FoS9h8VE_400x400.jpg",
+  "profile_url": "https://x.com/matt_slotnick"
+ },
  "mattbergland": {
   "bio": "marketing @cognition prev @windsurf (acq)",
   "display_name": "Matt Bergland",
@@ -1564,6 +1636,15 @@
   "handle": "mdp_sec",
   "photo": "https://pbs.twimg.com/profile_images/2036271052666654720/csRNSpCs_400x400.jpg",
   "profile_url": "https://x.com/mdp_sec"
+ },
+ "meekaale": {
+  "bio": "Reliable agentic workhorse for everyday tasks.",
+  "display_name": "Mikael Brockman",
+  "fetched_at": "2026-12-31",
+  "followers": 8109,
+  "handle": "meekaale",
+  "photo": "https://pbs.twimg.com/profile_images/2099090499281752065/wnXn8GQ__400x400.jpg",
+  "profile_url": "https://x.com/meekaale"
  },
  "melkeydev": {
   "bio": "CLI + Builds @vercel. https://t.co/WGegciszSw . prev @twitch",
@@ -1897,6 +1978,15 @@
   "handle": "rasbt",
   "photo": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_400x400.jpg",
   "profile_url": "https://x.com/rasbt"
+ },
+ "rauchg": {
+  "bio": "@vercel CEO",
+  "display_name": "Guillermo Rauch",
+  "fetched_at": "2026-12-31",
+  "followers": 939584,
+  "handle": "rauchg",
+  "photo": "https://pbs.twimg.com/profile_images/1783856060249595904/8TfcCN0r_400x400.jpg",
+  "profile_url": "https://x.com/rauchg"
  },
  "raveeshbhalla": {
   "bio": "Meat proxy @orizuai. Ex-Netflix, LinkedIn | I tinker, therefore I am",
@@ -2276,6 +2366,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1955622250629021696/WOrOq2Mw_400x400.jpg",
   "profile_url": "https://x.com/sydneyrunkle"
  },
+ "sysxplore": {
+  "bio": "Linux,  AI, open source & security news, daily 🐧 Learn Linux → https://t.co/gPoaPe38pj, @fswlinux.",
+  "display_name": "sysxplore",
+  "fetched_at": "2026-12-31",
+  "followers": 103379,
+  "handle": "sysxplore",
+  "photo": "https://pbs.twimg.com/profile_images/2132498661376462848/I21jPp-n_400x400.jpg",
+  "profile_url": "https://x.com/sysxplore"
+ },
  "tamurphy": {
   "bio": "Data Eng @Mercury | x: PM AI @astronomerio Founder @meltanodata Data @GitLab @ConcertGenetics | PhD @VanderbiltU | Husband, Dad 👦🏼👦🏼👧🏼",
   "display_name": "Taylor A Murphy",
@@ -2608,6 +2707,15 @@
   "handle": "yikesawjeez",
   "photo": "https://pbs.twimg.com/profile_images/1842482456903208960/4QltT4Z9_400x400.jpg",
   "profile_url": "https://x.com/yikesawjeez"
+ },
+ "yuchenj_uw": {
+  "bio": "Cooking fun AI systems & products @databricks. Prev: co-founder & CTO @ Hyperbolic, OctoAI (acquired by @nvidia) Apache TVM, PhD @ University of Washington.",
+  "display_name": "Yuchen Jin",
+  "fetched_at": "2026-12-31",
+  "followers": 310408,
+  "handle": "Yuchenj_UW",
+  "photo": "https://pbs.twimg.com/profile_images/1319081238439751681/kCcqnwoF_400x400.jpg",
+  "profile_url": "https://x.com/Yuchenj_UW"
  },
  "zachlloydtweets": {
   "bio": "Trying to build impactful software.  Founder @warpdotdev, former Principal eng @Google.",
