@@ -5,8 +5,8 @@
   "date": "2026-12-31"
  },
  "hammer_mt": {
-  "text": "Conversation with @dbreunig about agencies and consultancies: cross-pollination is the core asset.",
-  "tweet_id": "2138262712505291100",
+  "text": "Casual conversation with @kieranklaassen.",
+  "tweet_id": "2138594662227271907",
   "date": "2026-12-31"
  },
  "sydneyrunkle": {
@@ -65,9 +65,9 @@
   "date": "2026-12-20"
  },
  "zeeg": {
-  "text": "Conversation with @GeoffreyHuntley about Rust crate splitting and watching enabled features.",
-  "tweet_id": "2138478485647835295",
-  "date": "2026-12-31"
+  "text": "Conversation with @dexhorthy about StarCraft II bots written as deterministic code.",
+  "tweet_id": "2138848424837714026",
+  "date": "2027-01-01"
  },
  "ajambrosino": {
   "text": "Anniversary post: \"10 years ago today\".",
@@ -130,9 +130,9 @@
   "date": "2026-12-27"
  },
  "agrimsingh": {
-  "text": "Conversation with @jxnlco, who asked for a link to a shared resource.",
-  "tweet_id": "2128490950225993817",
-  "date": "2026-12-03"
+  "text": "Grok 5 one-shot demos; swyx shares his own first attempt in reply.",
+  "tweet_id": "2138823796396376387",
+  "date": "2027-01-01"
  },
  "ahmetb": {
   "text": "Thread with @GeoffreyHuntley about Israeli law and same-sex marriage, prompted by a Grok exchange.",
@@ -445,9 +445,9 @@
   "date": "2026-12-17"
  },
  "anthropicai": {
-  "text": "Anthropic publishes technical overviews of how it trains models to be aligned and evaluates its alignment methods.",
-  "tweet_id": "2135070130212159638",
-  "date": "2026-12-21"
+  "text": "Anthropic's head of engineering apologizes for privacy and anti-fraud mistakes and promises more staffing.",
+  "tweet_id": "2138823724597948788",
+  "date": "2027-01-01"
  },
  "awesomekling": {
   "text": "Conversation with @GeoffreyHuntley about whether small or big teams win when building is commoditized.",
@@ -465,9 +465,9 @@
   "date": "2026-12-04"
  },
  "hmemcpy": {
-  "text": "Amp user request; @sqs enables a feature flag for them.",
-  "tweet_id": "2137208546332750130",
-  "date": "2026-12-27"
+  "text": "Conversation with @GeoffreyHuntley about his record quine relay project.",
+  "tweet_id": "2138627232503345340",
+  "date": "2026-12-31"
  },
  "martin_casado": {
   "text": "Take: failing to adapt to others' frame of reference is an EQ deficiency, not an IQ surplus.",
@@ -545,9 +545,9 @@
   "date": "2026-12-18"
  },
  "mattbergland": {
-  "text": "Casual conversation with @GeoffreyHuntley about sports culture in Australia.",
-  "tweet_id": "2129474021490307452",
-  "date": "2026-12-06"
+  "text": "New Year greetings exchanged with @swyx.",
+  "tweet_id": "2138531578594959768",
+  "date": "2026-12-31"
  },
  "omarsar0": {
   "text": "Lists accounts he follows for context engineering content, including @sydneyrunkle, @HamelHusain and @dexhorthy.",
@@ -765,9 +765,9 @@
   "date": "2026-12-11"
  },
  "anothercodingx": {
-  "text": "Week-long test of LangChain's raven-1: ~2,500 calls, 5M-token traces, eval critics and live tool-call gating.",
-  "tweet_id": "2137610691427364918",
-  "date": "2026-12-28"
+  "text": "Question on which parts of an agent stack to outsource; hwchase17 says keep outsourced parts model-independent.",
+  "tweet_id": "2138753105974206882",
+  "date": "2026-12-31"
  },
  "daniellenton1": {
   "text": "Conversation with @hwchase17 about LangChain's task routing write-up.",
@@ -925,9 +925,9 @@
   "date": "2026-12-14"
  },
  "sigkitten": {
-  "text": "Conversation with @steipete about a SwiftUI-only hack and React Native compatibility.",
-  "tweet_id": "2137959474472124721",
-  "date": "2026-12-29"
+  "text": "Conversation with @GeoffreyHuntley about an idea he is exploring with \"seed\".",
+  "tweet_id": "2138819939192779160",
+  "date": "2027-01-01"
  },
  "skalskip92": {
   "text": "Real-time meme classification from a webcam with Gemini Decision 2, ~480ms per request.",
@@ -940,9 +940,9 @@
   "date": "2026-12-19"
  },
  "bradgessler": {
-  "text": "Joke that a new cohort of users is about to find out (image post).",
-  "tweet_id": "2132969487792259377",
-  "date": "2026-12-16"
+  "text": "Conversation with @kieranklaassen about rewriting things in Blood, writing your own programming language.",
+  "tweet_id": "2138462299262496813",
+  "date": "2026-12-31"
  },
  "deansacoransky": {
   "text": "2025: can the model do it; 2026: for hours; 2027: is it allowed. Auth and permissions are the main barriers.",
@@ -1050,9 +1050,9 @@
   "date": "2026-12-16"
  },
  "vela_gao": {
-  "text": "Reaction to raven-1: agent trajectories are a rich source of data for evals.",
-  "tweet_id": "2133271879620440073",
-  "date": "2026-12-16"
+  "text": "Reading Hamel Husain and Shreya Shankar's evals book to prepare for 2027.",
+  "tweet_id": "2138692932823855581",
+  "date": "2026-12-31"
  },
  "andonlabs": {
   "text": "Their autonomous seller agent listed diamonds for $12 decillion, sold two, then guessed it was a software glitch.",
@@ -1115,9 +1115,9 @@
   "date": "2026-12-24"
  },
  "bytebot": {
-  "text": "Feedback to Amp about an OpenAI model integration; @sqs asks to send it to @OpenAIDevs.",
-  "tweet_id": "2137367273644200414",
-  "date": "2026-12-28"
+  "text": "Conversation with @GeoffreyHuntley about whirlpool.net.au and its origins as a wares site.",
+  "tweet_id": "2138858489833562359",
+  "date": "2027-01-01"
  },
  "drahirt": {
   "text": "Clip of xQc vibe coding a game with agents while wondering what JSON is.",
@@ -1180,8 +1180,8 @@
   "date": "2026-12-20"
  },
  "kitlangton": {
-  "text": "Conversation with @GeoffreyHuntley about a long compilation job finishing.",
-  "tweet_id": "2138355390161326456",
+  "text": "Conversation with @GeoffreyHuntley about building fast with the Blood language.",
+  "tweet_id": "2138745510198739282",
   "date": "2026-12-31"
  },
  "andrewginns": {
@@ -1325,9 +1325,9 @@
   "date": "2026-12-26"
  },
  "scottwernerd": {
-  "text": "Conversation with @GeoffreyHuntley about software factories vs compiler topics.",
-  "tweet_id": "2136826607700779072",
-  "date": "2026-12-26"
+  "text": "Conversation with @GeoffreyHuntley about the BBS game TradeWars 2002.",
+  "tweet_id": "2138822504869249287",
+  "date": "2027-01-01"
  },
  "stevekrouse": {
   "text": "Launches Fabric, a minimalist, malleable library/protocol for vibe-coded web apps, open to agent PRs.",
@@ -1335,9 +1335,9 @@
   "date": "2026-12-27"
  },
  "harrisonju": {
-  "text": "Conversation with @GeoffreyHuntley, short agreement.",
-  "tweet_id": "2138267301397053929",
-  "date": "2026-12-30"
+  "text": "Conversation with @mitsuhiko about mixed results of cache warming and tail-based compaction.",
+  "tweet_id": "2138608934998900988",
+  "date": "2026-12-31"
  },
  "hunvreus": {
   "text": "Conversation with @GeoffreyHuntley about Canva valuation write-downs.",
@@ -1415,9 +1415,9 @@
   "date": "2026-12-29"
  },
  "addyosmani": {
-  "text": "Says a contested post was written by hand over hours with edits from six teammates, after AI-writing accusations.",
-  "tweet_id": "2138409491297394762",
-  "date": "2026-12-31"
+  "text": "Apology for the undisclosed system fingerprinting check in the Claude apps and lack of communication.",
+  "tweet_id": "2137782466043654191",
+  "date": "2027-01-01"
  },
  "andrew_n_carr": {
   "text": "Conversation with @swyx about a claim, asking for the source.",
@@ -1473,5 +1473,35 @@
   "text": "Conversation with @CompleteSkeptic about someone's lack of an undergrad degree.",
   "tweet_id": "2138329806865658188",
   "date": "2026-12-30"
+ },
+ "danintheory": {
+  "text": "Announces a \"singular update\" to OpenAI's math repo history (Dec 31, 2026).",
+  "tweet_id": "2138766014485864878",
+  "date": "2026-12-31"
+ },
+ "hsvsphere": {
+  "text": "Conversation with @GeoffreyHuntley about an Elon Musk post.",
+  "tweet_id": "2138764102621438421",
+  "date": "2026-12-31"
+ },
+ "marionawfal": {
+  "text": "Post on how trash chutes work; swyx uses the topic to compare Grok 5 one-shot explainers.",
+  "tweet_id": "2137812109560102977",
+  "date": "2027-01-01"
+ },
+ "nelsondsouzaa": {
+  "text": "Conversation with @mitsuhiko about experimenting with Pi Roam plugins.",
+  "tweet_id": "2138664097390420428",
+  "date": "2026-12-31"
+ },
+ "senerman": {
+  "text": "Conversation with @GeoffreyHuntley, who says all his code is open source.",
+  "tweet_id": "2138787971142664231",
+  "date": "2027-01-01"
+ },
+ "trungtphan": {
+  "text": "Report that Anthropic routed a third-party tracker through a first-party subdomain to bypass ad blockers.",
+  "tweet_id": "2138548021990461685",
+  "date": "2026-12-31"
  }
 }

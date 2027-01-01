@@ -1,68 +1,80 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "projects": [
   {
-   "title": "Deep Agents (LangChain): an open source agent harness rivaling Claude Code",
+   "title": "Open Factory Spec: define a whole agent factory in files",
    "tag": "open source",
-   "tweet_url": "https://x.com/t_bengre/status/2138316337625633105",
+   "tweet_url": "https://x.com/zachlloydtweets/status/2138680696478843081",
    "links": [
     {
-     "label": "Benchmarks",
-     "url": "https://docs.langchain.com/oss/python/deepagents/benchmarks"
-    },
-    {
      "label": "Repo",
-     "url": "https://github.com/langchain-ai/deepagents"
-    },
-    {
-     "label": "Site",
-     "url": "https://www.langchain.com/deep-agents"
+     "url": "https://github.com/warpdotdev/open-factory-spec"
     }
    ],
-   "what": "The open source shell around an AI model (the harness) for long, multi-step tasks. Put simply, a generic Claude Code you can plug into any model (Claude, GPT, open-weight Kimi, or a local model).",
-   "how": "Deep Agents adds to the model (1) planning (it splits the task into steps), (2) a virtual filesystem where it stores notes and intermediate results instead of keeping everything in memory, (3) sub-agents: it delegates subtasks to agents that each have their own context window (their own working memory, so no pollution), (4) long-term memory, human-in-the-loop (you approve some actions before they run), skills and MCP tools. LangChain benchmarked it against Claude Code, Codex and Pi with the same models (Opus 5.5, GPT-6.1 Sol, Kimi K3.1 Pro) on coding (Terminal-Bench) and on professional work: 48 APEX-Agents tasks in investment banking, law and management consulting, plus 40 Harvey LAB legal tasks. Stated result: competitive with native harnesses, often at a lower cost, with no custom system prompt.",
-   "who": "Avoiding lock-in to one vendor. One user (@akashpai) says he moved all his company's agent work onto it, precisely to avoid depending on a model vendor and to track business evals over time. For an ops team: the building block for an internal agent (deal analysis, document due diligence) that can run on the cheapest model that does the job.",
-   "try": "MIT license, Python and JS/TS SDKs (pip install deepagents), or the hosted LangSmith Managed Agents version. GitHub stars not checked."
+   "what": "A standard format (by Warp, MIT license) to define a team of agents that produces software. In short, a version-controlled Dockerfile or job description for your whole agent system, instead of prompts scattered across everyone's laptop.",
+   "how": "A folder with a factory.yaml (central config: repos, default model, governance rules) plus Markdown/YAML files. A foreman agent (the orchestrator that hands out work) receives tasks from Slack, a ticket, a webhook or a cron schedule, and delegates to specialized workers (triage, spec, implementation, review), each with its own model, harness and skills. Each worker runs in a runner, an isolated Linux/macOS/Windows sandbox. An optional Blueprint sets the stages, written in natural language. Scorers (LLM-as-a-judge) and benchmarks replay past tasks to compare two configurations.",
+   "who": "Once you move from one agent to several agents handing work to each other, you can't tell whether a prompt or model change helped or broke something. Here everything is versioned in Git: test a config on a branch, measure, keep or roll back. A concrete picture of how to architect a multi-agent system in a company.",
+   "try": "Open source (MIT), spec available on GitHub; implemented by Warp's Factories platform. Adoption by others is still unproven. Site warp.dev was not reachable; details come from the README."
   },
   {
-   "title": "Amp as a full office: a founder runs his business with no local computer",
+   "title": "LangSmith Managed Agents: hosting governed team agents",
    "tag": "paid",
-   "tweet_url": "https://x.com/iannuttall/status/2138273753893109918",
-   "links": [],
-   "what": "An experience report. @iannuttall wiped his MacBook and unplugged his Mac Mini: his whole business runs in Amp (Sourcegraph's coding agent), driven from his phone.",
-   "how": "Each conversation with the agent (thread) runs in an orb, a cloud sandbox (a disposable, isolated virtual machine), so agents don't step on each other or depend on your laptop. Around it: spaces (one per topic: SEO, admin, research), scheduled threads (recurring tasks, like a cron job handed to an agent), support emails arriving by webhook (a URL that automatically receives an event) and triggering the agent, portals to preview an app, runners (your own machines when a real Mac is needed) and Puck, a voice assistant to check on your threads while walking. Threads can talk to each other (example given: a cloud thread and a MacBook thread organizing video footage together overnight).",
-   "who": "Shows concretely what a company operated by agents looks like: support, SEO, admin, deployment. A useful model for organizing ops: one space per function, scheduled tasks, email triggers.",
-   "try": "Paid (he reports about $100/month of Amp + $200 Claude + $100 ChatGPT). Site not accessible (ampcode.com), limited details."
+   "tweet_url": "https://x.com/hwchase17/status/2138711492568764815",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://www.langchain.com/langsmith/managed-agents"
+    }
+   ],
+   "what": "LangChain hosts and runs your persistent agents (which live for days, not just one conversation) so the whole team can use them. In short, a Heroku for agents with IT-grade guardrails.",
+   "how": "You keep the agent code in your repo (agent.py, instructions, skills, tools) and deploy with mda deploy. LangSmith provides durable execution (the agent resumes after a crash, even after waiting days for human approval), per-user tool auth (a team shares an agent without sharing access), a policy engine (mandatory pause before sensitive actions, blocked tool calls, kill switch, isolated sandbox with an allowlist of hosts), traces and evals, and an LLM Gateway with spend limits and provider fallbacks.",
+   "who": "Harrison Chase says most harness work today is governance (LLM access, tool auth, evals), not context engineering tricks. That is exactly what blocks large companies: security/compliance is the top blocker from mid-market up, per LangChain's report.",
+   "try": "Plus and Enterprise plans, consumption-based pricing (rates not listed); LangSmith cloud, your own cloud (AWS/Azure/GCP) or self-hosted."
   },
   {
-   "title": "The verification checklist to stop reviewing your agents' code",
-   "tag": "open source",
-   "tweet_url": "https://x.com/BHolmesDev/status/2138414486814089223",
-   "links": [],
-   "what": "5 steps to trust pull requests made by agents without reading them line by line. Zach Lloyd (Warp CEO) suggests pasting it straight into your agent.",
-   "how": "(1) Clean up existing tests, since the agent imitates the tests it sees, and cover critical flows (signup, payment) with E2E tests (tests that simulate a real user end to end, e.g. Playwright); (2) speed up the linter and tests (the agent runs them every turn: if they are slow, everything is slow); (3) add a QA agent that clicks through your staging app (a test copy of the site) using computer use; (4) use property testing / fuzzing (the tool automatically generates thousands of odd cases instead of the 3 you imagined); (5) keep an eye on verified languages (too early to migrate, per the author).",
-   "who": "Exactly the vibe coding case: you can't review the code, so safety comes from automated tests. Steps 1-3 are within reach even for non-engineers.",
-   "try": "Free, it's a method. Mentions Warp Factories (paid) for computer-use QA."
+   "title": "Amp: a coding agent with one isolated instance per feature",
+   "tag": "paid",
+   "tweet_url": "https://x.com/sqs/status/2138780025453481997",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://ampcode.com"
+    }
+   ],
+   "what": "Sourcegraph's coding agent; @sqs (its CEO) relays several enthusiastic user reports, including five months of exclusive use.",
+   "how": "According to the relayed reports: each feature gets its own independent instance, so several features move forward in parallel without worktrees or the risk of overwriting each other's work. A feature can be put on a box and shared by link for isolated testing, with no config. It can connect to OpenRouter (e.g. to use DeepSeek). For sandboxes in your own cloud, sqs currently recommends Modal's CLI; a built-in option is in the works.",
+   "who": "Vibe coding several workstreams in parallel, and showing a demo to a non-technical colleague by link. Downside of the day: Apple cancelled their TestFlight builds, so the iOS app can't be installed or updated.",
+   "try": "Pricing not verified. Site ampcode.com was not reachable; details are limited."
   },
   {
-   "title": "Pi Roam: agents that build their own apps (Liquid Software)",
+   "title": "Cache-aware compaction: summarize the conversation before the cache expires",
    "tag": "open source",
-   "tweet_url": "https://x.com/exomoon0/status/2138270453504614895",
-   "links": [],
-   "what": "Pi Roam, an agent harness extended by plugins, is nearing 2,000 plugins. Put simply, the agent doesn't just chat: it creates mini-apps (interfaces) and then uses them.",
-   "how": "Each widget is a small Pi Roam app; you ask in plain language and the agent generates or changes the interface. Examples relayed by @mitsuhiko: a digital photo frame turned into a dashboard where each widget updates on a simple prompt; a 3D printing plugin that became a full app (projects, printers) while still being just a plugin.",
-   "who": "The end of fixed software: instead of hunting for the perfect tool, your agent builds the interface you need. Interesting for throwaway internal ops tools.",
-   "try": "No official link in the tweets; status and license not stated."
+   "tweet_url": "https://x.com/mitsuhiko/status/2138606701733695895",
+   "links": [
+    {
+     "label": "Repo",
+     "url": "https://github.com/mitsuhiko/pi-compaction"
+    }
+   ],
+   "what": "A plugin for the Pi Roam agent, by Armin Ronacher (@mitsuhiko), that automatically compacts a long idle conversation at the right moment to save money.",
+   "how": "After each response it estimates when the prompt cache will expire. One minute before, if you haven't sent anything, it asks for a summary of the conversation while the cache is still warm (cheap to reread). It only does so if the expected saving is at least $0.50, assuming a 50% chance you resume: break-even is around 310K tokens on Claude Opus and 440K on Sonnet.",
+   "who": "Very long agent sessions get expensive once the cache has expired, because the whole context is billed at full price again. Armin himself says results are mixed and depend on how you work. Fairly niche, but a good example of harness-level experimentation.",
+   "try": "Add git:github.com/mitsuhiko/pi-compaction in Pi Roam's Plugins page; no license stated, experimental."
   },
   {
-   "title": "Ekabuild: a Rust rewrite of the Nix build daemon",
-   "tag": "open source",
-   "tweet_url": "https://x.com/jonringer117/status/2138327972507754529",
-   "links": [],
-   "what": "Infra tool to build software with Nix in a distributed way (global scheduling, shared cache). Relayed by Geoffrey Huntley.",
-   "how": "Global build scheduling, a content-addressed store for smaller syncs, an unprivileged build daemon, build client registration and build leases.",
-   "who": "Skip unless curious: very low level, no direct link to day-to-day ops.",
-   "try": "Beta."
+   "title": "OpenAI cache-rate alerts: know before your bill balloons",
+   "tag": "paid",
+   "tweet_url": "https://x.com/jxnlco/status/2138649710957101307",
+   "links": [
+    {
+     "label": "Site",
+     "url": "https://platform.openai.com/settings/organization/alerts"
+    }
+   ],
+   "what": "The OpenAI API platform now emails you when your cache hit rate (the share of the prompt reread from cache) drops below a threshold you set.",
+   "how": "The cache only works if the start of the prompt is identical from one call to the next. The example given: someone adds a timestamp at the start of every prompt, nothing matches anymore, the cache breaks, and cost and latency quietly explode. The alert warns you.",
+   "who": "A simple ops guardrail for any team running agents in production. Ignore it if you don't use the OpenAI API directly.",
+   "try": "Available in the OpenAI platform settings. Details come from the tweet (the page requires login)."
   }
  ]
 }
