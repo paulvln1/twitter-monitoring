@@ -70,9 +70,9 @@
   "date": "2027-01-01"
  },
  "ajambrosino": {
-  "text": "Anniversary post: \"10 years ago today\".",
-  "tweet_id": "2137335998866399605",
-  "date": "2026-12-28"
+  "text": "Conversation with @GeoffreyHuntley about something that already existed on the 1st.",
+  "tweet_id": "2138834302171599104",
+  "date": "2027-01-01"
  },
  "iruletheworldmo": {
   "text": "Claims Sam Altman faces mounting pressure to step down as OpenAI CEO.",
@@ -85,9 +85,9 @@
   "date": "2026-12-26"
  },
  "bentlegen": {
-  "text": "Built a Claude Projects-style feature as a plugin for Pi Roam.",
-  "tweet_id": "2137614460059570179",
-  "date": "2026-12-28"
+  "text": "Conversation with @mitsuhiko, who jokes about replacing the Riverside recording tool.",
+  "tweet_id": "2139059230816497708",
+  "date": "2027-01-01"
  },
  "eliaslumer": {
   "text": "Conversation with @dexhorthy about inspecting Codex and Claude Code harnesses via open source code or a local proxy.",
@@ -335,9 +335,9 @@
   "date": "2026-12-31"
  },
  "pepicrft": {
-  "text": "Uses Amp in the data center to take Mac minis out of rotation by asking the agent.",
-  "tweet_id": "2138185702542098518",
-  "date": "2026-12-30"
+  "text": "Conversation with @GeoffreyHuntley about @AmpCode.",
+  "tweet_id": "2138938872285569388",
+  "date": "2027-01-01"
  },
  "sama": {
   "text": "Conversation with @jxnlco, who tagged visualization builders.",
@@ -375,9 +375,9 @@
   "date": "2026-12-03"
  },
  "lennysan": {
-  "text": "Lists under-hyped Codex/ChatGPT features: Composer predictions and browser use.",
-  "tweet_id": "2138422072091295844",
-  "date": "2026-12-31"
+  "text": "Conversation with @swyx, joking that the agents can connect to the internet via dial-up.",
+  "tweet_id": "2138362695535697962",
+  "date": "2027-01-02"
  },
  "lulumeservey": {
   "text": "Conversation with @dbreunig about attempts that fall apart when several examples are compared side by side.",
@@ -530,9 +530,9 @@
   "date": "2026-12-27"
  },
  "xeophon": {
-  "text": "Conversation with @HamelHusain: formal verification for agentic coding often just means typed languages.",
-  "tweet_id": "2138356750390898906",
-  "date": "2026-12-30"
+  "text": "Conversation with @sqs about an @AmpCode feature, credited to @hameonline and @toolmantim.",
+  "tweet_id": "2139068824628678748",
+  "date": "2027-01-01"
  },
  "dboskovic": {
   "text": "Conversation with @dexhorthy, who asks what gave something away.",
@@ -570,14 +570,14 @@
   "date": "2026-12-06"
  },
  "thdxr": {
-  "text": "Conversation with @GeoffreyHuntley teasing a New Year's Eve reveal.",
-  "tweet_id": "2138393893322576240",
-  "date": "2026-12-31"
+  "text": "Conversation with @dexhorthy about his new programming language.",
+  "tweet_id": "2139022320157016152",
+  "date": "2027-01-02"
  },
  "stefania_druga": {
-  "text": "Releases AutoSim: generates scientific simulators from data as readable, editable code and equations.",
-  "tweet_id": "2130539517790826697",
-  "date": "2026-12-09"
+  "text": "Game request to @GeoffreyHuntley's Grok 5 game-building bot, in progress.",
+  "tweet_id": "2139220235572097100",
+  "date": "2027-01-02"
  },
  "varungodbole": {
   "text": "Conversation with @CompleteSkeptic about focusing on smooth, reliable model capabilities rather than use cases.",
@@ -605,9 +605,9 @@
   "date": "2026-12-18"
  },
  "shrekoverflow": {
-  "text": "Conversation with @geoffreyhuntley asking a bot to fix level two of his plane game.",
-  "tweet_id": "2136651235940041017",
-  "date": "2026-12-26"
+  "text": "Game request to @GeoffreyHuntley's bot; he replied with a link to the result.",
+  "tweet_id": "2139191052087312568",
+  "date": "2027-01-02"
  },
  "shubhamintech": {
   "text": "Conversation with @hamelhusain about apologies after a controversy in the evals community.",
@@ -655,9 +655,9 @@
   "date": "2026-12-09"
  },
  "trashpandaemoji": {
-  "text": "Conversation with @GeoffreyHuntley, who asks his agent to add the idea to his arch-600 game and deploy it.",
-  "tweet_id": "2136825371425210752",
-  "date": "2026-12-26"
+  "text": "Game request to @GeoffreyHuntley's Grok 5 game-building bot, in progress.",
+  "tweet_id": "2139196411509919976",
+  "date": "2027-01-02"
  },
  "verrsane": {
   "text": "Advises clients against building on the Claude SDK; prefers multi-model agent frameworks.",
@@ -730,9 +730,9 @@
   "date": "2026-12-13"
  },
  "lucasmeijer": {
-  "text": "Announces a 10-person Pi Roam hackathon on January 9th near Amsterdam.",
-  "tweet_id": "2137206626444562712",
-  "date": "2026-12-28"
+  "text": "Conversation with @mitsuhiko about Pi Roam's design: the inbox as a core building block and local models.",
+  "tweet_id": "2139119016794853394",
+  "date": "2027-01-01"
  },
  "maxjendrall": {
   "text": "Conversation with @jxnlco, who answers a question with a short \"no\".",
@@ -740,9 +740,9 @@
   "date": "2026-12-11"
  },
  "naveennaidu_m": {
-  "text": "Monologue named Best Mac App 2026 by MacStories.",
-  "tweet_id": "2135040088283488671",
-  "date": "2026-12-21"
+  "text": "New Year's greeting post.",
+  "tweet_id": "2139014990065815816",
+  "date": "2027-01-01"
  },
  "openai": {
   "text": "OpenAI's Binary ExploitBench: GPT-6.2 Cyber built working exploits from patch binaries in nearly every case.",
@@ -925,9 +925,9 @@
   "date": "2026-12-14"
  },
  "sigkitten": {
-  "text": "Conversation with @GeoffreyHuntley about an idea he is exploring with \"seed\".",
-  "tweet_id": "2138819939192779160",
-  "date": "2027-01-01"
+  "text": "Conversation with @GeoffreyHuntley, who invites them to join his game-building effort instead of OCR'ing books.",
+  "tweet_id": "2139185911271198928",
+  "date": "2027-01-02"
  },
  "skalskip92": {
   "text": "Real-time meme classification from a webcam with Gemini Decision 2, ~480ms per request.",
@@ -1165,9 +1165,9 @@
   "date": "2026-12-20"
  },
  "davis7": {
-  "text": "Complains about a stuck macOS menu bar warning that his computer-control setup can control his computer.",
-  "tweet_id": "2134853457265967476",
-  "date": "2026-12-21"
+  "text": "Sci-fi book suggestion for @GeoffreyHuntley's bot that rewrites books as playable games.",
+  "tweet_id": "2139209408228032731",
+  "date": "2027-01-02"
  },
  "fuzz_loop": {
   "text": "Conversation with @zachlloydtweets about users disliking GPT 6.2 sol's output vs Neon in Warp's factory.",
@@ -1180,9 +1180,9 @@
   "date": "2026-12-20"
  },
  "kitlangton": {
-  "text": "Conversation with @GeoffreyHuntley about building fast with the Blood language.",
-  "tweet_id": "2138745510198739282",
-  "date": "2026-12-31"
+  "text": "Demo of Grok 5 combined with the 'blood' tool.",
+  "tweet_id": "2139059778991411205",
+  "date": "2027-01-02"
  },
  "andrewginns": {
   "text": "Conversation with @kieranklaassen, who praised something Andrew shared.",
@@ -1335,9 +1335,9 @@
   "date": "2026-12-27"
  },
  "harrisonju": {
-  "text": "Conversation with @mitsuhiko about mixed results of cache warming and tail-based compaction.",
-  "tweet_id": "2138608934998900988",
-  "date": "2026-12-31"
+  "text": "Conversation with @kieranklaassen about his kkfonie music language; the orchestral samples were one-shot.",
+  "tweet_id": "2139057113313731012",
+  "date": "2027-01-01"
  },
  "hunvreus": {
   "text": "Conversation with @GeoffreyHuntley about Canva valuation write-downs.",
@@ -1455,9 +1455,9 @@
   "date": "2026-12-30"
  },
  "meekaale": {
-  "text": "Shared an Amp year-in-review image (link only).",
-  "tweet_id": "2138268913242619918",
-  "date": "2026-12-30"
+  "text": "Conversation with @GeoffreyHuntley, who says the problem raised is solvable.",
+  "tweet_id": "2139025043393015891",
+  "date": "2027-01-01"
  },
  "rauchg": {
   "text": "Conversation with @swyx, a good-morning exchange.",
@@ -1503,5 +1503,30 @@
   "text": "Report that Anthropic routed a third-party tracker through a first-party subdomain to bypass ad blockers.",
   "tweet_id": "2138548021990461685",
   "date": "2026-12-31"
+ },
+ "abeonus": {
+  "text": "Conversation with @mitchellh about Rex's scaletest, which measures how resource usage grows (slope) rather than baseline.",
+  "tweet_id": "2139126078916493383",
+  "date": "2027-01-01"
+ },
+ "biosdotdev": {
+  "text": "Game request to @GeoffreyHuntley's Grok 5 game-building bot, queued.",
+  "tweet_id": "2139195666412851520",
+  "date": "2027-01-02"
+ },
+ "crasperjoome": {
+  "text": "Asked @GeoffreyHuntley's bot to turn the sci-fi book Service Model into a playable game.",
+  "tweet_id": "2139197995862397140",
+  "date": "2027-01-02"
+ },
+ "mgeorgi": {
+  "text": "Conversation with @kieranklaassen about using 'blood' as the compiler for his music language.",
+  "tweet_id": "2139048948593561620",
+  "date": "2027-01-01"
+ },
+ "nickadobos": {
+  "text": "Suggested There Is No Antimemetics Division to @GeoffreyHuntley's bot as a Telltale-style game.",
+  "tweet_id": "2139245574029529301",
+  "date": "2027-01-02"
  }
 }

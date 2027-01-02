@@ -71,6 +71,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1985433557448216576/qwc8NvJ9_400x400.jpg",
   "profile_url": "https://x.com/a1zhang"
  },
+ "abeonus": {
+  "bio": "Co-founder @ Regentis / ex-bla bla bla",
+  "display_name": "Abe Onus",
+  "fetched_at": "2027-01-02",
+  "followers": 136,
+  "handle": "abeonus",
+  "photo": "https://pbs.twimg.com/profile_images/2131992335474946048/dr913xQb_400x400.jpg",
+  "profile_url": "https://x.com/abeonus"
+ },
  "abyssroku": {
   "bio": "Co-founder & CEO @abysshub_com\nZero employees. Just me and AI. Agents ship nonstop, and I'm the bottleneck.",
   "display_name": "Rashid Aliev",
@@ -440,6 +449,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1189543966070464512/l6Twtb5p_400x400.jpg",
   "profile_url": "https://x.com/bheemreddy181"
  },
+ "biosdotdev": {
+  "bio": "🎙️ Podcast: https://t.co/eXOfQqeTsG \n☕️ Discussion App: https://t.co/iRg0CtwEtU",
+  "display_name": "Joe Still",
+  "fetched_at": "2027-01-02",
+  "followers": 671,
+  "handle": "biosdotdev",
+  "photo": "https://pbs.twimg.com/profile_images/2115896060543381504/NVJnL4y8_400x400.jpg",
+  "profile_url": "https://x.com/biosdotdev"
+ },
  "birk": {
   "bio": "Founder of @polar_sh - building the future of usage-based billing",
   "display_name": "Birk Jernström",
@@ -628,6 +646,15 @@
   "handle": "CompleteSkeptic",
   "photo": "https://pbs.twimg.com/profile_images/1650708125685800960/7k6r0UZg_400x400.jpg",
   "profile_url": "https://x.com/CompleteSkeptic"
+ },
+ "crasperjoome": {
+  "bio": "I build geospatial agents with deterministic bones\nFounding Eng, CTO @ https://t.co/GXEJzQ6nle\nwrites @ https://t.co/7kLzy3Tf9e",
+  "display_name": "Jasper Croome",
+  "fetched_at": "2027-01-02",
+  "followers": 132,
+  "handle": "CrasperJoome",
+  "photo": "https://pbs.twimg.com/profile_images/2116312459774746625/Ic6Zizbq_400x400.jpg",
+  "profile_url": "https://x.com/CrasperJoome"
  },
  "creatine_cycle": {
   "bio": "HOST @mots_pod he/him",
@@ -1691,6 +1718,15 @@
   "photo": "https://pbs.twimg.com/profile_images/1229464570005250049/yVg7qPy0_400x400.jpg",
   "profile_url": "https://x.com/meln1k"
  },
+ "mgeorgi": {
+  "bio": "30 yrs of music + code. Building open-source, agent-first tools for music and film production at https://t.co/474RWeymfJ. Dad of triplets.",
+  "display_name": "Matthias Georgi",
+  "fetched_at": "2027-01-02",
+  "followers": 1298,
+  "handle": "mgeorgi",
+  "photo": "https://pbs.twimg.com/profile_images/2138756915244994560/Vb0nwJgs_400x400.jpg",
+  "profile_url": "https://x.com/mgeorgi"
+ },
  "michaelthiessen": {
   "bio": "Helping engineering orgs get real results from AI coding agents, not just vibes.\n\nEvals for coding agents, PR review agents, harness tuning.\n\nDMs open.",
   "display_name": "Michael Thiessen",
@@ -1843,6 +1879,15 @@
   "handle": "nichochar",
   "photo": "https://pbs.twimg.com/profile_images/1662264495077748736/C5QwHjvR_400x400.jpg",
   "profile_url": "https://x.com/nichochar"
+ },
+ "nickadobos": {
+  "bio": "prompt engineer @browsercompany | I make apps. My code runs on 100mil+ phones | former iOSdev @Twitter | indie dev @mindGoblinStdio",
+  "display_name": "Nick Dobos",
+  "fetched_at": "2027-01-02",
+  "followers": 57126,
+  "handle": "NickADobos",
+  "photo": "https://pbs.twimg.com/profile_images/1489416790316748804/iXxGy6-B_400x400.png",
+  "profile_url": "https://x.com/NickADobos"
  },
  "nicolaygerold": {
   "bio": "member of technical staff @AmpCode xsourcegraph\npodcast @howaiisbuilt\nventures @aisbach",
